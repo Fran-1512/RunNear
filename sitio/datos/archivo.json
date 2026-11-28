@@ -1099,6 +1099,32 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/24h-non-stop-coslada"
  },
+ "carrera/3-dias-trail-ibiza-eivissa/": {
+  "comunidad": "Baleares",
+  "distancia_km": 78.0,
+  "distancias_km": [
+   78.0
+  ],
+  "fecha": "2026-11-27",
+  "fuente": {
+   "nombre": "carreraspopulares.com",
+   "url": "https://carreraspopulares.com"
+  },
+  "fuentes": [
+   "carreraspopulares.com",
+   "Running.life"
+  ],
+  "id": "cp-3-dias-trail-ibiza",
+  "municipio": "Eivissa",
+  "nombre": "3 Dias Trail Ibiza",
+  "provincia": "Baleares",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 38.91007,
+   "lng": 1.43045
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/3-dias-trail-ibiza"
+ },
  "carrera/30k-ciutat-de-sagunt-sagunto/": {
   "comunidad": "Comunidad Valenciana",
   "distancia_km": 30.0,
@@ -17602,6 +17628,58 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xiv-donana-trail-marathon-sevilla-el-rocio-2026"
  },
+ "carrera/dragoman-villafranca-del-bierzo/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-11-27",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-dragoman",
+  "municipio": "Villafranca del Bierzo",
+  "nombre": "Dragoman",
+  "provincia": "León",
+  "resultados": [
+   {
+    "texto": "RESULTADOS 2026",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/"
+   },
+   {
+    "texto": "I BURBIA TRAIL",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/i-burbia-trail/"
+   },
+   {
+    "texto": "X VILLABLINO TRAIL",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/x-villablino-trail/"
+   },
+   {
+    "texto": "III RUTA QUILÓS ENTEVIÑAS Y MONTAÑA",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/iii-ruta-quilós-enteviñas-y-montaña/"
+   },
+   {
+    "texto": "I TRAIL MONTE CASTELO",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/i-trail-monte-castelo/"
+   },
+   {
+    "texto": "IX SPORT NIGHT CAMPONARAYA",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/ix-sport-night-camponaraya/"
+   }
+  ],
+  "resultados_web": "https://www.carrerasconencanto.com/resultados-2025/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.60839,
+   "lng": -6.80855
+  },
+  "url_oficial": "https://www.carrerasconencanto.com/inicio/xxiii-dragoman-2026/"
+ },
  "carrera/dual-run-monachil-academia-puerta-real/": {
   "comunidad": "Andalucía",
   "distancia_km": 10.0,
@@ -21584,6 +21662,27 @@
    "lng": -3.77588
   },
   "url_oficial": "https://xn--madridcorreenespaol-c4b.es/index.php#inicio"
+ },
+ "carrera/malaga-throwdown-torremolinos/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-11-27",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-malaga-throwdown",
+  "municipio": "Torremolinos",
+  "nombre": "Malaga Throwdown",
+  "provincia": "Málaga",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.62255,
+   "lng": -4.49948
+  },
+  "url_oficial": "https://malagathrowdown.es/"
  },
  "carrera/mallorca-by-utmb/": {
   "comunidad": "Baleares",
