@@ -71,6 +71,10 @@
     "lat": 43.17669,
     "lng": -2.93454
   },
+  "Azkoitia|Gipuzkoa": {
+    "lat": 43.17816,
+    "lng": -2.3115
+  },
   "Azpeitia|Gipuzkoa": {
     "lat": 43.18386,
     "lng": -2.26574
@@ -238,6 +242,10 @@
   "El Real de San Vicente|Toledo": {
     "lat": 40.13685,
     "lng": -4.69052
+  },
+  "El Viso de San Juan|Toledo": {
+    "lat": 40.1439,
+    "lng": -3.92029
   },
   "Elda|Barcelona": null,
   "Eslida|Castellón": {
@@ -447,6 +455,10 @@
   "Malpartida de Plasencia|Cáceres": {
     "lat": 39.98116,
     "lng": -6.04378
+  },
+  "Malpica de Tajo|Toledo": {
+    "lat": 39.89726,
+    "lng": -4.54981
   },
   "Maranchón|Guadalajara": {
     "lat": 41.0465,
