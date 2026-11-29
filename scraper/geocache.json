@@ -47,6 +47,10 @@
     "lat": 38.88824,
     "lng": -3.71182
   },
+  "Almería|Almería": {
+    "lat": 36.86857,
+    "lng": -2.31203
+  },
   "Almodóvar del Campo|Ciudad Real": {
     "lat": 38.7084,
     "lng": -4.17606
@@ -460,6 +464,10 @@
     "lat": 39.89726,
     "lng": -4.54981
   },
+  "Manzanares|Ciudad Real": {
+    "lat": 38.99622,
+    "lng": -3.37221
+  },
   "Maranchón|Guadalajara": {
     "lat": 41.0465,
     "lng": -2.20399
@@ -653,6 +661,10 @@
   "San Sebastian|Gipuzkoa": {
     "lat": 43.32242,
     "lng": -1.98389
+  },
+  "Santa Pola|Alicante": {
+    "lat": 38.19236,
+    "lng": -0.55555
   },
   "Seseña|Toledo": {
     "lat": 40.10397,
