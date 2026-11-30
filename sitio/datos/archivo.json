@@ -2731,6 +2731,31 @@
   },
   "url_oficial": "https://athlonx.es/last-wave/"
  },
+ "carrera/avenc-trail-cunit/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 13.0,
+  "distancias_km": [
+   13.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-avenc-trail-cunit",
+  "municipio": "Cunit",
+  "nombre": "Avenc Trail Cunit",
+  "provincia": "Barcelona",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 41.19802,
+   "lng": 1.62803
+  },
+  "url_oficial": "https://webtretzesports.wixsite.com/avenctrailcunit"
+ },
  "carrera/azkoitiko-herri-lasterketa-azcoitia/": {
   "comunidad": "País Vasco",
   "distancia_km": 10.0,
@@ -4869,6 +4894,32 @@
   },
   "url_oficial": "https://carreraalicanteempresas.es/la-carrera-carrera-alicante-empresas/"
  },
+ "carrera/carrera-amafi-run-de-yepes/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 7.5,
+  "distancias_km": [
+   6.0,
+   7.5
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-7f611c6f",
+  "municipio": "Yepes",
+  "nombre": "X Carrera Amafi Run de Yepes.",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.91774,
+   "lng": -3.6763
+  },
+  "url_oficial": "https://sportmaniacs.com/es/races/x-carrera-ldquoamafi-runrdquo-ix-ldquocanicross-amafirdquo-y-ldquov-marcha-senderista-amafirdquo-de-yepes"
+ },
  "carrera/carrera-ambar-hibervida-la-cartuja-movera-camino-natural-la-alfranca-6k-11k-21/": {
   "comunidad": "Aragón",
   "distancia_km": 21.0,
@@ -5218,12 +5269,12 @@
     "url": "https://carreracancerpancreas.es/wp-content/uploads/2026/11/10KGRAL-PANCREAS-2026-MASCULINO.pdf"
    },
    {
-    "texto": "Clasificación General 5km",
-    "url": "https://carreracancerpancreas.es/wp-content/uploads/2026/11/5KGRAL-PANCREAS-2026-FEMENINO.pdf"
+    "texto": "Clasificación G",
+    "url": "https://carreracancerpancreas.es/wp-content/uploads/2026/11/5KGRAL-PANCREAS-2026-FEMENINO_V2.pdf"
    },
    {
-    "texto": "Clasificación General 5 Km",
-    "url": "https://carreracancerpancreas.es/wp-content/uploads/2026/11/5KGRAL-PANCREAS-2026-MASCULINO.pdf"
+    "texto": "Clasificación General",
+    "url": "https://carreracancerpancreas.es/wp-content/uploads/2026/11/5KGRAL-PANCREAS-2026-MASCULINO_V2.pdf"
    }
   ],
   "tipo": "popular",
@@ -9054,7 +9105,9 @@
   "id": "clm-334f2b02",
   "municipio": "Toledo",
   "nombre": "X Carrera Popular Solidaria Por la Diabetes",
+  "precio_desde": 10.0,
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.85589,
@@ -9913,6 +9966,41 @@
   },
   "url_oficial": "https://carrerapasodelonso.blogspot.com/"
  },
+ "carrera/carrera-por-montana-subida-a-campanarios-casas-del-monte/": {
+  "comunidad": "Extremadura",
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-por-montana-subida-a-campanarios-casas-del-monte",
+  "municipio": "Casas del Monte",
+  "nombre": "Carrera por Montaña Subida a Campanarios - Casas del Monte",
+  "provincia": "Cáceres",
+  "resultados": [
+   {
+    "texto": "👉 CLASIFICACIÓN GENERAL 17,3K – pdf",
+    "url": "https://www.pulsaciones.net/wp-content/uploads/2026/11/CLASIFICACION-GENERAL-Carrera-Larga_Subida-a-Campanarios_-2026.pdf"
+   },
+   {
+    "texto": "👉 CLASIFICACIÓN GENERAL 13,3K – pdf",
+    "url": "https://www.pulsaciones.net/wp-content/uploads/2026/11/CLASIFICACION-GENERAL-Carrera-Corta_Subida-a-Campanarios_-2026.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN ONLINE",
+    "url": "https://sportmaniacs.com/es/races/subida-a-campanarios-2026"
+   }
+  ],
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 40.20346,
+   "lng": -5.96145
+  },
+  "url_oficial": "https://www.pulsaciones.net/carreras/29-11-2026-xvi-carrera-por-montana-subida-a-campanarios-casas-del-monte-2026/"
+ },
  "carrera/carrera-san-jose-de-calasanz-getafe/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 5.0,
@@ -10267,6 +10355,33 @@
    "lng": -4.02426
   },
   "url_oficial": "https://web.rockthesport.com/es/event/carrera-solidaria-contra-la-ela-fundacion-eurocaja-rural-2026"
+ },
+ "carrera/carrera-solidaria-contra-la-violencia-de-genero-memorial-nagore-laffage-obanos/": {
+  "comunidad": "Navarra",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "12:00",
+  "id": "rl-carrera-solidaria-contra-la-violencia-de-genero-memorial-nagore-laffage",
+  "municipio": "Obanos",
+  "nombre": "Carrera Solidaria contra la Violencia de Género Memorial Nagore Laffage",
+  "precio_desde": 20.0,
+  "provincia": "Navarra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.68028,
+   "lng": -1.78675
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/xi-edicion-carrera-solidaria-contra-la-violencia-de-genero"
  },
  "carrera/carrera-solidaria-corremosporlaem-armilla/": {
   "comunidad": "Andalucía",
@@ -11981,6 +12096,29 @@
   },
   "url_oficial": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8421"
  },
+ "carrera/carrera-y-marcha-popular-solidaria-cerro-de-la-marmota-colmenar-viejo/": {
+  "comunidad": "Comunidad de Madrid",
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-y-marcha-popular-solidaria-cerro-de-la-marmota",
+  "municipio": "Colmenar Viejo",
+  "nombre": "Carrera y Marcha Popular Solidaria Cerro de la Marmota",
+  "precio_desde": 10.0,
+  "provincia": "Madrid",
+  "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.66265,
+   "lng": -3.77105
+  },
+  "url_oficial": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8805"
+ },
  "carrera/carrera-y-marcha-por-la-esperanza-frente-al-cancer-de-mama-gran-tarajal/": {
   "comunidad": "Canarias",
   "fecha": "2026-10-18",
@@ -12617,8 +12755,7 @@
    "url": "https://carrerasclm.es"
   },
   "fuentes": [
-   "Carreras CLM",
-   "Running.life"
+   "Carreras CLM"
   ],
   "id": "clm-3ed6f7e8",
   "municipio": "Cuenca",
@@ -12626,8 +12763,8 @@
   "provincia": "Cuenca",
   "tipo": "popular",
   "ubicacion": {
-   "lat": 40.07039,
-   "lng": -2.13742
+   "lat": 40.0661,
+   "lng": -2.13135
   },
   "url_oficial": "https://sportmaniacs.com/es/races/ix-circuito-popular-de-cross-cuenca---camping-caravaning-cuenca"
  },
@@ -15011,6 +15148,27 @@
    "lng": -2.20399
   },
   "url_oficial": "https://web.rockthesport.com/es/event/7-cross-popular-ana-lozano-maranchon"
+ },
+ "carrera/cross-popular-ciudad-de-jerez-jerez-de-la-frontera/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-popular-ciudad-de-jerez",
+  "municipio": "Jerez de la Frontera",
+  "nombre": "Cross Popular Ciudad de Jerez",
+  "provincia": "Cádiz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.68501,
+   "lng": -6.12607
+  },
+  "url_oficial": "https://web.faalive.com/ch/2026/14526/"
  },
  "carrera/cross-popular-de-sariegos-sariegos-del-bernesga/": {
   "comunidad": "Castilla y León",
@@ -18096,6 +18254,33 @@
   },
   "url_oficial": "https://www.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7596074"
  },
+ "carrera/cxm-sierra-albarracin-el-bosque/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 24.0,
+  "distancias_km": [
+   24.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:30",
+  "id": "rl-cxm-sierra-albarracin",
+  "municipio": "El Bosque",
+  "nombre": "CxM Sierra Albarracín",
+  "precio_desde": 23.0,
+  "provincia": "Cádiz",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 36.758,
+   "lng": -5.50618
+  },
+  "url_oficial": "https://olarivers.com/eventos/ix-cxm-sierra-albarracin/"
+ },
  "carrera/cxm-tinosa-priego-de-cordoba/": {
   "comunidad": "Andalucía",
   "fecha": "2026-11-21",
@@ -18145,6 +18330,37 @@
    "lng": -5.54204
   },
   "url_oficial": "https://inscripciones.tecnocrono.com/inscripcion/ii-cadeba-cxm-toleta-puerto-serrano/"
+ },
+ "carrera/cxm-trail-puig-roig-escorca/": {
+  "comunidad": "Baleares",
+  "distancia_km": 22.0,
+  "distancias_km": [
+   22.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cxm-trail-puig-roig",
+  "municipio": "Escorca",
+  "nombre": "CxM Trail Puig Roig",
+  "provincia": "Baleares",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://cdn.elitechip.net/index.php?zwshow=results"
+   }
+  ],
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 39.82615,
+   "lng": 2.84727
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7380258"
  },
  "carrera/cxm-trail-turdulos-belalcazar/": {
   "comunidad": "Andalucía",
@@ -18473,6 +18689,31 @@
   },
   "url_oficial": "https://www.desafiodeguerreros.com.es/carreras/p/desafio-malaga"
  },
+ "carrera/desafio-sarrio-la-rioja/": {
+  "comunidad": "La Rioja",
+  "distancia_km": 22.0,
+  "distancias_km": [
+   22.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-desafio-sarrio",
+  "municipio": "La Rioja",
+  "nombre": "Desafio Sarrio",
+  "provincia": "La Rioja",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 42.28707,
+   "lng": -2.5396
+  },
+  "url_oficial": "https://desafiosarrio.com/"
+ },
  "carrera/desafio-sierra-de-cadiz-arcos-de-la-frontera/": {
   "comunidad": "Andalucía",
   "fecha": "2026-10-17",
@@ -18521,6 +18762,33 @@
    "lng": -5.38578
   },
   "url_oficial": "https://sportmaniacs.com/en/races/xi-desafio-sierra-de-villaluenga"
+ },
+ "carrera/desde-santurce-a-bilbao-carrera-internacional/": {
+  "comunidad": "País Vasco",
+  "distancia_km": 15.0,
+  "distancias_km": [
+   15.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-desde-santurce-a-bilbao-carrera-internacional",
+  "municipio": "Santurce",
+  "nombre": "Desde Santurce a Bilbao Carrera Internacional",
+  "precio_desde": 25.0,
+  "provincia": "Bizkaia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.32813,
+   "lng": -3.03366
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/santurcebilbao26"
  },
  "carrera/deustuko-kilometro-bertikala-bilbao/": {
   "comunidad": "País Vasco",
@@ -20133,6 +20401,32 @@
   },
   "url_oficial": "https://mmpontevedra.com/"
  },
+ "carrera/gran-fons-trencant-barreres-per-la-salut-mental-de-sueca/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 15.0,
+  "distancias_km": [
+   15.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-gran-fons-trencant-barreres-per-la-salut-mental-de-sueca",
+  "municipio": "Sueca",
+  "nombre": "Gran Fons Trencant Barreres per la Salut Mental de Sueca",
+  "provincia": "Valencia",
+  "resultados_web": "https://inscripciones.cronorunner.com/eventos-pasados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.20336,
+   "lng": -0.31133
+  },
+  "url_oficial": "https://inscripciones.cronorunner.com/evento/vii-gran-fons-i-carrera-trencant-barreres-per-la-salut-mental-de-sueca"
+ },
  "carrera/gran-premio-atletismo-villa-de-alcolea-del-rio/": {
   "comunidad": "Andalucía",
   "distancia_km": 6.0,
@@ -21100,6 +21394,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/itxinan-barrena-2026"
  },
+ "carrera/jean-bouin-barcelona/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   5.0,
+   10.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "carreraspopulares.com",
+   "url": "https://carreraspopulares.com"
+  },
+  "fuentes": [
+   "carreraspopulares.com",
+   "Running.life"
+  ],
+  "id": "cp-jean-bouin",
+  "municipio": "Barcelona",
+  "nombre": "Jean Bouin",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.3874,
+   "lng": 2.16857
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/jean-bouin"
+ },
  "carrera/juan-migueliz-leyre-trail-monasterio-de-leyre/": {
   "comunidad": "Navarra",
   "desnivel_positivo_m": 550,
@@ -21652,7 +21973,7 @@
   "distancias_km": [
    21.0
   ],
-  "fecha": "2026-10-17",
+  "fecha": "2026-11-29",
   "fuente": {
    "nombre": "Running.life",
    "url": "https://running.life"
@@ -22632,6 +22953,29 @@
   },
   "url_oficial": "https://trailrunninggirona.com/cims-de-girona/presentacio"
  },
+ "carrera/lliga-de-muntanya-valencia-sud-tavernes-de-la-valldigna/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "08:00",
+  "id": "rl-lliga-de-muntanya-valencia-sud",
+  "municipio": "Tavernes de la Valldigna",
+  "nombre": "Lliga de Muntanya València Sud",
+  "precio_desde": 5.0,
+  "provincia": "Valencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.07338,
+   "lng": -0.26435
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/lliga-de-muntanya-valencia-sud-2627"
+ },
  "carrera/lliga-t-a-la-vida-trail-els-pallaresos/": {
   "comunidad": "Cataluña",
   "fecha": "2026-10-24",
@@ -23039,6 +23383,33 @@
    "lng": 2.16857
   },
   "url_oficial": "https://inscripcio.feec.cat/inscripcion/iv-marxa-nordica-a-la-marato-de-collserola/"
+ },
+ "carrera/marato-mitja-marato-relleus-vinyols-vinyols-i-els-arcs/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 42.0,
+  "distancias_km": [
+   42.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:30",
+  "id": "rl-marato-i-mitja-marato-relleus-vinyols",
+  "municipio": "Vinyols i els Arcs",
+  "nombre": "Marató i Mitja Marató Relleus - Vinyols",
+  "precio_desde": 5.0,
+  "provincia": "Tarragona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.11365,
+   "lng": 1.04064
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/marato-i-mitja-marato-relleus-vinyols-2026"
  },
  "carrera/maraton-alcarria-alovera/": {
   "comunidad": "Castilla-La Mancha",
@@ -23953,6 +24324,31 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/media-maraton-y-10k-comarca-de-valdejalon-2026"
  },
+ "carrera/media-maraton-cordoba/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 21.097,
+  "distancias_km": [
+   21.097
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Runnea",
+   "url": "https://www.runnea.com"
+  },
+  "fuentes": [
+   "Runnea"
+  ],
+  "id": "runnea-media-maraton-cordoba",
+  "municipio": "Córdoba",
+  "nombre": "Media Maratón Córdoba",
+  "provincia": "Córdoba",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.88458,
+   "lng": -4.77601
+  },
+  "url_oficial": "https://www.runnea.com/carreras-populares/calendario/andalucia/"
+ },
  "carrera/media-maraton-de-alcazar-de-san-juan/": {
   "comunidad": "Castilla-La Mancha",
   "distancia_km": 21.1,
@@ -24778,6 +25174,32 @@
    "lng": -5.92424
   },
   "url_oficial": "https://doshermanas.net/actividades/xxvii-media-maraton-ciudad-de-dos-hermanas-tierra-y-olivo-2026/"
+ },
+ "carrera/media-maraton-union-alcoyana-seguros/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 21.0,
+  "distancias_km": [
+   10.548,
+   21.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "carreraspopulares.com",
+   "url": "https://carreraspopulares.com"
+  },
+  "fuentes": [
+   "carreraspopulares.com"
+  ],
+  "id": "cp-media-maraton-union-alcoyana-seguros-2022",
+  "municipio": "Alcoy",
+  "nombre": "Media Maratón Unión Alcoyana Seguros",
+  "provincia": "Alicante",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.69823,
+   "lng": -0.47476
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/media-maraton-union-alcoyana-seguros-2022"
  },
  "carrera/media-maraton-villa-de-montehermoso/": {
   "comunidad": "Extremadura",
@@ -26815,6 +27237,12 @@
   "nombre": "Paisajes por la Provincia - Montealegre de Campos",
   "precio_desde": 5.0,
   "provincia": "Valladolid",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.runvasport.es/inscripcion/paisajes-por-la-provincia-montealegre-de-campos/clasificaciones/"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 41.90157,
@@ -27544,6 +27972,33 @@
    "lng": 3.03925
   },
   "url_oficial": "https://www.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7380265"
+ },
+ "carrera/pujada-a-sant-pau-la-bleda/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 11.0,
+  "distancias_km": [
+   11.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-pujada-a-sant-pau",
+  "municipio": "La Bleda",
+  "nombre": "Pujada a Sant Pau",
+  "precio_desde": 8.0,
+  "provincia": "Barcelona",
+  "resultados_web": "https://corremperlaterra.wordpress.com/classificacions/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.34646,
+   "lng": 1.65425
+  },
+  "url_oficial": "https://corremperlaterra.wordpress.com/la-cursa/"
  },
  "carrera/pujada-al-castell-alaro/": {
   "comunidad": "Baleares",
@@ -28963,6 +29418,14 @@
   "provincia": "Murcia",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=40%20Subida%20al%20Castillo%20de%20Lorca%202026%20%C2%B7%20resultados%20y%20fotos%20https%3A%2F%2Fwww.alcanzatumeta.es%2F40-subida-al-castillo-de-lorca-2026"
+   },
+   {
+    "texto": "Clasificación 4.5K SUBIDA AL CASTILLO COMPLETA",
+    "url": "https://alcanzatumeta.es/uploads/resultados/554476f3595ade00572f19fa3592d05c72c878ff.pdf"
+   },
+   {
     "texto": "CLASIFICACIÓN GENERAL",
     "url": "https://alcanzatumeta.es/uploads/resultados/3a7cdb37fbc9e47c6e9636657fde5196.pdf"
    }
@@ -30172,6 +30635,34 @@
   },
   "url_oficial": "https://multiesport.es/event/2026-vii-trail-de-lliria/"
  },
+ "carrera/trail-de-los-cerros-y-las-trincheras-ciempozuelos/": {
+  "comunidad": "Comunidad de Madrid",
+  "desnivel_positivo_m": 350,
+  "distancia_km": 20.0,
+  "distancias_km": [
+   20.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-trail-de-los-cerros-y-las-trincheras",
+  "municipio": "Ciempozuelos",
+  "nombre": "Trail de los Cerros y las Trincheras",
+  "precio_desde": 9.0,
+  "provincia": "Madrid",
+  "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 40.15796,
+   "lng": -3.61925
+  },
+  "url_oficial": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8905"
+ },
  "carrera/trail-de-montana-pena-el-asno-la-robla/": {
   "comunidad": "Castilla y León",
   "distancia_km": 20.0,
@@ -30578,8 +31069,7 @@
    "url": "https://carrerasclm.es"
   },
   "fuentes": [
-   "Carreras CLM",
-   "Running.life"
+   "Carreras CLM"
   ],
   "id": "clm-1db427e9",
   "municipio": "Villafranca de los Caballeros",
@@ -30588,8 +31078,8 @@
   "resultados_web": "https://crono3.es/resultados/",
   "tipo": "trail",
   "ubicacion": {
-   "lat": 39.42618,
-   "lng": -3.35758
+   "lat": 39.4263,
+   "lng": -3.35987
   },
   "url_oficial": "https://crono3.es/evento/xii-trail-humedales-manchegos-2026/"
  },
@@ -30796,6 +31286,49 @@
    "lng": -3.87579
   },
   "url_oficial": "https://mmxe.tyrproducciones.com/"
+ },
+ "carrera/trail-les-ermites-ulldemolins/": {
+  "comunidad": "Cataluña",
+  "desnivel_positivo_m": 5500,
+  "distancia_km": 21.0,
+  "distancias_km": [
+   21.0
+  ],
+  "fecha": "2026-11-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:30",
+  "id": "rl-trailseries-les-ermites",
+  "municipio": "Ulldemolins",
+  "nombre": "Trail Les Ermites – Ulldemolins",
+  "precio_desde": 5.0,
+  "provincia": "Tarragona",
+  "resultados": [
+   {
+    "texto": "LIVE - RESULTADOS 2026",
+    "url": "https://runatica.com/event/trailseries-les-ermites-ulldemolins-2026/clas"
+   },
+   {
+    "texto": "Resultados",
+    "url": "https://www.naturetime.es/wp-content/uploads/2022/06/Normativa_Circuit-trailSERIES-Costa-Daurada-2022-11.pdf"
+   },
+   {
+    "texto": "RESULTADOS 2025",
+    "url": "https://www.runatica.com/event/trailseries-les-ermites-ulldemolins-2025/clas"
+   }
+  ],
+  "resultados_web": "https://www.naturetime.es/ca/evadict-trailseries-costa-daurada-2/",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 41.32081,
+   "lng": 0.87645
+  },
+  "url_oficial": "https://www.naturetime.es/trailseries-les-ermites-ulldemolins/"
  },
  "carrera/trail-luciana-horcavacas/": {
   "comunidad": "Castilla-La Mancha",
