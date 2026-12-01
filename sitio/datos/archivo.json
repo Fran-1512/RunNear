@@ -12621,7 +12621,7 @@
  },
  "carrera/circuit-caixa-popular-safor-valldigna-benirredra/": {
   "comunidad": "Comunidad Valenciana",
-  "fecha": "2026-10-30",
+  "fecha": "2026-11-30",
   "fuente": {
    "nombre": "Running.life",
    "url": "https://running.life"
@@ -12632,13 +12632,40 @@
   "id": "rl-circuit-caixa-popular-safor-valldigna",
   "municipio": "Benirredrá",
   "nombre": "Circuit Caixa Popular Safor Valldigna",
+  "precio_desde": 50.0,
   "provincia": "Valencia",
+  "resultados": [
+   {
+    "texto": "Clasificación general",
+    "url": "https://www.crono4sports.es/info/2449/circuitoupv/clas_circuito_XIII.php"
+   },
+   {
+    "texto": "Clasificación categorías",
+    "url": "https://www.crono4sports.es/info/2449/circuitoupv/clas_categorias_XIII.php"
+   },
+   {
+    "texto": "Clasificación general",
+    "url": "https://www.crono4sports.es/info/2449/copaalicante/clas_general.php"
+   },
+   {
+    "texto": "Clasificación categorías",
+    "url": "https://www.crono4sports.es/info/2449/copaalicante/clas_categorias.php"
+   },
+   {
+    "texto": "Classificació general",
+    "url": "https://www.crono4sports.es/info/2449/caamarina/clas_general.php"
+   },
+   {
+    "texto": "Classificació categories",
+    "url": "https://www.crono4sports.es/info/2449/caamarina/clas_categorias.php"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 38.96123,
    "lng": -0.1928
   },
-  "url_oficial": "https://circuitsaforvalldigna.com/"
+  "url_oficial": "https://www.crono4sports.es/info/2449/"
  },
  "carrera/circuit-de-carreres-a-peu-monover-elda/": {
   "comunidad": "Comunidad Valenciana",
@@ -16608,6 +16635,12 @@
   "municipio": "Oropesa",
   "nombre": "Cursa de Muntanya Serra d'Orpesa",
   "provincia": "Castellón",
+  "resultados": [
+   {
+    "texto": "Ver clasificación en Sportmaniacs",
+    "url": "https://sportmaniacs.com/es/races/cmso-cursa-de-muntanya-serra-dorpesa-2026"
+   }
+  ],
   "resultados_web": "https://cronoaddiction.es/clasificaciones",
   "tipo": "popular",
   "ubicacion": {
@@ -18921,6 +18954,10 @@
     "url": "https://www.carrerasconencanto.com/resultados-2026/"
    },
    {
+    "texto": "XXIII DRAGOMAN 2026",
+    "url": "https://www.carrerasconencanto.com/resultados-2026/xxiii-dragoman-2026/"
+   },
+   {
     "texto": "I BURBIA TRAIL",
     "url": "https://www.carrerasconencanto.com/resultados-2026/i-burbia-trail/"
    },
@@ -18935,10 +18972,6 @@
    {
     "texto": "I TRAIL MONTE CASTELO",
     "url": "https://www.carrerasconencanto.com/resultados-2026/i-trail-monte-castelo/"
-   },
-   {
-    "texto": "IX SPORT NIGHT CAMPONARAYA",
-    "url": "https://www.carrerasconencanto.com/resultados-2026/ix-sport-night-camponaraya/"
    }
   ],
   "resultados_web": "https://www.carrerasconencanto.com/resultados-2025/",
@@ -20618,6 +20651,12 @@
   "municipio": "Valdefierro",
   "nombre": "H8 Hyatlón Zaragoza Arena",
   "provincia": "Zaragoza",
+  "resultados": [
+   {
+    "texto": "Resultados Zaragoza H8 Zaragoza arrow_forward",
+    "url": "https://hyatlon.org/event/zaragoza/resultados"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 41.63981,
@@ -20891,6 +20930,32 @@
   "nombre": "Hyrace Crevillente",
   "precio_desde": 22.5,
   "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "CLASIFICACION PAREJAS ELITE MASCULINAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1795882220__A14TDZA7D.pdf"
+   },
+   {
+    "texto": "CLASIFICACION PAREJAS ELITE FEMENINAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1795882233_1P1U5X2D8$.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN PAREJAS ELITE MIXTAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1795882245_691A75E4W.pdf"
+   },
+   {
+    "texto": "CLASIFICACION PAREJAS AMATEUR MASCULINAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1795882269_001C97O353.pdf"
+   },
+   {
+    "texto": "CLASIFICACION PAREJAS AMATEUR FEMENINAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1795882284_I39F0QE0JU.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN PAREJAS AMATEUR MIXTAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1795882296_03I06PJM9L.pdf"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 38.24468,
