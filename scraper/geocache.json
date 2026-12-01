@@ -288,6 +288,10 @@
     "lat": 39.81137,
     "lng": -4.14888
   },
+  "Gálvez|Toledo": {
+    "lat": 39.70056,
+    "lng": -4.27371
+  },
   "Hellín|Albacete": {
     "lat": 38.51066,
     "lng": -1.69951
@@ -654,6 +658,10 @@
     "lat": 39.8284,
     "lng": -4.71871
   },
+  "San Lorenzo de El Escorial|Madrid": {
+    "lat": 40.59267,
+    "lng": -4.14716
+  },
   "San Pablo de los Montes|Toledo": {
     "lat": 39.54038,
     "lng": -4.32984
@@ -661,6 +669,10 @@
   "San Sebastian|Gipuzkoa": {
     "lat": 43.32242,
     "lng": -1.98389
+  },
+  "Santa Cruz de la Zarza|Toledo": {
+    "lat": 39.98127,
+    "lng": -3.18864
   },
   "Santa Pola|Alicante": {
     "lat": 38.19236,
@@ -782,6 +794,10 @@
     "lat": 40.59265,
     "lng": -3.30402
   },
+  "Villarta de San Juan|Ciudad Real": {
+    "lat": 39.2384,
+    "lng": -3.42352
+  },
   "Villaseca|Toledo": {
     "lat": 40.07006,
     "lng": -4.43068
@@ -809,6 +825,10 @@
   "Yeste|Albacete": {
     "lat": 38.36693,
     "lng": -2.31904
+  },
+  "Yuncler|Toledo": {
+    "lat": 40.044,
+    "lng": -3.90081
   },
   "Yuncos|Toledo": {
     "lat": 40.08719,
