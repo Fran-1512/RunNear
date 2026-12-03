@@ -2956,16 +2956,12 @@
   "provincia": "Badajoz",
   "resultados": [
    {
-    "texto": "CLASIFICACION CIRCUITO TRAS 1 PRUEBA - ADULTOS",
-    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/758/clasificacion-tras-1-prueba-adultos.pdf"
-   },
-   {
-    "texto": "CLASIFICACION CIRCUITO TRAS 1 PRUEBA - INFANTILES",
+    "texto": "CLASIFICACION CIRCUITO TRAS 2 PRUEBAS - INFANTILES",
     "url": "https://www.cronofinisher.com/images/biblioteca_eventos/758/clasificacion-tras-1-prueba-infantil.pdf"
    },
    {
-    "texto": "REGLAMENTO XIII BARBAÑO CORRE",
-    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/758/reglamento-28n.pdf"
+    "texto": "CLASIFICACION CIRCUITO TRAS 2 PRUEBAS - ADULTOS",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/758/clasificacion-tras-2-prueba-adultos.pdf"
    },
    {
     "texto": "CLASIFICACION ABSOLUTA",
@@ -2978,6 +2974,10 @@
    {
     "texto": "CLASIFICACION POR CATEGORIAS ABSOLUTA",
     "url": "https://www.cronofinisher.com/images/biblioteca_eventos/758/categorias.pdf"
+   },
+   {
+    "texto": "CLASIFICACION SUB 14",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/758/sub-14-cate.pdf"
    }
   ],
   "resultados_web": "https://www.cronofinisher.com/resultados/",
@@ -3014,6 +3014,7 @@
     "url": "https://asdeporte.com/evento/barbie-run-madrid-2026-a2h/resultados"
    }
   ],
+  "resultados_web": "https://asdeporte.com/eventos-resultados?competencias=publicos",
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.53725,
@@ -4913,6 +4914,7 @@
   "municipio": "Yepes",
   "nombre": "X Carrera Amafi Run de Yepes.",
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.91774,
@@ -7114,7 +7116,7 @@
   "resultados": [
    {
     "texto": "WhatsApp",
-    "url": "https://wa.me/?text=XXIV%20Carrera%20Popular%20Ayuntamiento%20Fuente%20%C3%81lamo%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxxiv-carrera-popular-ayuntamiento-fuente-alamo-2026"
+    "url": "https://wa.me/?text=XXIV%20Carrera%20Popular%20Ayuntamiento%20Fuente%20%C3%81lamo%202026%20%C2%B7%20resultados%20y%20fotos%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxxiv-carrera-popular-ayuntamiento-fuente-alamo-2026"
    },
    {
     "texto": "Clasificación SUB 6 MASCULINO",
@@ -12787,7 +12789,9 @@
   "id": "clm-3ed6f7e8",
   "municipio": "Cuenca",
   "nombre": "IX Circuito Popular de Cross - Cuenca",
+  "precio_desde": 8.0,
   "provincia": "Cuenca",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.0661,
@@ -13384,6 +13388,32 @@
   "nombre": "Cros Antoni Amorós",
   "precio_desde": 50.0,
   "provincia": "Barcelona",
+  "resultados": [
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros/6aa7dc69-8e58-4a63-934c-60e1ac1f22fd/rankings"
+   },
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros/6b0c3f84-b1b0-4135-84fd-4820ac1f23f3/rankings"
+   },
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros/6b0d30f6-9cb4-4743-93ee-4021ac1f0694/rankings"
+   },
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros/6b0d30f7-490c-4b06-888d-4863ac1f0694/rankings"
+   },
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros/6b0d30f9-d740-4d23-8df3-48c7ac1f0694/rankings"
+   },
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/viii-cros-antoni-amoros/6b0d30f9-fc10-4219-81b0-44ceac1f0694/rankings"
+   }
+  ],
   "resultados_web": "https://sportmaniacs.com/en/results",
   "tipo": "popular",
   "ubicacion": {
@@ -13613,7 +13643,7 @@
   "resultados": [
    {
     "texto": "Classificació provisional lliga 2026",
-    "url": "https://gesport.cat/wp-content/uploads/2026/11/Classificacio-Lliga-despres-de-Llavaneres.pdf"
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Pineda.pdf"
    }
   ],
   "tipo": "popular",
@@ -13745,7 +13775,7 @@
   "resultados": [
    {
     "texto": "Classificació provisional lliga 2026",
-    "url": "https://gesport.cat/wp-content/uploads/2026/11/Classificacio-Lliga-despres-de-Llavaneres.pdf"
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Pineda.pdf"
    }
   ],
   "tipo": "popular",
@@ -18740,6 +18770,16 @@
   "municipio": "La Rioja",
   "nombre": "Desafio Sarrio",
   "provincia": "La Rioja",
+  "resultados": [
+   {
+    "texto": "10k",
+    "url": "https://desafiosarrio.com/wp-content/uploads/2026/12/Resultados-10k-Sarrio.pdf"
+   },
+   {
+    "texto": "22k",
+    "url": "https://desafiosarrio.com/wp-content/uploads/2026/12/Resultados-22k-Desafio-Sarrio.pdf"
+   }
+  ],
   "tipo": "trail",
   "ubicacion": {
    "lat": 42.28707,
@@ -19232,9 +19272,7 @@
   "id": "clm-3070dc10",
   "municipio": "Ciudad Real",
   "nombre": "El Privilegio 100 Millas 2026",
-  "precio_desde": 35.0,
   "provincia": "Ciudad Real",
-  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "trail",
   "ubicacion": {
    "lat": 38.98542,
@@ -20099,11 +20137,15 @@
   "resultados": [
    {
     "texto": "WhatsApp",
-    "url": "https://wa.me/?text=FalcoTrail%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Ffalcotrail-2026"
+    "url": "https://wa.me/?text=FalcoTrail%202026%20%C2%B7%20resultados%20y%20fotos%20https%3A%2F%2Fwww.alcanzatumeta.es%2Ffalcotrail-2026"
    },
    {
     "texto": "Clasificación ULTRA TRAIL 53K +3100",
     "url": "https://alcanzatumeta.es/uploads/resultados/ada3fda1a7bd4e3a4031467719a6776c60a98b2d.pdf"
+   },
+   {
+    "texto": "Clasificación FEDERADOS ULTRA TRAIL 53K +3100",
+    "url": "https://alcanzatumeta.es/uploads/resultados/93533a15688dff62f46f86c8ea987abbe29ab672.pdf"
    },
    {
     "texto": "Clasificación QUIPAR TRAIL 31K +2000",
@@ -20114,12 +20156,8 @@
     "url": "https://alcanzatumeta.es/uploads/resultados/8e4602f3e0cf986753fb03ba8d637f2793746c84.pdf"
    },
    {
-    "texto": "Clasificación SENDERISMO MEDIO MARATÓN 22K +1200 · PARTICIPA",
-    "url": "https://alcanzatumeta.es/uploads/resultados/80bbb24c4e70cb340b7dbabfeb626c3b61a5ba4a.pdf"
-   },
-   {
-    "texto": "Clasificación SEGMENTO MEDIO MARATÓN TRAIL 22K +1200",
-    "url": "https://alcanzatumeta.es/uploads/resultados/3460417e80f28862027f52d3b3dc14ca9e8b7c7e.pdf"
+    "texto": "Clasificación FEDERADOS SEGMENTO MEDIO MARATÓN TRAIL 22K +12",
+    "url": "https://alcanzatumeta.es/uploads/resultados/effa4df583c2db483998dbb0a71e28150f3403f1.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -31140,6 +31178,12 @@
   "municipio": "Villafranca de los Caballeros",
   "nombre": "XII Trail Humedales Manchegos 2026",
   "provincia": "Toledo",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://crono3.es/files/RESULTADOS/HUMEDALES26.pdf"
+   }
+  ],
   "resultados_web": "https://crono3.es/resultados/",
   "tipo": "trail",
   "ubicacion": {
@@ -31383,8 +31427,8 @@
     "url": "https://www.naturetime.es/wp-content/uploads/2022/06/Normativa_Circuit-trailSERIES-Costa-Daurada-2022-11.pdf"
    },
    {
-    "texto": "RESULTADOS 2025",
-    "url": "https://www.runatica.com/event/trailseries-les-ermites-ulldemolins-2025/clas"
+    "texto": "RESULTADOS 2026",
+    "url": "https://www.runatica.com/event/trailseries-les-ermites-ulldemolins-2026/clas"
    }
   ],
   "resultados_web": "https://www.naturetime.es/ca/evadict-trailseries-costa-daurada-2/",
