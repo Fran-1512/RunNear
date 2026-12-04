@@ -15311,6 +15311,7 @@
   "municipio": "Sonseca",
   "nombre": "XVII Cross Popular Memorial Antonio Cerrillo",
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.67979,
@@ -22314,6 +22315,31 @@
    "lng": -16.54496
   },
   "url_oficial": "https://web.rockthesport.com/es/event/lagotlon-2026"
+ },
+ "carrera/lanzarote-international-marathon-costa-teguise/": {
+  "comunidad": "Canarias",
+  "distancia_km": 42.0,
+  "distancias_km": [
+   42.0
+  ],
+  "fecha": "2026-12-03",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-lanzarote-international-marathon",
+  "municipio": "Costa Teguise",
+  "nombre": "Lanzarote International Marathon",
+  "provincia": "Las Palmas",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.99811,
+   "lng": -13.49296
+  },
+  "url_oficial": "https://www.lanzaroteinternationalmarathon.com/"
  },
  "carrera/larreak-bizirik-olaz-subiza/": {
   "comunidad": "Navarra",
