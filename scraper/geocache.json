@@ -191,6 +191,10 @@
     "lat": 39.98316,
     "lng": -6.53668
   },
+  "Corral de Almaguer|Toledo": {
+    "lat": 39.76079,
+    "lng": -3.16837
+  },
   "Corrales|Huelva": {
     "lat": 37.27608,
     "lng": -6.99115
@@ -279,6 +283,10 @@
   "Gandía|Valencia": {
     "lat": 38.96759,
     "lng": -0.18034
+  },
+  "Granada|Granada": {
+    "lat": 37.1735,
+    "lng": -3.59953
   },
   "Guadalajara|Guadalajara": {
     "lat": 40.6327,
@@ -428,6 +436,10 @@
     "lat": 39.72435,
     "lng": -4.64058
   },
+  "Los Navalucillos|Toledo": {
+    "lat": 39.6671,
+    "lng": -4.64155
+  },
   "Los Yébenes|Toledo": {
     "lat": 39.58234,
     "lng": -3.87024
@@ -544,6 +556,10 @@
     "lat": 40.2379,
     "lng": -4.19455
   },
+  "Navalmoral de la Mata|Cáceres": {
+    "lat": 39.89155,
+    "lng": -5.54072
+  },
   "Navamorcuende|Toledo": {
     "lat": 40.15754,
     "lng": -4.78544
@@ -653,6 +669,10 @@
   "Salida Bilbao|Bizkaia": {
     "lat": 43.27788,
     "lng": -2.92618
+  },
+  "Salinas|Asturias": {
+    "lat": 43.57599,
+    "lng": -5.95754
   },
   "San Bartolomé de las Abiertas|Toledo": {
     "lat": 39.8284,
