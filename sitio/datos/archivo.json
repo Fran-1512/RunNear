@@ -6673,6 +6673,32 @@
   },
   "url_oficial": "https://www.deporticket.com/web-evento/13115-13a-carrera-y-caminata-popular-por-la-diabetes"
  },
+ "carrera/carrera-nocturna-ciudad-de-camas/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-04",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-nocturna-ciudad-de-camas",
+  "municipio": "Camas",
+  "nombre": "Carrera Nocturna Ciudad de Camas",
+  "provincia": "Sevilla",
+  "resultados_web": "https://gesconchip.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.40117,
+   "lng": -6.03219
+  },
+  "url_oficial": "https://gesconchip.es/prueba/informacion/ix-carrera-nocturna-ciudad-de-camas-memorial-j-m-salas"
+ },
  "carrera/carrera-nocturna-de-toledo-gran-premio-santander/": {
   "comunidad": "Castilla-La Mancha",
   "distancia_km": 8.5,
@@ -21552,6 +21578,49 @@
    "lng": -1.1704
   },
   "url_oficial": "https://web.rockthesport.com/es/event/juan-migueliz-leyre-trail-2026"
+ },
+ "carrera/k42-canarias-anaga-marathon-la-laguna/": {
+  "comunidad": "Canarias",
+  "distancia_km": 42.0,
+  "distancias_km": [
+   42.0
+  ],
+  "fecha": "2026-12-04",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-k42-canarias-anaga-marathon",
+  "municipio": "La Laguna",
+  "nombre": "K42 Canarias Anaga Marathon",
+  "provincia": "Santa Cruz de Tenerife",
+  "resultados": [
+   {
+    "texto": "RESULTADOS GRAND K 2025 (K42-K30-KV)",
+    "url": "https://www.k42canarias.com/nueva/wp-content/uploads/2025/12/Resultados-K42-K30-KV-2.pdf"
+   },
+   {
+    "texto": "RESULTADOS GRAND K 2025 (K21-K12-KV)",
+    "url": "https://www.k42canarias.com/nueva/wp-content/uploads/2025/12/Resultados-K21-K12-KV-2.pdf"
+   },
+   {
+    "texto": "RESULTADOS GRAND K 2024 (KV-K12-K42)",
+    "url": "https://www.k42canarias.com/nueva/wp-content/uploads/2024/12/Clasificaciones-GRANDK-final-3.pdf"
+   },
+   {
+    "texto": "RESULTADOS GRAND K 2024 (KV-K12-K21)",
+    "url": "https://www.k42canarias.com/nueva/wp-content/uploads/2024/12/Clasificaciones-GRANDK-2-final.pdf"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.4874,
+   "lng": -16.31591
+  },
+  "url_oficial": "https://www.k42canarias.com/nueva/"
  },
  "carrera/karakateko-igoera-elgoibar/": {
   "comunidad": "País Vasco",
