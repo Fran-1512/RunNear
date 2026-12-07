@@ -7,6 +7,22 @@
     "lat": 38.99509,
     "lng": -1.85592
   },
+  "Albalat de la Ribera|Valencia": {
+    "lat": 39.20126,
+    "lng": -0.38665
+  },
+  "Alboraya|Valencia": {
+    "lat": 39.50101,
+    "lng": -0.34996
+  },
+  "Albuixech|Valencia": {
+    "lat": 39.54429,
+    "lng": -0.32478
+  },
+  "Alcabón|Toledo": {
+    "lat": 40.00378,
+    "lng": -4.3688
+  },
   "Alcalá de Henares|Madrid": {
     "lat": 40.48195,
     "lng": -3.36398
@@ -14,6 +30,10 @@
   "Alcalá del Júcar|Albacete": {
     "lat": 39.19289,
     "lng": -1.42899
+  },
+  "Alcantarilla|Murcia": {
+    "lat": 37.96806,
+    "lng": -1.21495
   },
   "Alcaraz|Albacete": {
     "lat": 38.66475,
@@ -87,6 +107,10 @@
     "lat": 40.56838,
     "lng": -3.26271
   },
+  "Badajoz|Badajoz": {
+    "lat": 38.87819,
+    "lng": -6.97011
+  },
   "Baiona|Pontevedra": {
     "lat": 42.08813,
     "lng": -8.84851
@@ -106,6 +130,10 @@
   "Boadilla del Monte|Madrid": {
     "lat": 40.40535,
     "lng": -3.87647
+  },
+  "Borja|Zaragoza": {
+    "lat": 41.83478,
+    "lng": -1.53302
   },
   "Brea de Aragón|Zaragoza": {
     "lat": 41.52323,
@@ -131,6 +159,10 @@
     "lat": 38.64433,
     "lng": 0.04601
   },
+  "Calzada de Oropesa|Toledo": {
+    "lat": 39.89786,
+    "lng": -5.27851
+  },
   "Campo de Criptana|Ciudad Real": {
     "lat": 39.40525,
     "lng": -3.12548
@@ -139,9 +171,25 @@
     "lat": 38.1047,
     "lng": -1.86112
   },
+  "Cardedeu|Barcelona": {
+    "lat": 41.63852,
+    "lng": 2.35584
+  },
   "Carmena|Toledo": {
     "lat": 39.92976,
     "lng": -4.40051
+  },
+  "Carranque|Toledo": {
+    "lat": 40.17026,
+    "lng": -3.90003
+  },
+  "Cartagena|Murcia": {
+    "lat": 37.6155,
+    "lng": -0.98751
+  },
+  "Casarrubios del Monte|Toledo": {
+    "lat": 40.18541,
+    "lng": -4.03771
   },
   "Castalla|Alicante": {
     "lat": 38.59572,
@@ -163,6 +211,10 @@
     "lat": 40.0423,
     "lng": -1.64803
   },
+  "Cebolla|Toledo": {
+    "lat": 39.94707,
+    "lng": -4.57265
+  },
   "Cehegin|Murcia": {
     "lat": 38.09251,
     "lng": -1.79875
@@ -171,9 +223,17 @@
     "lat": 39.59315,
     "lng": -0.9729
   },
+  "Chinchilla de Monte Aragon|Albacete": {
+    "lat": 39.07481,
+    "lng": -1.51568
+  },
   "Chinchilla de Monte-aragón|Albacete": {
     "lat": 38.88049,
     "lng": -1.58911
+  },
+  "Chiprana|Zaragoza": {
+    "lat": 41.25917,
+    "lng": -0.1738
   },
   "Ciudad Real|Ciudad Real": {
     "lat": 38.98542,
@@ -272,6 +332,10 @@
     "lat": 40.28248,
     "lng": -3.79234
   },
+  "Fuentes de Ebro|Zaragoza": {
+    "lat": 41.5114,
+    "lng": -0.62867
+  },
   "Gamonal|Toledo": {
     "lat": 39.96093,
     "lng": -4.95972
@@ -319,6 +383,10 @@
   "Hoya-gonzalo|Albacete": {
     "lat": 38.95776,
     "lng": -1.5561
+  },
+  "Hoyo de Manzanares|Madrid": {
+    "lat": 40.62273,
+    "lng": -3.90721
   },
   "Huelva|Huelva": {
     "lat": 37.25759,
@@ -391,6 +459,10 @@
   "Landete|Cuenca": {
     "lat": 39.90758,
     "lng": -1.3689
+  },
+  "Las Herencias|Toledo": {
+    "lat": 39.86787,
+    "lng": -4.92159
   },
   "Las Palmas|Las Palmas": {
     "lat": 28.12887,
@@ -468,6 +540,10 @@
     "lat": 40.15119,
     "lng": -3.91103
   },
+  "Madrigueras|Albacete": {
+    "lat": 39.22749,
+    "lng": -1.81676
+  },
   "Malagón|Ciudad Real": {
     "lat": 39.16891,
     "lng": -3.85145
@@ -488,6 +564,10 @@
     "lat": 41.0465,
     "lng": -2.20399
   },
+  "Marchamalo|Guadalajara": {
+    "lat": 40.66896,
+    "lng": -3.20135
+  },
   "Medina de las Torres|Badajoz": {
     "lat": 38.34143,
     "lng": -6.41184
@@ -495,6 +575,10 @@
   "Membrilla|Ciudad Real": {
     "lat": 38.97248,
     "lng": -3.3465
+  },
+  "Miguel Esteban|Toledo": {
+    "lat": 39.52605,
+    "lng": -3.07619
   },
   "Miguelturra|Ciudad Real": {
     "lat": 38.96481,
@@ -507,6 +591,10 @@
   "Mirandilla|Badajoz": {
     "lat": 39.00082,
     "lng": -6.28981
+  },
+  "Mira|Cuenca": {
+    "lat": 39.72106,
+    "lng": -1.43952
   },
   "Mohedas de la Jara|Toledo": {
     "lat": 39.6042,
@@ -524,6 +612,10 @@
     "lat": 41.57113,
     "lng": -0.95135
   },
+  "Montearagón|Toledo": {
+    "lat": 39.9644,
+    "lng": -4.63107
+  },
   "Monzón|Zaragoza": {
     "lat": 41.14815,
     "lng": -0.66735
@@ -540,6 +632,10 @@
     "lat": 39.68322,
     "lng": -3.77278
   },
+  "Motilla del Palancar|Cuenca": {
+    "lat": 39.56333,
+    "lng": -1.91145
+  },
   "Motril|Granada": {
     "lat": 36.74509,
     "lng": -3.52077
@@ -548,6 +644,10 @@
     "lat": 37.93475,
     "lng": -1.1131
   },
+  "Muskiz|Bizkaia": {
+    "lat": 43.32304,
+    "lng": -3.1243
+  },
   "Málaga|Málaga": {
     "lat": 36.76479,
     "lng": -4.4422
@@ -555,6 +655,10 @@
   "Méntrida|Toledo": {
     "lat": 40.2379,
     "lng": -4.19455
+  },
+  "Mérida|Badajoz": {
+    "lat": 38.95431,
+    "lng": -6.35048
   },
   "Navalmoral de la Mata|Cáceres": {
     "lat": 39.89155,
@@ -604,6 +708,10 @@
     "lat": 39.91723,
     "lng": -5.17475
   },
+  "Oviedo|Asturias": {
+    "lat": 43.35335,
+    "lng": -5.87951
+  },
   "Palma de Mallorca|Baleares": {
     "lat": 39.56958,
     "lng": 2.65007
@@ -629,6 +737,10 @@
   "Piedrabuena|Ciudad Real": {
     "lat": 39.03446,
     "lng": -4.17533
+  },
+  "Pinto|Madrid": {
+    "lat": 40.24099,
+    "lng": -3.70051
   },
   "Polán|Toledo": {
     "lat": 39.78886,
@@ -682,6 +794,10 @@
     "lat": 40.59267,
     "lng": -4.14716
   },
+  "San Mateo de Gállego|Zaragoza": {
+    "lat": 41.83163,
+    "lng": -0.76562
+  },
   "San Pablo de los Montes|Toledo": {
     "lat": 39.54038,
     "lng": -4.32984
@@ -726,6 +842,10 @@
     "lat": 39.67979,
     "lng": -3.97761
   },
+  "Sot de Ferrer|Castellón": {
+    "lat": 39.80484,
+    "lng": -0.41032
+  },
   "Talavera de la Reina|Toledo": {
     "lat": 39.95224,
     "lng": -4.89018
@@ -733,6 +853,10 @@
   "Talavera la Nueva|Toledo": {
     "lat": 39.93528,
     "lng": -4.89177
+  },
+  "Talayuelas|Cuenca": {
+    "lat": 39.84936,
+    "lng": -1.28372
   },
   "Tarancón|Cuenca": {
     "lat": 40.00861,
@@ -810,6 +934,10 @@
     "lat": 41.78603,
     "lng": -0.85652
   },
+  "Villanueva de la Jara|Cuenca": {
+    "lat": 39.43993,
+    "lng": -1.95355
+  },
   "Villanueva de la Torre|Guadalajara": {
     "lat": 40.59265,
     "lng": -3.30402
@@ -829,6 +957,10 @@
   "Villaviciosa de Odón|Madrid": {
     "lat": 40.35738,
     "lng": -3.90023
+  },
+  "Xeraco|Valencia": {
+    "lat": 39.03319,
+    "lng": -0.2152
   },
   "Xixona|Alicante": {
     "lat": 38.53927,
@@ -861,6 +993,10 @@
   "Zaragoza|Zaragoza": {
     "lat": 41.69158,
     "lng": -0.91013
+  },
+  "Zaramillo|Bizkaia": {
+    "lat": 43.23308,
+    "lng": -3.01458
   },
   "madrid|Madrid": {
     "lat": 40.41678,
