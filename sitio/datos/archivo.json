@@ -9589,6 +9589,31 @@
   },
   "url_oficial": "https://www.orycronsport.com/competiciones/52154"
  },
+ "carrera/carrera-popular-rute-en-navidad/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-07",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-popular-rute-en-navidad",
+  "municipio": "Rute",
+  "nombre": "Carrera Popular Rute en Navidad",
+  "provincia": "Córdoba",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.32494,
+   "lng": -4.37065
+  },
+  "url_oficial": "https://web.faalive.com/ch/2026/14408/"
+ },
  "carrera/carrera-popular-san-roque-contra-la-violencia-de-genero/": {
   "comunidad": "Andalucía",
   "fecha": "2026-11-21",

@@ -1,7 +1,7 @@
 {
  "calendario/": [
-  "1068eedd8824",
-  "2026-12-07"
+  "d666d3fcc22d",
+  "2026-12-08"
  ],
  "calendario/abril-2027/": [
   "bbc9e594d21e",
@@ -12,8 +12,8 @@
   "2026-12-01"
  ],
  "calendario/andalucia/": [
-  "c0cc098b3b3d",
-  "2026-12-07"
+  "d239d068b344",
+  "2026-12-08"
  ],
  "calendario/andalucia/almeria/": [
   "62c6a88eb9bd",
@@ -24,8 +24,8 @@
   "2026-12-07"
  ],
  "calendario/andalucia/cordoba/": [
-  "3a347478e46f",
-  "2026-12-07"
+  "d1ab387a371e",
+  "2026-12-08"
  ],
  "calendario/andalucia/granada/": [
   "23c7a7394a93",
@@ -196,8 +196,8 @@
   "2026-12-07"
  ],
  "calendario/diciembre-2026/": [
-  "aa8c30c9fc3d",
-  "2026-12-07"
+  "577682f65750",
+  "2026-12-08"
  ],
  "calendario/enero-2027/": [
   "4e12b8d62cf9",
@@ -795,10 +795,6 @@
   "adb365620313",
   "2026-11-26"
  ],
- "carrera/apuko-igoera-zaramillo/": [
-  "6b161be31555",
-  "2026-12-07"
- ],
  "carrera/aragon-sur-teruel/": [
   "6b5dd8e8c99a",
   "2026-11-02"
@@ -924,8 +920,8 @@
   "2026-11-20"
  ],
  "carrera/backyard-ultra-los-verdaderos-heroes-la-culata/": [
-  "c403fefee798",
-  "2026-12-05"
+  "3ea7cdbb5412",
+  "2026-12-08"
  ],
  "carrera/barbano-corre-puebla-de-la-calzada/": [
   "e409770ffe69",
@@ -1030,10 +1026,6 @@
  "carrera/cabrilenca-cabrils/": [
   "fcd84c9c7198",
   "2026-11-20"
- ],
- "carrera/calamorro-skyrace-benalmadena/": [
-  "efbfcd171a43",
-  "2026-12-07"
  ],
  "carrera/cami-bandolers-senija/": [
   "00b31de86507",
@@ -3190,10 +3182,6 @@
  "carrera/cursa-dels-firals-de-bellvis/": [
   "9c8522d1efe6",
   "2026-10-27"
- ],
- "carrera/cursa-dels-nassos-barcelona/": [
-  "243895d180ea",
-  "2026-12-07"
  ],
  "carrera/cursa-dels-nassos-oliana/": [
   "2f23f5983954",
