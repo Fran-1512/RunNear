@@ -5093,7 +5093,6 @@
   "municipio": "Yepes",
   "nombre": "X Carrera Amafi Run de Yepes.",
   "provincia": "Toledo",
-  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.91774,
@@ -5742,6 +5741,31 @@
   },
   "url_oficial": "https://idjinscripciones.burgos.es/inscripcion/ii-carrera-cruzando-miranda/"
  },
+ "carrera/carrera-cuatro-santos-y-marcha-solidaria-santa-lucia/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-cuatro-santos-y-marcha-solidaria",
+  "municipio": "Santa Lucia",
+  "nombre": "Carrera Cuatro Santos y Marcha Solidaria",
+  "provincia": "Murcia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.59718,
+   "lng": -0.97066
+  },
+  "url_oficial": "https://www.babelsport.com/evento/4-santos-2026/Reglamento/"
+ },
  "carrera/carrera-de-empresas-de-el-norte-de-castilla-valladolid/": {
   "comunidad": "Castilla y León",
   "distancia_km": 6.0,
@@ -6180,6 +6204,31 @@
   },
   "url_oficial": "https://multiesport.es/event/ix-carrera-de-papa-noel-asociacion-de-comerciantes-la-florida/"
  },
+ "carrera/carrera-de-s-hostal-de-montuiri/": {
+  "comunidad": "Baleares",
+  "distancia_km": 21.0,
+  "distancias_km": [
+   21.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-de-shostal-de-montuiri",
+  "municipio": "Montuiri",
+  "nombre": "Carrera de S'Hostal de Montuïri",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.56787,
+   "lng": 2.98193
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566150"
+ },
  "carrera/carrera-del-azafran-monreal-del-campo/": {
   "comunidad": "Aragón",
   "fecha": "2026-10-25",
@@ -6282,12 +6331,16 @@
   "provincia": "Alicante",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=XII%20Carrera%20del%20Pavo%20y%20Papa%20Noel%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxii-carrera-del-pavo-y-papa-noel"
+   },
+   {
     "texto": "Clasificación 5K",
     "url": "https://alcanzatumeta.es/uploads/resultados/6c7166126712176f216cb46b1ff72bc34005390f.pdf"
    },
    {
     "texto": "Clasificación 10K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/338024446be0c183f30047e63afce4eefa9e6e71.pdf"
+    "url": "https://alcanzatumeta.es/uploads/resultados/5dfbe400a2dd418f697da72bd0aafe78fa005ef7.pdf"
    },
    {
     "texto": "Reglamento ↗",
@@ -6300,10 +6353,6 @@
    {
     "texto": "Resultados_10K",
     "url": "https://alcanzatumeta.es/uploads/resultados/47f00d018f23b700c9b6b5a480f4f88a.pdf"
-   },
-   {
-    "texto": "CLASIFICACIÓN GENERAL 5K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/cfeca4309f8b6b3181de744b15fa6cb0.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -8882,6 +8931,32 @@
    "lng": -2.68224
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14565/"
+ },
+ "carrera/carrera-popular-la-tercia-memorial-la-huella-de-carolina-gea-y-truyols/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-popular-la-tercia-memorial-la-huella-de-carolina",
+  "municipio": "Gea y Truyols",
+  "nombre": "Carrera Popular la Tercia Memorial la Huella de Carolina",
+  "precio_desde": 20.0,
+  "provincia": "Murcia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.85313,
+   "lng": -1.0292
+  },
+  "url_oficial": "https://www.babelsport.com/evento/la-tercia-2026/Reglamento/"
  },
  "carrera/carrera-popular-la-villa-de-don-fadrique/": {
   "comunidad": "Castilla-La Mancha",
@@ -11939,6 +12014,39 @@
   },
   "url_oficial": "https://ruta091.es/carrera/carrera-solidaria-ruta-091-ecija-2026"
  },
+ "carrera/carrera-solidaria-ruta-091-elche/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-solidaria-ruta-091-elche",
+  "municipio": "Elche",
+  "nombre": "Carrera Solidaria Ruta 091 Elche",
+  "plazas_max": 1300,
+  "precio_desde": 12.0,
+  "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://ruta091.es/resultados"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.26993,
+   "lng": -0.71256
+  },
+  "url_oficial": "https://ruta091.es/carrera/carrera-solidaria-ruta-091-elche-2026"
+ },
  "carrera/carrera-solidaria-ruta-091-madrid-policia-nacional/": {
   "comunidad": "Comunidad de Madrid",
   "fecha": "2026-10-18",
@@ -14403,6 +14511,37 @@
   },
   "url_oficial": "https://cagranollers.com/cros-internacional/"
  },
+ "carrera/cros-de-malgrat-malgrat-de-mar/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cros-de-malgrat",
+  "municipio": "Malgrat de Mar",
+  "nombre": "Cros de Malgrat",
+  "provincia": "Barcelona",
+  "resultados": [
+   {
+    "texto": "Classificació provisional lliga 2026",
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Malgrat.pdf"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.6455,
+   "lng": 2.74388
+  },
+  "url_oficial": "https://gesport.cat/circuit-maresmenc-cros/"
+ },
  "carrera/cros-de-pineda-pineda-de-mar/": {
   "comunidad": "Cataluña",
   "distancia_km": 5.0,
@@ -14424,7 +14563,7 @@
   "resultados": [
    {
     "texto": "Classificació provisional lliga 2026",
-    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Pineda.pdf"
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Malgrat.pdf"
    }
   ],
   "tipo": "popular",
@@ -15087,6 +15226,29 @@
    "lng": -4.85077
   },
   "url_oficial": "https://www.corredorespopulares.es/inscripcion/circuito_cross_miguel_rios/index.php"
+ },
+ "carrera/cross-de-las-penas-de-tafalla/": {
+  "comunidad": "Navarra",
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "12:00",
+  "id": "rl-cross-de-las-penas-de-tafalla",
+  "municipio": "Tafalla",
+  "nombre": "Cross de las Peñas de Tafalla",
+  "precio_desde": 15.0,
+  "provincia": "Navarra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.5268,
+   "lng": -1.67768
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/xlvii-cross-de-las-penas-de-tafalla-2026"
  },
  "carrera/cross-de-los-dolores-los-gabatos/": {
   "comunidad": "Región de Murcia",
@@ -15830,6 +15992,31 @@
    "lng": -1.85592
   },
   "url_oficial": "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2129&arg_tipo=eventos&arg_year=2026&arg_month=10"
+ },
+ "carrera/cross-nacional-ayuntamiento-de-cantimpalos/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 9.0,
+  "distancias_km": [
+   9.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-nacional-ayuntamiento-de-cantimpalos",
+  "municipio": "Cantimpalos",
+  "nombre": "Cross Nacional Ayuntamiento de Cantimpalos",
+  "provincia": "Segovia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.07423,
+   "lng": -4.15849
+  },
+  "url_oficial": "https://crosscantimpalos.com/"
  },
  "carrera/cross-nocturno-10k-ciudad-de-coria/": {
   "comunidad": "Extremadura",
@@ -16692,6 +16879,32 @@
   "nombre": "Cross Urbano Guardamar Del Segura",
   "precio_desde": 12.0,
   "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "CLASIFICACIÓN GENERAL",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1796582358_U+4RJ1U.DK.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN GENERAL FEMENINA",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1796582367_236TK$3LC0.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN CATEGORÍAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1796582373_8G9P529-9G.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN DISTINTAS CAPACIDADES",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1796582381_6C40W57BF1.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN LOCAL MASCULINO",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1796582391_-FI8LOH13.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN LOCAL FEMENINA",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1796582398_1-5K851RSU.pdf"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 38.0834,
@@ -17621,6 +17834,31 @@
   },
   "url_oficial": "https://www.caparets.com/la-cursa"
  },
+ "carrera/cursa-de-quintos-aiguafreda/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 12.0,
+  "distancias_km": [
+   12.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-de-quintos",
+  "municipio": "Aiguafreda",
+  "nombre": "Cursa de Quintos",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.76839,
+   "lng": 2.25138
+  },
+  "url_oficial": "https://www.9hsports.cat/ca/informacio_cursa/1303"
+ },
  "carrera/cursa-de-sa-galleta-inca/": {
   "comunidad": "Baleares",
   "distancia_km": 7.0,
@@ -17996,6 +18234,31 @@
    "lng": 2.62257
   },
   "url_oficial": "https://www.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7380188"
+ },
+ "carrera/cursa-des-tro-villafranca-de-bonany/": {
+  "comunidad": "Baleares",
+  "distancia_km": 15.0,
+  "distancias_km": [
+   15.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-des-tro-vilafranca-de-bonany",
+  "municipio": "Villafranca de Bonany",
+  "nombre": "Cursa Des Tro",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.56947,
+   "lng": 3.08874
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566121"
  },
  "carrera/cursa-entrepobles-la-garrotxa-olot/": {
   "comunidad": "Cataluña",
@@ -18501,6 +18764,32 @@
   },
   "url_oficial": "https://cornellaatletic.com/la-de-deu/"
  },
+ "carrera/cursa-popular-de-porqueres-sant-vincenc-de-camos/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-popular-de-porqueres",
+  "municipio": "Sant Vincenç de Camós",
+  "nombre": "Cursa Popular de Porqueres",
+  "provincia": "Girona",
+  "resultados_web": "https://cursesplaestany.cat/premis/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.09415,
+   "lng": 2.76707
+  },
+  "url_oficial": "https://cursesplaestany.cat/cursa-popular-porqueres/"
+ },
  "carrera/cursa-popular-igualada/": {
   "comunidad": "Cataluña",
   "distancia_km": 5.0,
@@ -18558,6 +18847,33 @@
    "lng": 2.16857
   },
   "url_oficial": "https://www.cursasantmarti.cat/"
+ },
+ "carrera/cursa-popular-solidaria-beniarjo/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-popular-solidaria-beniarjo",
+  "municipio": "Beniarjó",
+  "nombre": "Cursa Popular Solidària Beniarjó",
+  "precio_desde": 5.0,
+  "provincia": "Valencia",
+  "resultados_web": "https://crono4sports.com/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.93263,
+   "lng": -0.1866
+  },
+  "url_oficial": "https://crono4sports.com/evento/xiv-cursa-popular-solidaria-beniarjo"
  },
  "carrera/cursa-popular-vila-de-sant-boi-sant-boi-de-llobregat/": {
   "comunidad": "Cataluña",
@@ -20496,6 +20812,32 @@
    "lng": -1.24218
   },
   "url_oficial": "https://web.rockthesport.com/es/event/en-marcha-contra-el-cancer-luceni-2026"
+ },
+ "carrera/en-marcha-contra-el-cancer-maella/": {
+  "comunidad": "Aragón",
+  "distancia_km": 16.0,
+  "distancias_km": [
+   16.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:00",
+  "id": "rl-en-marcha-contra-el-cancer-maella",
+  "municipio": "Maella",
+  "nombre": "En Marcha Contra el Cáncer Maella",
+  "provincia": "Zaragoza",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.12306,
+   "lng": 0.13955
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/en-marcha-contra-el-cancer-maella-2026"
  },
  "carrera/en-marcha-contra-el-cancer-mainar/": {
   "comunidad": "Aragón",
@@ -25714,6 +26056,31 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/media-maraton-y-10k-comarca-de-valdejalon-2026"
  },
+ "carrera/media-maraton-concello-de-vilagarcia-de-arousa/": {
+  "comunidad": "Galicia",
+  "distancia_km": 21.0,
+  "distancias_km": [
+   21.0
+  ],
+  "fecha": "2026-12-08",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-media-maraton-concello-de-vilagarcia-de-arousa",
+  "municipio": "Vilagarcía de Arousa",
+  "nombre": "Media Maratón Concello de Vilagarcía de Arousa",
+  "provincia": "Pontevedra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.59615,
+   "lng": -8.76699
+  },
+  "url_oficial": "https://www.carreirasgalegas.com/events/iv-media-maraton-concello-de-vilagarcia-de-arousa-cto-xunta-de-galicia-de-media-maraton/a9akwglB"
+ },
  "carrera/media-maraton-cordoba/": {
   "comunidad": "Andalucía",
   "distancia_km": 21.097,
@@ -26652,16 +27019,20 @@
   "provincia": "Murcia",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=XX%20Media%20Marat%C3%B3n%2C%20XIII%2011K%20Villa%20de%20Torre%20Pacheco%20Y%20III%205K%20Saludables%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxx-media-maraton-xiii-11k-villa-de-torre-pacheco-y-iii-5k-saludables"
+   },
+   {
     "texto": "Clasificación 5K",
     "url": "https://alcanzatumeta.es/uploads/resultados/1bc1ec14005e2323dade55209a9f7315d8005d1c.pdf"
    },
    {
     "texto": "Clasificación MEDIA MARATÓN",
-    "url": "https://alcanzatumeta.es/uploads/resultados/a4d541dcfab2895efe40cd19d7cefaec56e9f44d.pdf"
+    "url": "https://alcanzatumeta.es/uploads/resultados/b5bf027e5891e69b0b36d1dc3db2534c002657ab.pdf"
    },
    {
     "texto": "Clasificación 11K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/a64e3aa7efd7506dfb63ed63234e1f5de79aed18.pdf"
+    "url": "https://alcanzatumeta.es/uploads/resultados/6a3856f521e6e01e29d5d3e3d64c8b02f0fe196e.pdf"
    },
    {
     "texto": "Reglamento ↗",
@@ -26670,10 +27041,6 @@
    {
     "texto": "MEDIA MARATÓN CAMPEONATO REGIONAL",
     "url": "https://alcanzatumeta.es/uploads/resultados/f2db6bc70d9d14abea7848474c25b58e.pdf"
-   },
-   {
-    "texto": "MEDIA MARATÓN",
-    "url": "https://alcanzatumeta.es/uploads/resultados/72791bd8aaa6b01cfd5bb954c534e6f4.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
