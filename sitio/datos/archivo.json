@@ -21645,6 +21645,16 @@
   "municipio": "Portugalete",
   "nombre": "Gabonetako Krosa de Portugalete y Memorial Javi Mendoza",
   "provincia": "Bizkaia",
+  "resultados": [
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/xxvii-gabonetako-krosa-de-portugalete-y-xi-memorial-javi-mendoza/6b153756-8ba8-47c1-ab57-409dac1f23f3/rankings"
+   },
+   {
+    "texto": "View results",
+    "url": "https://sportmaniacs.com/en/races/xxvii-gabonetako-krosa-de-portugalete-y-xi-memorial-javi-mendoza/6b153756-d164-490a-9372-4db7ac1f0694/rankings"
+   }
+  ],
   "resultados_web": "https://sportmaniacs.com/en/results",
   "tipo": "popular",
   "ubicacion": {
@@ -22906,24 +22916,24 @@
     "url": "https://wa.me/?text=4%C2%BA%20Jornada%20de%20la%20Liga%20Regional%20de%20Campo%20a%20Trav%C3%A9s%202027.%20San%20Pedro%20del%20Pinatar%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2F4o-jornada-de-la-liga-regional-de-campo-a-traves-2027-san-pedro-del-pinatar"
    },
    {
-    "texto": "Clasificación SUB 20 Y MASTER MASCULINO",
-    "url": "https://alcanzatumeta.es/uploads/resultados/7433ee3e74c43188cb3842aff832b61fdfa6c101.pdf"
+    "texto": "CLASIFICACIONES GLOBALES (POR CARRERAS)",
+    "url": "https://alcanzatumeta.es/uploads/resultados/be0901062b10fcf26b7ded625ae295dca584dbab0009c028.pdf"
    },
    {
-    "texto": "Clasificación POPULAR MASCULINO",
-    "url": "https://alcanzatumeta.es/uploads/resultados/fda5674ff1bca8355444367b12a8e9af8ccc4840.pdf"
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/bcd61bdcf7c7fddc5339a99bbdeccca8b5698d8db51d33fc.pdf"
    },
    {
-    "texto": "Clasificación SUB 23 Y SENIOR MASCULINO Y FEMENINA",
-    "url": "https://alcanzatumeta.es/uploads/resultados/8f9a5fd6917d0c24e459aa4f9c5967657183fbb8.pdf"
+    "texto": "COPA DE CLUBES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/c7e7bf7493681ec904c3ae96da4227f5.pdf"
    },
    {
-    "texto": "Clasificación POPULAR FEMENINA",
-    "url": "https://alcanzatumeta.es/uploads/resultados/6d50c15fc48d1067dc332a78178527f5f9c9dc0e.pdf"
+    "texto": "SUB8 Y SUB10 MASCULINO",
+    "url": "https://alcanzatumeta.es/uploads/resultados/a73d50c892bade23a82166315b5c3ff5.pdf"
    },
    {
-    "texto": "Clasificación SUB 16 MASCULINO Y FEMENINA",
-    "url": "https://alcanzatumeta.es/uploads/resultados/56d178c4e4c65224f50cf2c906eba2416140a0ef.pdf"
+    "texto": "SUB8 Y SUB 10 FEMENINA",
+    "url": "https://alcanzatumeta.es/uploads/resultados/30c40863c2bbb7c3e6393e373473c27c.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",

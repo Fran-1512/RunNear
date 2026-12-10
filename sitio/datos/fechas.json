@@ -1,7 +1,7 @@
 {
  "calendario/": [
-  "a0ad513f104f",
-  "2026-12-09"
+  "217628348f9d",
+  "2026-12-10"
  ],
  "calendario/abril-2027/": [
   "bbc9e594d21e",
@@ -88,28 +88,28 @@
   "2026-12-06"
  ],
  "calendario/castilla-la-mancha/": [
-  "b54815c57915",
-  "2026-12-07"
+  "111bafd5386c",
+  "2026-12-10"
  ],
  "calendario/castilla-la-mancha/albacete/": [
   "fd9d830b56bd",
   "2026-12-07"
  ],
  "calendario/castilla-la-mancha/ciudad-real/": [
-  "08d835f07f64",
-  "2026-12-06"
+  "6bbebeacfc54",
+  "2026-12-10"
  ],
  "calendario/castilla-la-mancha/cuenca/": [
-  "653094f52b40",
-  "2026-12-05"
+  "92c593efdd2f",
+  "2026-12-10"
  ],
  "calendario/castilla-la-mancha/guadalajara/": [
-  "b25167e77cba",
-  "2026-12-06"
+  "892ab0488173",
+  "2026-12-10"
  ],
  "calendario/castilla-la-mancha/toledo/": [
-  "19c20e1a6de0",
-  "2026-12-07"
+  "05a2e30d0e37",
+  "2026-12-10"
  ],
  "calendario/castilla-y-leon/": [
   "b6ca81012183",
@@ -196,8 +196,8 @@
   "2026-12-09"
  ],
  "calendario/diciembre-2026/": [
-  "abd60fa9dbda",
-  "2026-12-09"
+  "c3156baf7bd1",
+  "2026-12-10"
  ],
  "calendario/enero-2027/": [
   "4e12b8d62cf9",
@@ -216,8 +216,8 @@
   "2026-12-06"
  ],
  "calendario/febrero-2027/": [
-  "3baa93e3576f",
-  "2026-12-07"
+  "7ccff98c1aaf",
+  "2026-12-10"
  ],
  "calendario/fin-de-semana/": [
   "6c2aa085a4f1",
@@ -256,8 +256,8 @@
   "2026-12-06"
  ],
  "calendario/marzo-2027/": [
-  "326bdbd4b326",
-  "2026-12-06"
+  "85cb29a262a0",
+  "2026-12-10"
  ],
  "calendario/mayo-2027/": [
   "e59902a7c57e",
@@ -272,8 +272,8 @@
   "2026-12-09"
  ],
  "calendario/noviembre-2027/": [
-  "09d02bc931ea",
-  "2026-12-06"
+  "c0f8b19e62c9",
+  "2026-12-10"
  ],
  "calendario/octubre-2027/": [
   "07643d9d08bb",
@@ -328,16 +328,16 @@
   "2026-12-09"
  ],
  "carrera/100x100half-empuriabrava/": [
-  "65923f7c2aa7",
-  "2026-11-30"
+  "6ba8bc67f84c",
+  "2026-12-10"
  ],
  "carrera/100x100half-estartit/": [
-  "a36ce51242d4",
-  "2026-12-06"
+  "3dd6bf8a1439",
+  "2026-12-10"
  ],
  "carrera/100x100half-platja-aro-platja-d-aro/": [
-  "8a784689e12e",
-  "2026-12-06"
+  "b92d3da2de7f",
+  "2026-12-10"
  ],
  "carrera/100x100half-sant-feliu-de-guixols/": [
   "c47d9b2010b1",
@@ -390,6 +390,10 @@
  "carrera/10k-ciudad-de-astorga/": [
   "d3391068721f",
   "2026-11-19"
+ ],
+ "carrera/10k-ciudad-de-guadalajara/": [
+  "dcb1e0b7cf79",
+  "2026-12-10"
  ],
  "carrera/10k-ciudad-de-teruel/": [
   "c23d65abf3b6",
@@ -1276,8 +1280,8 @@
   "2026-10-24"
  ],
  "carrera/carrera-de-la-matanza-los-navalucillos/": [
-  "fa0500a2eb91",
-  "2026-12-07"
+  "18a2afaa3dd8",
+  "2026-12-10"
  ],
  "carrera/carrera-de-la-mola-novelda-la-estacion/": [
   "1b79dfd4e894",
@@ -1603,6 +1607,10 @@
   "9ddfc141f145",
   "2026-11-24"
  ],
+ "carrera/carrera-nocturna-de-las-cuestas-camarena/": [
+  "49de2f9c9cb7",
+  "2026-12-10"
+ ],
  "carrera/carrera-nocturna-running-alcolea-cordoba/": [
   "bbd3c105a3f5",
   "2026-11-08"
@@ -1868,8 +1876,8 @@
   "2026-11-09"
  ],
  "carrera/carrera-popular-paces-villarta-de-san-juan/": [
-  "dd0febc97adc",
-  "2026-12-07"
+  "0324cf8e42ca",
+  "2026-12-10"
  ],
  "carrera/carrera-popular-palomares-del-rio/": [
   "31885d07ecd8",
@@ -2204,8 +2212,8 @@
   "2026-11-16"
  ],
  "carrera/carrera-solidaria-divina-pastora-san-fernando/": [
-  "330dcf8581e7",
-  "2026-12-07"
+  "a2c7c7673347",
+  "2026-12-10"
  ],
  "carrera/carrera-solidaria-ermita-de-san-blas-cebolla/": [
   "3802e5570b34",
@@ -2302,6 +2310,10 @@
  "carrera/carrera-solidaria-san-silvestre-aljaraque/": [
   "0f0aba535876",
   "2026-11-23"
+ ],
+ "carrera/carrera-solidaria-urda/": [
+  "663c17c9a254",
+  "2026-12-10"
  ],
  "carrera/carrera-solidaria-virgen-de-los-dolores-ricote/": [
   "60801f7c0b13",
@@ -3691,6 +3703,10 @@
   "f9ba4eb4efaa",
   "2026-11-09"
  ],
+ "carrera/el-privilegio-100-millas-piedrabuena/": [
+  "077f9727d714",
+  "2026-12-10"
+ ],
  "carrera/elche-night-race/": [
   "8283f85a042d",
   "2026-11-16"
@@ -3828,8 +3844,8 @@
   "2026-12-03"
  ],
  "carrera/gabonetako-krosa-de-portugalete-y-memorial-javi-mendoza/": [
-  "83d92bc6df25",
-  "2026-12-04"
+  "2554be59e81b",
+  "2026-12-10"
  ],
  "carrera/galar-trail-2-0/": [
   "2b51e08327c9",
@@ -4296,8 +4312,8 @@
   "2026-11-30"
  ],
  "carrera/la-rompepiernas-espiel-belmez/": [
-  "9a2154aff275",
-  "2026-12-03"
+  "d979193df15b",
+  "2026-12-10"
  ],
  "carrera/la-sertoriana-huesca/": [
   "531cf2cf4aa1",
@@ -4392,8 +4408,8 @@
   "2026-12-07"
  ],
  "carrera/legua-solidaria-carranque/": [
-  "3959ecf636a0",
-  "2026-12-07"
+  "325aadba780f",
+  "2026-12-10"
  ],
  "carrera/legua-urbana-de-yuncos/": [
   "5569c754411c",
@@ -5871,6 +5887,10 @@
   "d8ff9dd44834",
   "2026-11-22"
  ],
+ "carrera/san-silvestre-cebollana/": [
+  "5ee25e5e6e11",
+  "2026-12-10"
+ ],
  "carrera/san-silvestre-cerceda/": [
   "bf2ee3e23eb6",
   "2026-12-06"
@@ -6235,6 +6255,10 @@
   "589910b5dd3c",
   "2026-11-24"
  ],
+ "carrera/san-silvestre-nambroca/": [
+  "d6b489ae11ee",
+  "2026-12-10"
+ ],
  "carrera/san-silvestre-navacerrada/": [
   "aeb0f0f5d86f",
   "2026-11-23"
@@ -6363,6 +6387,10 @@
   "a910104be0aa",
   "2026-11-20"
  ],
+ "carrera/san-silvestre-solidaria-j-manuel-jimenez-las-mesas/": [
+  "e49cc02b7587",
+  "2026-12-10"
+ ],
  "carrera/san-silvestre-solidaria-pobla-de-farnals-puebla-de-farnals/": [
   "6730fb6da073",
   "2026-10-24"
@@ -6462,6 +6490,10 @@
  "carrera/san-silvestre-villacana-villanueva-de-la-serena/": [
   "df95829d48d9",
   "2026-11-20"
+ ],
+ "carrera/san-silvestre-villacanera-villacanas/": [
+  "bf2d50b8d924",
+  "2026-12-10"
  ],
  "carrera/san-silvestre-villarcayesa-villarcayo/": [
   "4517ccad0783",
@@ -7128,8 +7160,8 @@
   "2026-12-06"
  ],
  "carrera/trail-do-aloia-tuy/": [
-  "57f013ca8acd",
-  "2026-12-04"
+  "e943b2a3bebd",
+  "2026-12-10"
  ],
  "carrera/trail-do-nocedo-beluso/": [
   "bcd65b9f62c9",
@@ -7424,8 +7456,8 @@
   "2026-11-23"
  ],
  "carrera/trail-san-pablo-san-pablo-de-los-montes/": [
-  "6917f1fee6e5",
-  "2026-12-07"
+  "1b6a4a3c4d44",
+  "2026-12-10"
  ],
  "carrera/trail-san-silvestre-les-ferreries-borriol/": [
   "0521a569fa77",
