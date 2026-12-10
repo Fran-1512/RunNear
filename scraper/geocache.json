@@ -167,6 +167,10 @@
     "lat": 39.89786,
     "lng": -5.27851
   },
+  "Camarena|Toledo": {
+    "lat": 40.09258,
+    "lng": -4.12125
+  },
   "Campo de Criptana|Ciudad Real": {
     "lat": 39.40525,
     "lng": -3.12548
@@ -468,6 +472,10 @@
     "lat": 39.86787,
     "lng": -4.92159
   },
+  "Las Mesas|Cuenca": {
+    "lat": 39.388,
+    "lng": -2.76452
+  },
   "Las Palmas|Las Palmas": {
     "lat": 28.12887,
     "lng": -15.4349
@@ -663,6 +671,10 @@
   "Mérida|Badajoz": {
     "lat": 38.95431,
     "lng": -6.35048
+  },
+  "Nambroca|Toledo": {
+    "lat": 39.79784,
+    "lng": -3.94446
   },
   "Navalmoral de la Mata|Cáceres": {
     "lat": 39.89155,
@@ -898,6 +910,10 @@
     "lat": 39.60115,
     "lng": -3.61391
   },
+  "Urda|Toledo": {
+    "lat": 39.3676,
+    "lng": -3.73137
+  },
   "Uña|Cuenca": {
     "lat": 40.22311,
     "lng": -1.97756
@@ -921,6 +937,10 @@
   "Vila-Seca|Tarragona": {
     "lat": 41.11093,
     "lng": 1.14496
+  },
+  "Villacañas|Toledo": {
+    "lat": 39.62138,
+    "lng": -3.3393
   },
   "Villafranca de los Caballeros|Toledo": {
     "lat": 39.4263,
