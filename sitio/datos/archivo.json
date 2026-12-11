@@ -15347,6 +15347,34 @@
   },
   "url_oficial": "https://www.chiplevante.com/es/prueba/cross-de-montana-subida-al-cabezo-negro-albatera-1101-2026"
  },
+ "carrera/cross-de-navidad-de-la-armada-los-gabatos/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-10",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-de-navidad-de-la-armada",
+  "municipio": "Los Gabatos",
+  "nombre": "Cross de Navidad de la Armada",
+  "plazas_max": 250,
+  "precio_desde": 12.0,
+  "provincia": "Murcia",
+  "resultados_web": "https://www.lineadesalida.net/resultados/xvii-cross-de-navidad-de-la-armada",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.63986,
+   "lng": -1.00751
+  },
+  "url_oficial": "https://www.lineadesalida.net/carreras/xviii-cross-de-navidad-de-la-armada"
+ },
  "carrera/cross-de-puente-genil/": {
   "comunidad": "Andalucía",
   "fecha": "2026-11-22",
@@ -35392,6 +35420,28 @@
    "lng": 2.23817
   },
   "url_oficial": "https://www.upxictrail.com/"
+ },
+ "carrera/upground-relays-lerida/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-10",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-upground-relays",
+  "municipio": "Lérida",
+  "nombre": "Upground Relays",
+  "precio_desde": 15.0,
+  "provincia": "Lleida",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.61772,
+   "lng": 0.62002
+  },
+  "url_oficial": "https://iter5.cat/inscripcions/formCursa.php?id=2312"
  },
  "carrera/urban-trail-moral-extreme-moral-de-calatrava/": {
   "comunidad": "Castilla-La Mancha",
