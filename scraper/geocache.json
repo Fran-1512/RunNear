@@ -496,6 +496,10 @@
     "lat": 39.35619,
     "lng": -1.71576
   },
+  "Letur|Albacete": {
+    "lat": 38.36614,
+    "lng": -2.10091
+  },
   "León|León": {
     "lat": 42.59345,
     "lng": -5.56164
@@ -740,6 +744,10 @@
   "Pareja|Guadalajara": {
     "lat": 40.55624,
     "lng": -2.64971
+  },
+  "Parque Lineal del Manzanares|Madrid": {
+    "lat": 40.34929,
+    "lng": -3.67059
   },
   "Paterna del Madera|Albacete": {
     "lat": 38.59737,
