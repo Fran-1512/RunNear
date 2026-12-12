@@ -5093,6 +5093,7 @@
   "municipio": "Yepes",
   "nombre": "X Carrera Amafi Run de Yepes.",
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.91774,
@@ -15367,6 +15368,12 @@
   "plazas_max": 250,
   "precio_desde": 12.0,
   "provincia": "Murcia",
+  "resultados": [
+   {
+    "texto": "Clasificaciones",
+    "url": "https://www.lineadesalida.net/resultados/xviii-cross-de-navidad-de-la-armada"
+   }
+  ],
   "resultados_web": "https://www.lineadesalida.net/resultados/xvii-cross-de-navidad-de-la-armada",
   "tipo": "popular",
   "ubicacion": {
@@ -21955,6 +21962,31 @@
   },
   "url_oficial": "https://granvueltavalledelgenal.com"
  },
+ "carrera/grinch-run-corrales/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-11",
+  "fuente": {
+   "nombre": "carreraspopulares.com",
+   "url": "https://carreraspopulares.com"
+  },
+  "fuentes": [
+   "carreraspopulares.com"
+  ],
+  "id": "cp-grinch-run",
+  "municipio": "Corrales",
+  "nombre": "Grinch Run",
+  "provincia": "Huelva",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.27608,
+   "lng": -6.99115
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/grinch-run"
+ },
  "carrera/gualba-trail/": {
   "comunidad": "Cataluña",
   "distancia_km": 21.0,
@@ -21981,6 +22013,33 @@
    "lng": 2.50224
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xii-gualba-trail"
+ },
+ "carrera/guardia-solidaria-alcorcon/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-11",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "12:00",
+  "id": "rl-guardia-solidaria-alcorcon",
+  "municipio": "Alcorcón",
+  "nombre": "Guardia Solidaria - Alcorcón",
+  "precio_desde": 5.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.34685,
+   "lng": -3.82784
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/guardiasolidaria2026"
  },
  "carrera/h6-hyatlon-gran-canaria-las-palmas-de-gran-canaria/": {
   "comunidad": "Canarias",
