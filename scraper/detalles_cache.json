@@ -432,7 +432,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-carrera-por-montana-subida-al-camorro": {
-    "consultado": "2026-12-04",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-carrera-solidaria-desafio-ela-tarifa": {
@@ -488,7 +488,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-cross-trail-calas-de-bolnuevo": {
-    "consultado": "2026-12-05",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-cross-trail-desafio-empedrada-portillo": {
@@ -552,7 +552,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-cxm-el-burgo-turon-trail": {
-    "consultado": "2026-12-04",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-cxm-el-ronquillo": {
@@ -584,7 +584,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-cxm-lloseta-xtrem": {
-    "consultado": "2026-12-04",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-cxm-los-molinos-del-ciudadeja": {
@@ -899,6 +899,10 @@
     "consultado": "2026-12-08",
     "desnivel_positivo_m": null
   },
+  "fdmcm:rl-iberika-trail-guadalix-de-la-sierra": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null
+  },
   "fdmcm:rl-iberika-trail-la-cabrera": {
     "consultado": "2026-11-06",
     "desnivel_positivo_m": null
@@ -1164,7 +1168,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-runprimer-360-trail-dels-senglars": {
-    "consultado": "2026-12-04",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-ruta-de-las-canteras-murcia-trail": {
@@ -1204,7 +1208,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-san-silbestre-trail-bergara": {
-    "consultado": "2026-12-05",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-san-silvestre-de-montana-sot-de-ferrer": {
@@ -1217,6 +1221,10 @@
   },
   "fdmcm:rl-san-silvestre-trail-agreda": {
     "consultado": "2026-12-07",
+    "desnivel_positivo_m": null
+  },
+  "fdmcm:rl-san-silvestre-trail-de-nembra": {
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-san-silvestre-trail-de-pliego-desafio-trail": {
@@ -1375,8 +1383,12 @@
     "consultado": "2026-12-06",
     "desnivel_positivo_m": null
   },
+  "fdmcm:rl-titan-trail-chinchon": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null
+  },
   "fdmcm:rl-tomaca-trail": {
-    "consultado": "2026-12-04",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-toxiza-gran-trail": {
@@ -1520,7 +1532,7 @@
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-trail-de-balconete-memorial-juan-ramos-pazos": {
-    "consultado": "2026-12-05",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-trail-de-bocairent": {
@@ -1589,6 +1601,10 @@
   },
   "fdmcm:rl-trail-de-primavera-confrides": {
     "consultado": "2026-12-08",
+    "desnivel_positivo_m": null
+  },
+  "fdmcm:rl-trail-de-valdesanz": {
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null
   },
   "fdmcm:rl-trail-de-vallforners": {
@@ -4402,7 +4418,7 @@
     "version": 6
   },
   "https://aeekke.com/inscripcions/formulario/vip-sant-silvestre-2026-532": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -4474,7 +4490,7 @@
     "version": 6
   },
   "https://alliberadrenalina.com/imperial-tarraco/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -4816,7 +4832,7 @@
     "version": 6
   },
   "https://atletismoecosport.com/cross": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -4888,7 +4904,7 @@
     "version": 6
   },
   "https://atletismovelez.es/viii-trail-arenas-bentomiz-xtreme-ruta-del-mudejar-2027/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 1145,
     "estado": null,
     "hora": null,
@@ -5026,7 +5042,7 @@
   },
   "https://backyardultrallagostera.com/": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://benidormhalf.com/": {
@@ -5228,7 +5244,7 @@
     "version": 6
   },
   "https://camollet.cat": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -5454,7 +5470,7 @@
     "version": 6
   },
   "https://carreradelaprimavera.es/la-carrera/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -5685,7 +5701,7 @@
   },
   "https://carreras.dxtchiprun.es/carrera/cross-de-navidad-2026": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://carreras.dxtchiprun.es/carrera/desafio-cucon-2026": {
@@ -5750,7 +5766,7 @@
   },
   "https://carreras.dxtchiprun.es/carrera/maraton-de-almagro-2027": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://carreras.dxtchiprun.es/carrera/milla-solidaria-puertollano": {
@@ -5867,6 +5883,11 @@
     "resultados_web": null,
     "version": 6
   },
+  "https://carreras.fdmvalencia.es/es/circuit-de-carreres/viii-volta-a-peu-runners-ciutat-de-valencia-circuit-de-carreres-caixa-popular-ciutat-de-valencia/": {
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
+    "version": 6
+  },
   "https://carreras.fdmvalencia.es/es/circuit-de-carreres/xii-carrera-never-stop-running-nunca-te-rindas-circuit-de-carreres-caixa-popular-ciutat-de-valencia/": {
     "consultado": "2026-12-12",
     "desnivel_positivo_m": null,
@@ -5979,14 +6000,27 @@
     "version": 6
   },
   "https://carrerasciudadreal.es/evento/10k-translogistica-daimiel-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:30",
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 10.0,
-    "resultados": [],
+    "resultados": [
+      {
+        "texto": "General",
+        "url": "https://carrerasciudadreal.es/wp-content/uploads/2026/12/Daimiel-2026-General.pdf"
+      },
+      {
+        "texto": "Clubes",
+        "url": "https://carrerasciudadreal.es/wp-content/uploads/2026/12/Daimiel-2026-Clubes.pdf"
+      },
+      {
+        "texto": "Categorías",
+        "url": "https://carrerasciudadreal.es/wp-content/uploads/2026/12/Daimiel-2026-Categorias.pdf"
+      }
+    ],
     "resultados_web": "https://carrerasciudadreal.es/clasificacion/",
     "version": 6
   },
@@ -6166,7 +6200,7 @@
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3339/extremdura": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3378/xix-carreira-canon-do-sil": {
@@ -6266,12 +6300,12 @@
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3413/32-san-silvestre-club-fluvial-2026": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3414/san-silvestre-de-silleda-2026": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3416/crono-escalada-monte-castelo": {
@@ -6281,7 +6315,7 @@
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3418/xii-don-silvestre-rabadense": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://ccnorte.com/evento/detalle/page/1/id/3420/xiii-trail-de-cela-2027": {
@@ -7023,7 +7057,7 @@
     "version": 6
   },
   "https://clubvertice.es/a-camelia/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 2400,
     "estado": null,
     "hora": null,
@@ -7419,14 +7453,19 @@
     "version": 6
   },
   "https://crono.sesca.es/carrera/?idCarrera=920&amp;nombre=ii-cross-rural-asta-regia-8k-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": null,
-    "resultados": [],
+    "resultados": [
+      {
+        "texto": "Clasificación y Fotos",
+        "url": "https://crono.sesca.es/carrera/carrera-clasificacion/?idCarrera=920"
+      }
+    ],
     "resultados_web": null,
     "version": 6
   },
@@ -7719,7 +7758,7 @@
     "version": 6
   },
   "https://crono4sports.com/evento/xiii-volta-a-peu-a-daimus-mem-fco-javier-fuster-motos": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -7731,7 +7770,7 @@
     "version": 6
   },
   "https://crono4sports.com/evento/xiv-cursa-popular-solidaria-beniarjo": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -7767,7 +7806,7 @@
     "version": 6
   },
   "https://crono4sports.com/evento/xxvi-volta-a-peu-xeraco-gran-fons-manolo-pardo": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -7904,7 +7943,7 @@
     "version": 6
   },
   "https://cronoaddiction.es/carreras/xxi-volta-a-peu-la-vall-dalba-3-pujades-a-lermita": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "08:30",
@@ -8005,7 +8044,7 @@
     "version": 6
   },
   "https://cronocheck.com/la-cencerrona-4aedicion": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -8017,7 +8056,7 @@
     "version": 6
   },
   "https://cronocheck.com/san-silvestre-milagros-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:00",
@@ -8502,7 +8541,7 @@
     "version": 6
   },
   "https://cursa-la-torronada05.webnode.es/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -8891,7 +8930,7 @@
     "version": 6
   },
   "https://cursesplaestany.cat/marxa-solidaria-serinya-mas-casadevall/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -9137,7 +9176,7 @@
     "version": 6
   },
   "https://deporteselda.es/clientes/sansilvestre_portada_2026.php?guest=1": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -9149,7 +9188,7 @@
     "version": 6
   },
   "https://deportime.es/events/i-carrera-san-silvestre-mentesana/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "19:30",
@@ -9194,7 +9233,7 @@
     "version": 6
   },
   "https://deportime.es/events/iii-san-anton-escanuela/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "19:00",
@@ -9206,7 +9245,7 @@
     "version": 6
   },
   "https://deportime.es/events/iv-carrera-popular-villa-de-canena-466/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:00",
@@ -9255,7 +9294,7 @@
     "version": 6
   },
   "https://deportime.es/events/v-carrera-popular-san-sebastian-lahiguera-851/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:00",
@@ -9291,7 +9330,7 @@
     "version": 6
   },
   "https://deportime.es/events/xi-edicicion-carrera-pedestre-301/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -9353,7 +9392,7 @@
     "version": 6
   },
   "https://deportime.es/events/xii-san-silvestre-mengibarena-memorial-ruben/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:00",
@@ -9389,7 +9428,7 @@
     "version": 6
   },
   "https://deportime.es/events/xvdesafiourbanocambil2027/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:45",
@@ -9439,7 +9478,7 @@
     "version": 6
   },
   "https://deportime.es/events/xxx-subida-al-castillo-santa-catalina/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "16:30",
@@ -9647,7 +9686,7 @@
     "version": 6
   },
   "https://dorsal1.com/producto/iv-san-silvestre-motillana/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -9659,7 +9698,7 @@
     "version": 6
   },
   "https://dorsal1.com/producto/v-san-silvestre-talayuelas/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -9712,7 +9751,7 @@
     "version": 6
   },
   "https://dorsal1.com/producto/xii-san-silvestre-mirena/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -9779,7 +9818,7 @@
   },
   "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1251": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1252": {
@@ -9789,12 +9828,12 @@
   },
   "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1254": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1256": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://dualpedrete.com/": {
@@ -9976,7 +10015,7 @@
     "version": 6
   },
   "https://ensmou.vivelloc.cat/": {
-    "consultado": "2026-11-23",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -9988,7 +10027,7 @@
     "version": 6
   },
   "https://entitatger.cat/cros-de-sant-pau/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -10094,7 +10133,7 @@
     "version": 6
   },
   "https://event.addon-sport.com/es/carrera-fin-de-ano-la-pola-siero-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -10166,7 +10205,7 @@
     "version": 6
   },
   "https://eventos.e3pd.com/eventos/werun-parla-2027/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -10314,7 +10353,7 @@
     "version": 6
   },
   "https://fartlecksport.com/10k-fuentes-de-ebro/": {
-    "consultado": "2026-11-11",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "08:00",
@@ -10365,7 +10404,7 @@
     "version": 6
   },
   "https://fartlecksport.com/5k-10k-ciudad-de-carinena/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -10530,7 +10569,7 @@
     "version": 6
   },
   "https://fartlecksport.com/cross-maria-huerva/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -10944,7 +10983,7 @@
     "version": 6
   },
   "https://gccsportevents.es/index.php/atletismo-ruta-cross/v-cross-solidario-entre-castillos": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -10980,7 +11019,7 @@
     "version": 6
   },
   "https://gccsportevents.es/index.php/atletismo-ruta-cross/xiii-san-silvestre-iliturgitana": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -11151,7 +11190,7 @@
     "version": 6
   },
   "https://gesconchip.es/prueba/informacion/ix-carrera-de-las-empresas-abc-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -11175,7 +11214,7 @@
     "version": 6
   },
   "https://gesconchip.es/prueba/informacion/ix-carrera-nocturna-ciudad-de-camas-memorial-j-m-salas": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -11303,7 +11342,7 @@
     "version": 6
   },
   "https://gesconchip.es/prueba/informacion/xiv-carrera-popular-palomares-del-ro": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -11315,7 +11354,7 @@
     "version": 6
   },
   "https://gesconchip.es/prueba/informacion/xiv-gran-fondo-guadiamar": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:15",
@@ -11590,7 +11629,7 @@
     "version": 6
   },
   "https://gesport.cat/cursa-la-glacada-llica-de-vall/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -11734,7 +11773,7 @@
     "version": 6
   },
   "https://grupobrotons.com/event/x-carrera-por-parejas-el-campello-2027-2/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -11962,7 +12001,7 @@
     "version": 6
   },
   "https://herrikrosa.eus/Carreras2.asp?carrera=377&amp;Submit=Enviar": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -12046,7 +12085,7 @@
     "version": 6
   },
   "https://herrikrosa.eus/Carreras2.asp?carrera=78&amp;Submit=Enviar": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -12106,7 +12145,7 @@
     "version": 6
   },
   "https://herrikrosa.eus/Carreras2.asp?carrera=884&amp;Submit=Send": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -12226,7 +12265,7 @@
     "version": 6
   },
   "https://hostrailric.com": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -12510,7 +12549,7 @@
     "version": 6
   },
   "https://idjinscripciones.burgos.es/inscripcion/vi-trail-run-haciendo-sed-burgos/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:45",
@@ -13165,7 +13204,7 @@
     "version": 6
   },
   "https://inscripciones.chronotrackcanarias.com/inscripcion/iii-cross-navideno-puerto-de-la-cruz-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "19:00",
@@ -13399,7 +13438,7 @@
     "version": 6
   },
   "https://inscripciones.conchipcanarias.com/inscripcion/san-silvestre-realejera-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -13726,7 +13765,7 @@
     "version": 6
   },
   "https://inscripciones.cronoempate.com/es/evento/carrera-fin-de-ano-lugones-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -13738,7 +13777,7 @@
     "version": 6
   },
   "https://inscripciones.cronoempate.com/es/evento/carrera-sariegu-anu-nuevu": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -13798,7 +13837,7 @@
     "version": 6
   },
   "https://inscripciones.cronoempate.com/es/evento/san-silvestre-salas-2026": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -13834,7 +13873,7 @@
     "version": 6
   },
   "https://inscripciones.cronorunner.com/evento/14-sant-silvestre-solidaria-alginet": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -13942,7 +13981,7 @@
     "version": 6
   },
   "https://inscripciones.cronorunner.com/evento/ix-sant-silvestre-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -13990,7 +14029,7 @@
     "version": 6
   },
   "https://inscripciones.cronorunner.com/evento/vii-carrera-solidaria-falla-el-rabal": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14206,7 +14245,7 @@
     "version": 6
   },
   "https://inscripciones.empa-t.com/inscripcion/iv-trail-desafio-del-carbon-urbies-2027/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -14218,7 +14257,7 @@
     "version": 6
   },
   "https://inscripciones.empa-t.com/inscripcion/iv-trail-la-degollada-de-candamo-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -14457,6 +14496,18 @@
     "resultados_web": null,
     "version": 6
   },
+  "https://inscripciones.mychip.es/es/evento/42-carrera-popular-caixabank-villa-de-aranjuez": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
   "https://inscripciones.mychip.es/es/evento/cami-bandolers-senija-ctm-2627": {
     "consultado": "2026-11-08",
     "desnivel_positivo_m": null,
@@ -14494,7 +14545,7 @@
     "version": 6
   },
   "https://inscripciones.mychip.es/es/evento/ix-trail-xio-llutxent": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14566,7 +14617,7 @@
     "version": 6
   },
   "https://inscripciones.mychip.es/es/evento/simat-trail-lmvs-2627": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14698,7 +14749,7 @@
     "version": 6
   },
   "https://inscripciones.mychip.es/es/evento/xv-trail-de-moixent": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14722,7 +14773,7 @@
     "version": 6
   },
   "https://inscripciones.mychip.es/es/evento/xvii-gegant-de-pedra-ondara-9e-circuit-trail-marina-2627": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14806,7 +14857,7 @@
     "version": 6
   },
   "https://inscripciones.runrunsports.com/eventos/carrera-4-millas-por-la-torre": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14854,7 +14905,7 @@
     "version": 6
   },
   "https://inscripciones.runrunsports.com/eventos/iv-legua-de-navidad-santas-run-villa-de-yuncos": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14866,7 +14917,7 @@
     "version": 6
   },
   "https://inscripciones.runrunsports.com/eventos/los-102-de-la-comarca-soliss": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -14974,7 +15025,7 @@
     "version": 6
   },
   "https://inscripciones.runrunsports.com/eventos/xii-carrera-popular-de-malpica-de-tajo": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -15034,7 +15085,7 @@
     "version": 6
   },
   "https://inscripciones.runrunsports.com/eventos/xix-carrera-popular-de-reyes-magos": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -15118,7 +15169,7 @@
     "version": 6
   },
   "https://inscripciones.runrunsports.com/eventos/xxiii-carrera-popular-navidena-galvez-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -15190,7 +15241,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/10k-valladolid-4a-carrera-de-las-familias/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -15214,14 +15265,19 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/17a-carrera-popular-solidaria-memorial-tomas-dominguez-pelayo/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 6.0,
-    "resultados": [],
+    "resultados": [
+      {
+        "texto": "Resultados",
+        "url": "https://inscripciones.runvasport.es/inscripcion/17a-carrera-popular-solidaria-memorial-tomas-dominguez-pelayo/clasificaciones/"
+      }
+    ],
     "resultados_web": null,
     "version": 6
   },
@@ -15296,7 +15352,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/burrutrail-2027/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -15361,14 +15417,19 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/iii-yuri-trail-por-las-sendas-de-isabel/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 8.0,
-    "resultados": [],
+    "resultados": [
+      {
+        "texto": "Resultados",
+        "url": "https://inscripciones.runvasport.es/inscripcion/iii-yuri-trail-por-las-sendas-de-isabel/clasificaciones/"
+      }
+    ],
     "resultados_web": null,
     "version": 6
   },
@@ -15390,7 +15451,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/iv-trail-trijonero-paredes-de-nava/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -15419,7 +15480,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/media-maraton-toro-2027/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -15634,7 +15695,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/xlii-media-maraton-popular-medina-del-campo-y-10000-m-villa-de-las-ferias/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -15646,14 +15707,19 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/xliv-carrera-pedestre-popular-del-pavo-laguna-de-duero/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:30",
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": null,
-    "resultados": [],
+    "resultados": [
+      {
+        "texto": "Resultados",
+        "url": "https://inscripciones.runvasport.es/inscripcion/xliv-carrera-pedestre-popular-del-pavo-laguna-de-duero/clasificaciones/"
+      }
+    ],
     "resultados_web": null,
     "version": 6
   },
@@ -15711,7 +15777,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/xxvi-cross-popular-de-reyes-de-tordesillas/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -15752,7 +15818,7 @@
     "version": 6
   },
   "https://inscripciones.runvasport.es/inscripcion/xxxii-cross-popular-de-san-anton/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -15856,7 +15922,7 @@
     "version": 6
   },
   "https://inscripciones.tecnocrono.com/inscripcion/iii-carrera-ruta-del-lago-10k-guadajoz-2027/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -15880,6 +15946,18 @@
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 35.99,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
+  "https://inscripciones.tecnocrono.com/inscripcion/iv-carrera-san-silvestre-de-espartinas/": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": "12:00",
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
     "resultados": [],
     "resultados_web": null,
     "version": 6
@@ -16040,7 +16118,7 @@
     "version": 6
   },
   "https://inscripciones.tecnocrono.com/inscripcion/vi-trail-olivo-y-pinar/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -16141,7 +16219,7 @@
     "version": 6
   },
   "https://inscripciones.tecnocrono.com/inscripcion/xi-cxm-corbones-trail-la-puebla-de-cazalla/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -16340,7 +16418,7 @@
     "version": 6
   },
   "https://inscripcionesdeportivas.timinglap.com/inscripcion/xii-cross-del-roscon-de-san-fernando-de-henares-2027/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -16381,7 +16459,7 @@
     "version": 6
   },
   "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-nocturna-productos-jesus-villa-de-daganzo-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "20:00",
@@ -16488,8 +16566,20 @@
     "resultados_web": null,
     "version": 6
   },
+  "https://iter5.cat/inscripcions/formCursa.php?id=2242": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": 5.0,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
   "https://iter5.cat/inscripcions/formCursa.php?id=2309": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -16501,7 +16591,7 @@
     "version": 6
   },
   "https://iter5.cat/inscripcions/formCursa.php?id=2312": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -16551,6 +16641,18 @@
     "precio_desde": null,
     "resultados": [],
     "resultados_web": "https://kmvcastrovalnera.com/acerca-de/",
+    "version": 6
+  },
+  "https://koronamadrid.com/ecodumad-road-2026/recorrido-2027/4213": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
     "version": 6
   },
   "https://korostitrail.eus/": {
@@ -16660,7 +16762,7 @@
     "version": 6
   },
   "https://lafolguerolenca.cat/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -16822,7 +16924,7 @@
     "version": 6
   },
   "https://lezojaizkibelml.wordpress.com/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -16882,7 +16984,7 @@
     "version": 6
   },
   "https://lomakot.cat/reglament/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -16923,7 +17025,7 @@
     "version": 6
   },
   "https://madridenmarchacontraelcancer.org/project/v-marcha-pinto-contra-el-cancer-infantil/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -17679,7 +17781,7 @@
     "version": 6
   },
   "https://masatletismo.com/2026/11/11/2027-02-20-ya-esta-aqui-la-6a-media-maraton-camino-mozarabe/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -18049,7 +18151,7 @@
     "version": 6
   },
   "https://masatletismo.com/2026/12/01/2027-02-14-iii-cross-san-pablo-ecija-abrimos-inscripciones-no-dejes-la-oportunidad-de-participar-en-esta-prueba/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -18236,7 +18338,7 @@
     "version": 6
   },
   "https://mediamaratoncordoba.es/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -18253,7 +18355,7 @@
     "version": 6
   },
   "https://mediamaratondealicante.com/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -18382,7 +18484,7 @@
     "version": 6
   },
   "https://medievalxtremrace.com/informacion-polop/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -18733,19 +18835,36 @@
     "version": 6
   },
   "https://montureventos.com/eventos/__trashed-3/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
     "inscritos": null,
     "plazas_max": null,
-    "precio_desde": 10.0,
-    "resultados": [],
+    "precio_desde": null,
+    "resultados": [
+      {
+        "texto": "CLASIFICACIONES CATEGORIA INFANTIL VII CARRERA POPULAR ALBAN",
+        "url": "https://montureventos.com/wp-content/uploads/2026/09/CLASIFICACIONES-CATEGORIA-INFANTIL-VII-CARRERA-POPULAR-ALBANCHEZ-.pdf"
+      },
+      {
+        "texto": "Clasificaciones General 8km",
+        "url": "https://montureventos.com/wp-content/uploads/2022/12/Clasificaciones-General-8km.pdf"
+      },
+      {
+        "texto": "Clasificaciones Categorías 8km",
+        "url": "https://montureventos.com/wp-content/uploads/2022/12/Clasificaciones-Categorias-8km.pdf"
+      },
+      {
+        "texto": "https://drive.google.com/drive/folders/1_rhKB80fmaXAnGrYVfK4",
+        "url": "https://drive.google.com/drive/folders/1_rhKB80fmaXAnGrYVfK4gh30f3z3kdae"
+      }
+    ],
     "resultados_web": null,
     "version": 6
   },
   "https://montureventos.com/eventos/__trashed-4__trashed/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -18830,7 +18949,7 @@
     "version": 6
   },
   "https://montureventos.com/eventos/senderismo-y-carrera-solidaria-todos-con-martin/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -19050,7 +19169,7 @@
     "version": 6
   },
   "https://multiesport.es/event/2027-1a-cursa-dempreses-de-la-vall-dalbaida/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -19062,7 +19181,7 @@
     "version": 6
   },
   "https://multiesport.es/event/2027-ii-10k-bombers-xativa/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -19074,7 +19193,7 @@
     "version": 6
   },
   "https://multiesport.es/event/2027-invernal-confrides-aitana/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -19175,7 +19294,7 @@
     "version": 6
   },
   "https://multiesport.es/event/trail-benissoda-2027/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -19445,6 +19564,18 @@
     "resultados_web": null,
     "version": 6
   },
+  "https://nembra.es/": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
   "https://nocturna.uectortosa.cat/": {
     "consultado": "2026-12-10",
     "desnivel_positivo_m": 1630,
@@ -19494,7 +19625,7 @@
     "version": 6
   },
   "https://ocrbestial.com/bestial-race-gran-canaria/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -19609,6 +19740,18 @@
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 8.0,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
+  "https://olarivers.com/eventos/iii-trail-montes-de-malaga/": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": 1125,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": 12.0,
     "resultados": [],
     "resultados_web": null,
     "version": 6
@@ -19806,7 +19949,7 @@
     "version": 6
   },
   "https://olarivers.com/eventos/xiii-cxm-alhaurin-de-la-torre-la-conquista-del-paraiso/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 1250,
     "estado": null,
     "hora": null,
@@ -19955,7 +20098,7 @@
     "version": 6
   },
   "https://paralelo28laaldea.com/sansilvestre/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -20077,7 +20220,7 @@
     "version": 6
   },
   "https://promesasvillena.es/san-silvestre-villena/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20176,7 +20319,7 @@
     "version": 6
   },
   "https://quirogatrail.es/": {
-    "consultado": "2026-11-08",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20205,7 +20348,7 @@
     "version": 6
   },
   "https://racetime.es/evento/i-cross-de-navidad-prado-de-la-vega": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20229,7 +20372,7 @@
     "version": 6
   },
   "https://racetime.es/evento/papanoelada-solidaria-autismo-avila": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20242,6 +20385,18 @@
   },
   "https://racetime.es/evento/san-silvestre-piedrahitense": {
     "consultado": "2026-12-12",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": "https://racetime.es/eventos",
+    "version": 6
+  },
+  "https://racetime.es/evento/viii-jalonrun": {
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20374,7 +20529,7 @@
     "version": 6
   },
   "https://runningcabanes.es/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20517,7 +20672,7 @@
     "version": 6
   },
   "https://ruta091.es/carrera/carrera-solidaria-ruta-091-pamplona-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -20662,7 +20817,7 @@
     "version": 6
   },
   "https://sansilvestre.clubatletismosantapola.com/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20722,7 +20877,7 @@
     "version": 6
   },
   "https://sansilvestrecaritas.es/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 187,
     "estado": null,
     "hora": "10:30",
@@ -20758,7 +20913,7 @@
     "version": 6
   },
   "https://sansilvestretorrelavega.com/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -20770,8 +20925,8 @@
     "version": 6
   },
   "https://santdaniel.wixsite.com/cursa-sant-miquel": {
-    "consultado": "2026-12-10",
-    "desnivel_positivo_m": 1200,
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": 1250,
     "estado": null,
     "hora": null,
     "inscritos": null,
@@ -20902,6 +21057,18 @@
       }
     ],
     "resultados_web": null,
+    "version": 6
+  },
+  "https://sierrablancatrail.com/": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": 1560,
+    "estado": null,
+    "hora": "09:00",
+    "inscritos": null,
+    "plazas_max": 350,
+    "precio_desde": 21.0,
+    "resultados": [],
+    "resultados_web": "https://sierrablancatrail.com/clasificaciones.html",
     "version": 6
   },
   "https://sierradesegura.com/xvi-campo-a-traves-del-aceite-ecologico-en-la-puerta-de-segura/": {
@@ -21079,7 +21246,7 @@
     "version": 6
   },
   "https://smartchip.es/carrera.php?id=261231": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -21139,7 +21306,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/12a-cursa-de-la-llufa": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -21326,7 +21493,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/arrigorriagako-xxvi-herri-krosa": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -21398,7 +21565,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/carrera-solidaria-inclusiva-ies-costa-teguise-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -21458,7 +21625,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/ctt-trail-2026": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -21551,7 +21718,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/ii-trail-guerrera-valentina": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -21883,7 +22050,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/v-san-silvestre-municipal-de-coatildea-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22069,7 +22236,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/xiii-san-silvestre-antequerana-proyecto-humano-antequera-26": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:30",
@@ -22081,7 +22248,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/xiv-media-maratn-cross-la-puebla-del-ro": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22283,24 +22450,15 @@
     "version": 6
   },
   "https://sportmaniacs.com/en/races/xxvii-gabonetako-krosa-de-portugalete-y-xi-memorial-javi-mendoza": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
-    "hora": "10:10",
+    "hora": null,
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": null,
-    "resultados": [
-      {
-        "texto": "View results",
-        "url": "https://sportmaniacs.com/en/races/xxvii-gabonetako-krosa-de-portugalete-y-xi-memorial-javi-mendoza/6b153756-8ba8-47c1-ab57-409dac1f23f3/rankings"
-      },
-      {
-        "texto": "View results",
-        "url": "https://sportmaniacs.com/en/races/xxvii-gabonetako-krosa-de-portugalete-y-xi-memorial-javi-mendoza/6b153756-d164-490a-9372-4db7ac1f0694/rankings"
-      }
-    ],
-    "resultados_web": "https://sportmaniacs.com/en/results",
+    "resultados": [],
+    "resultados_web": null,
     "version": 6
   },
   "https://sportmaniacs.com/en/races/xxx-memorial-miguel-ngel-gmez-campuzano": {
@@ -22426,7 +22584,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/carrera-ldquoel-roscnrdquo-2026-santa-cruz-de-la-zarza-toledo-72400": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22438,7 +22596,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/carrera-ldquolegua-castellana-de-alcabn-2026rdquo": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22450,7 +22608,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/carrera-nocturna-de-las-cuestasrdquo-camarena-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22462,7 +22620,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/carrera-popular-ldquovii-yepes-navirunrdquo": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:30",
@@ -22498,7 +22656,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/el-privilegio-100-millas-2027-18171": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22558,7 +22716,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/iii-legua-solidaria-carranque-toledo": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22591,7 +22749,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/iv-cross-popular-del-aceite---mora": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22687,7 +22845,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/san-silvestre-de-el-viso-de-san-juan-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22699,7 +22857,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/san-silvestre-nambroca-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22723,11 +22881,11 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/trail-vi-san-pablo-desafo-la-morra": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
-    "inscritos": 317,
+    "inscritos": 325,
     "plazas_max": null,
     "precio_desde": 12.0,
     "resultados": [],
@@ -22807,7 +22965,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/xii-carrera-solidaria-urda": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22819,11 +22977,11 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/xiv-carrera-popular-paces": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
-    "inscritos": 413,
+    "inscritos": 435,
     "plazas_max": null,
     "precio_desde": 15.0,
     "resultados": [],
@@ -22855,7 +23013,7 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/xx-san-silvestre-villacatildeera-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -22867,11 +23025,11 @@
     "version": 6
   },
   "https://sportmaniacs.com/es/races/xxxiv-san-silvestre-villa-de-mora": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
-    "inscritos": 106,
+    "inscritos": 121,
     "plazas_max": null,
     "precio_desde": null,
     "resultados": [],
@@ -23437,7 +23595,7 @@
     "version": 6
   },
   "https://trailgijon.es/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -23812,7 +23970,7 @@
     "version": 6
   },
   "https://trinorte.es/san-silvestre-de-buitrago-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -23884,7 +24042,7 @@
     "version": 6
   },
   "https://tripasioneventos.com/event/neblina-tres-valles/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -24331,6 +24489,18 @@
     "resultados_web": "https://urdunakomendilasterketa.com/clasificaciones",
     "version": 6
   },
+  "https://urolakotrenamaratoia.eus": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": 460,
+    "estado": null,
+    "hora": "09:00",
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
   "https://valdaran.utmb.world": {
     "consultado": "2026-12-10",
     "desnivel_positivo_m": null,
@@ -24356,7 +24526,7 @@
     "version": 6
   },
   "https://vallaltatrail.com/dona-trail/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -24619,7 +24789,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14410/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -24667,7 +24837,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14419/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -24763,7 +24933,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14431/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -24979,7 +25149,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14576/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -24991,7 +25161,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14577/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25051,7 +25221,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14616/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25075,7 +25245,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14621/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25087,7 +25257,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2026/14625/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25231,7 +25401,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2027/14578/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25243,7 +25413,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2027/14579/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25255,7 +25425,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2027/14580/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25267,7 +25437,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2027/14581/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25279,7 +25449,7 @@
     "version": 6
   },
   "https://web.faalive.com/ch/2027/14582/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -25368,7 +25538,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/-cross-de-reyes-puente-la-reinagaresko-errege-krosa-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:45",
@@ -25500,7 +25670,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/10k-camargo-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:00",
@@ -25620,7 +25790,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/13-garin-mendi-lasterketa-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -25704,7 +25874,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/1793190041": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -25716,7 +25886,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/19a-sant-silvestre-montblanquina-per-la-marato-3cat": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -25764,7 +25934,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/27-cursa-sant-silvestre-vilanova-del-cami": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -25788,7 +25958,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/2a-prova-de-lliga-cxm-femecv-2027-banyeres-de-mariola": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:00",
@@ -25848,7 +26018,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/40a-mitja-sant-cugat-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:00",
@@ -25896,7 +26066,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/45-cross-beach-hondartzako-krosa": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -26112,7 +26282,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/ariza-trail": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -26340,7 +26510,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/carrera-de-la-navidad": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -26544,7 +26714,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/copy-10k-vilafranca-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:30",
@@ -26580,7 +26750,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/corre-cobo-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -26832,7 +27002,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/en-marcha-contra-el-cancer-fuentes-de-ebro-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -27036,7 +27206,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/gcom2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -27108,7 +27278,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/hiru-herri-trail-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -27180,7 +27350,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/i-carrera-solidaria-para-el-arreglo-del-tejado-de-la-ermita-de-san-blas": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -27312,7 +27482,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/ii-carrera-urbana-the-great-run-carihuela": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -27456,7 +27626,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/iii-carrera-solidaria-por-la-inclusion": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:30",
@@ -27504,7 +27674,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/iii-marcha-y-carrera-de-los-almendros-en-flor": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:30",
@@ -27657,7 +27827,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/iv-san-silvestre-montearaguena": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "12:00",
@@ -27741,7 +27911,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/ix-larrate-trail": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -27765,7 +27935,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/ix-trail-urrea-de-gaen": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -27784,6 +27954,18 @@
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 40.0,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
+  "https://web.rockthesport.com/es/event/jimera-tres-trails-2027": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": "09:00",
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": 20.0,
     "resultados": [],
     "resultados_web": null,
     "version": 6
@@ -28017,7 +28199,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/malaga-en-marcha-contra-el-cancer-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -28161,7 +28343,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/negu-trail-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -28185,7 +28367,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/ordiziako-mendi-lasterketa-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -28245,7 +28427,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/palestinaren-aldeko-san-silbestrea-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -28257,7 +28439,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/parunda-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "13:00",
@@ -28497,7 +28679,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/salmon-trail-cornellana": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -28545,7 +28727,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/san-silvestre-cebollana-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -28581,7 +28763,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/san-silvestre-de-llanes-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "16:30",
@@ -28689,7 +28871,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/san-silvestre-riosa-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -28701,7 +28883,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/san-silvestre-seguntina-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:30",
@@ -28713,7 +28895,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/san-silvestre-solidaria-plasencia-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "16:00",
@@ -28809,7 +28991,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/sant-esteve-salou-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:30",
@@ -28845,7 +29027,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/sant-silvestre-les-borges-del-camp-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -29082,7 +29264,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/trail-alforja-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:00",
@@ -29250,7 +29432,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/training-event-trailcat100": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "12:01",
@@ -29262,7 +29444,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/travessa-trail-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -29346,7 +29528,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/ultzamako-san-silbestrea-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:30",
@@ -29442,7 +29624,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/v-trail-sastago": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 1000,
     "estado": null,
     "hora": "08:30",
@@ -29598,7 +29780,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/vii-cursa-sant-silvestre-gregoriana": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:30",
@@ -29694,7 +29876,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/viii-san-silvestre-rivas": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:30",
@@ -29838,7 +30020,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/x-san-silvestre-herenciana": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -29994,7 +30176,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/xi-san-silvestre-artica": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -30054,7 +30236,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -30210,13 +30392,25 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/xiii-santxibiri-lasterketa": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "12:30",
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
+  "https://web.rockthesport.com/es/event/xiii-tradeinn-cursa-girona-en-marxa-contra-el-cancer": {
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": "10:00",
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": 5.0,
     "resultados": [],
     "resultados_web": null,
     "version": 6
@@ -30354,7 +30548,7 @@
     "version": 6
   },
   "https://web.rockthesport.com/es/event/xlix-san-silbestre-ordizia": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:30",
@@ -30858,7 +31052,7 @@
     "version": 6
   },
   "https://webtretzesports.wixsite.com/crematorrons": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -31003,7 +31197,7 @@
     "version": 6
   },
   "https://www.10kcastellon.es/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -31015,7 +31209,7 @@
     "version": 6
   },
   "https://www.10kgimnasticaulia.com/es": {
-    "consultado": "2026-11-08",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -31210,7 +31404,7 @@
     "version": 6
   },
   "https://www.321go.es/Carrera/Detail/585-xxxiisansilvestrevillademieres": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -31222,7 +31416,7 @@
     "version": 6
   },
   "https://www.321go.es/Carrera/Detail/586-sansilvestrepraviana2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -31318,7 +31512,7 @@
     "version": 6
   },
   "https://www.321go.es/Carrera/Detail/599-xxxisansilvestrelena2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "12:00",
@@ -31473,7 +31667,7 @@
   },
   "https://www.9hsports.cat/ca/informacio_cursa/1322": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.9hsports.cat/ca/informacio_cursa/1323": {
@@ -31508,7 +31702,7 @@
   },
   "https://www.9hsports.cat/ca/informacio_cursa/1342": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.9hsports.cat/ca/informacio_cursa/1344": {
@@ -31533,7 +31727,7 @@
   },
   "https://www.9hsports.cat/ca/informacio_cursa/1375": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.aclasicadenegreira.gal/": {
@@ -31598,7 +31792,7 @@
     "version": 6
   },
   "https://www.aeekke.com/inscripcions/formulario/plusfresc-sant-silvestre-lleida-2026-531": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -31721,7 +31915,7 @@
     "version": 6
   },
   "https://www.alcanzatumeta.es/4o-jornada-de-la-liga-regional-de-campo-a-traves-2027-san-pedro-del-pinatar": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -31906,7 +32100,7 @@
     "version": 6
   },
   "https://www.alcanzatumeta.es/carrera-popular-dia-de-la-constitucion-totana-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -32062,7 +32256,7 @@
     "version": 6
   },
   "https://www.alcanzatumeta.es/florarun-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -32676,7 +32870,7 @@
     "version": 6
   },
   "https://www.alcanzatumeta.es/vi-carrera-solidaria-virgen-de-los-dolores-ricote-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:30",
@@ -32713,7 +32907,7 @@
     "version": 6
   },
   "https://www.alcanzatumeta.es/vi-media-maraton-y-9k-paraiso-salado-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "09:00",
@@ -33597,7 +33791,7 @@
   },
   "https://www.aprenemautisme.org/correblau/": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.artxandaut.com/": {
@@ -33779,7 +33973,7 @@
   },
   "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2124&arg_tipo=eventos&arg_year=2026&arg_month=12": {
     "bloqueado_robots": true,
-    "consultado": "2026-11-23",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2125&arg_tipo=eventos&arg_year=2026&arg_month=10": {
@@ -33809,7 +34003,22 @@
   },
   "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2133&arg_tipo=eventos&arg_year=2026&arg_month=12": {
     "bloqueado_robots": true,
-    "consultado": "2026-11-23",
+    "consultado": "2026-12-13",
+    "version": 6
+  },
+  "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2134&arg_tipo=eventos&arg_year=2026&arg_month=12": {
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
+    "version": 6
+  },
+  "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2135&arg_tipo=eventos&arg_year=2026&arg_month=12": {
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
+    "version": 6
+  },
+  "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2136&arg_tipo=eventos&arg_year=2026&arg_month=12": {
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.atleticorenteria.com/": {
@@ -33897,7 +34106,7 @@
     "version": 6
   },
   "https://www.avaibooksports.com/inscripcion/48a-cross-el-crucero/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "10:00",
@@ -34089,7 +34298,7 @@
     "version": 6
   },
   "https://www.babelsport.com/evento/Ronald-2027/Reglamento/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -34185,7 +34394,7 @@
     "version": 6
   },
   "https://www.babelsport.com/evento/iv-san-silvestre-mula-2026/Reglamento/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -34305,7 +34514,7 @@
     "version": 6
   },
   "https://www.babelsport.com/evento/xxviii-carrera-san-silvestre-de-bullas-2026/Reglamento/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -34504,7 +34713,7 @@
     "version": 6
   },
   "https://www.buscametas.com/ticket/san-silvestre-de-santurtzi-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -34864,7 +35073,7 @@
     "version": 6
   },
   "https://www.carreirasgalegas.com/events/iv-media-maraton-concello-de-vilagarcia-de-arousa-cto-xunta-de-galicia-de-media-maraton/a9akwglB": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -35092,7 +35301,7 @@
     "version": 6
   },
   "https://www.carreirasgalegas.com/events/xxi-mar-de-boiro-19o-memorial-pepe-buceta/njE2OGlO": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -35164,7 +35373,7 @@
     "version": 6
   },
   "https://www.carrera10kfem.com/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -35260,7 +35469,7 @@
     "version": 6
   },
   "https://www.carreramonumentalsegovia.com/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -35655,7 +35864,7 @@
     "version": 6
   },
   "https://www.chiplevante.com/es/prueba/choco-marcha-navidena-torrellano-1182-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -35854,7 +36063,7 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/12902-2a-maraton-y-media-maraton-popular-ciudad-de-don-benito": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36178,7 +36387,7 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14192-xxvii-san-silvestre-dombenitense": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36190,13 +36399,13 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14217-media-maraton-y-xii-carrera-del-guarrino": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
     "inscritos": null,
     "plazas_max": null,
-    "precio_desde": 10.0,
+    "precio_desde": null,
     "resultados": [],
     "resultados_web": null,
     "version": 6
@@ -36226,7 +36435,7 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14226-xlii-carrera-urbana-fin-de-ano-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36238,13 +36447,13 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14227-xii-carrera-navidena-cortesina": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
     "inscritos": null,
     "plazas_max": null,
-    "precio_desde": 6.0,
+    "precio_desde": null,
     "resultados": [],
     "resultados_web": null,
     "version": 6
@@ -36334,7 +36543,7 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14300-xv-carrera-solidaria-de-navidad-villanueva-de-la-serena": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36346,7 +36555,7 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14303-35a-media-maraton-internacional-badajoz-elvas": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36358,7 +36567,7 @@
     "version": 6
   },
   "https://www.chipserena.es/web-evento/14315-xii-carrera-por-montana-subida-al-camorro": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36535,7 +36744,7 @@
     "version": 6
   },
   "https://www.cnsantandreu.com/cursa-de-sant-andreu-2/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36608,7 +36817,7 @@
   },
   "https://www.corredorespopulares.es/inscripcion/castilblanco/index.php": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.corredorespopulares.es/inscripcion/circuito_cross_miguel_rios/index.php": {
@@ -36683,7 +36892,7 @@
   },
   "https://www.corredorespopulares.es/inscripcion/san_silvestre_fuentes/index.php": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.corredorespopulares.es/inscripcion/san_silvestre_paradas/index.php": {
@@ -36755,7 +36964,7 @@
     "version": 6
   },
   "https://www.creixelltrail.es/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -36976,7 +37185,7 @@
     "version": 6
   },
   "https://www.cronofinisher.com/evento/iii-san-silvestre-fuente-de-cantos/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -37479,7 +37688,7 @@
     "version": 6
   },
   "https://www.cruzandolameta.es/pruebas/carrera-nocturna-san-silvestre-santa-fe-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:00",
@@ -37576,7 +37785,7 @@
     "version": 6
   },
   "https://www.cruzandolameta.es/pruebas/san-silvestre-ciudad-de-motril/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "18:00",
@@ -37600,7 +37809,7 @@
     "version": 6
   },
   "https://www.cruzandolameta.es/pruebas/san-silvestre-roquetas-de-mar-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "19:00",
@@ -37660,7 +37869,7 @@
     "version": 6
   },
   "https://www.cruzandolameta.es/pruebas/xvi-san-silvestre-subida-al-castillejo/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "16:00",
@@ -38159,7 +38368,7 @@
     "version": 6
   },
   "https://www.curses.cat/nassoscamallera2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -38588,11 +38797,11 @@
     "version": 6
   },
   "https://www.dorsalchip.es/carrera/2026/12/13/43_Carrera_del_Pavo_Benalmadena.aspx": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
-    "inscritos": 1990,
+    "inscritos": null,
     "plazas_max": null,
     "precio_desde": null,
     "resultados": [],
@@ -38612,11 +38821,11 @@
     "version": 6
   },
   "https://www.dorsalchip.es/carrera/2026/12/13/XII_CARRERA_SOLIDARIA_DIVINA_PASTORA.aspx": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
-    "inscritos": 475,
+    "inscritos": null,
     "plazas_max": null,
     "precio_desde": null,
     "resultados": [],
@@ -38948,7 +39157,7 @@
     "version": 6
   },
   "https://www.dorsalchip.es/carrera/2027/2/21/El_Burgo_Turon_Trail_2027.aspx": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -38960,7 +39169,7 @@
     "version": 6
   },
   "https://www.dorsalchip.es/carrera/2027/2/21/VI_Carrera_Popular_Ilipula_Minor.aspx": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -39909,7 +40118,7 @@
     "version": 6
   },
   "https://www.etxeratrail.eus": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -40068,7 +40277,7 @@
     "version": 6
   },
   "https://www.fita973.cat/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -40272,7 +40481,7 @@
     "version": 6
   },
   "https://www.gedsports.com/race/san-silvestre-senenchallenge-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -40356,7 +40565,7 @@
     "version": 6
   },
   "https://www.global-tempo.com/carreras.php?id=3100": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": "suspendida",
     "hora": null,
@@ -40745,7 +40954,7 @@
     "version": 6
   },
   "https://www.hj-crono.es/eventos/canicros-cursa-i-marxa-mascarats-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -40817,7 +41026,7 @@
     "version": 6
   },
   "https://www.hj-crono.es/eventos/volta-a-peu-de-nadal-ciutat-de-vinaros-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -40970,7 +41179,7 @@
   },
   "https://www.inscripcions.cat/caminadallinars2026/": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.inscripcions.cat/crematorrons27/": {
@@ -41015,7 +41224,7 @@
   },
   "https://www.inscripcions.cat/ssbossost2026/": {
     "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://www.inscripcions.cat/traginers2026/": {
@@ -41228,7 +41437,7 @@
     "version": 6
   },
   "https://www.k42canarias.com/nueva/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -41763,7 +41972,7 @@
     "version": 6
   },
   "https://www.lineadesalida.net/carreras/animal-5k-y-10k-academia-general-del-aire-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -41829,7 +42038,7 @@
     "version": 6
   },
   "https://www.lineadesalida.net/carreras/i-mar-menor-backyard-ultra": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -41841,7 +42050,7 @@
     "version": 6
   },
   "https://www.lineadesalida.net/carreras/i-universitas-run": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -41865,13 +42074,13 @@
     "version": 6
   },
   "https://www.lineadesalida.net/carreras/ii-carrera-solidaria-ruta-091-de-cartagena": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
     "inscritos": null,
     "plazas_max": null,
-    "precio_desde": null,
+    "precio_desde": 5.0,
     "resultados": [
       {
         "texto": "Clasificaciones 2026",
@@ -42076,7 +42285,7 @@
     "version": 6
   },
   "https://www.lineadesalida.net/carreras/vrutrail-cxm-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -42146,7 +42355,7 @@
     "version": 6
   },
   "https://www.lineadesalida.net/carreras/xxxviii-carrera-alcalde-de-la-union": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -42254,7 +42463,7 @@
     "version": 6
   },
   "https://www.maratonmurcia.com/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -42283,7 +42492,7 @@
     "version": 6
   },
   "https://www.marbellaepictrail.com/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 5067,
     "estado": null,
     "hora": "09:00",
@@ -42295,7 +42504,7 @@
     "version": 6
   },
   "https://www.marchadelnorte.com/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "11:00",
@@ -42534,7 +42743,7 @@
     "version": 6
   },
   "https://www.mistiemposconchip.com/es/eventos/del-mar-al-techo-de-ceuta-1er-memorial-capitan-alvaro-garcia": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -43237,7 +43446,7 @@
     "version": 6
   },
   "https://www.playrunbadajoz.com/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": "17:00",
@@ -43413,7 +43622,7 @@
     "version": 6
   },
   "https://www.pulsaciones.net/carreras/28-03-2026-ii-cross-patron-de-los-bomberos-caceres-2026/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -43640,7 +43849,7 @@
     "version": 6
   },
   "https://www.runatica.com/event/vii-san-silvestre-alzira-2026": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -43652,7 +43861,7 @@
     "version": 6
   },
   "https://www.runatica.com/event/xiii-trail-almedijar-2027": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 2000,
     "estado": null,
     "hora": null,
@@ -43676,7 +43885,7 @@
     "version": 6
   },
   "https://www.runatica.com/event/xxviii-marxa-a-peu-per-borriol-2027": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 1100,
     "estado": null,
     "hora": null,
@@ -44237,12 +44446,19 @@
     "version": 6
   },
   "https://www.sinson10k.com/": {
-    "bloqueado_robots": true,
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
     "version": 6
   },
   "https://www.sismicarace.es/": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -44698,7 +44914,7 @@
     "version": 6
   },
   "https://www.timingsys.com/event/810": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -44710,7 +44926,7 @@
     "version": 6
   },
   "https://www.timingsys.com/event/811": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -44734,7 +44950,7 @@
     "version": 6
   },
   "https://www.todofondo.net/prueba/ver/cv-benahadux---719/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -44883,7 +45099,7 @@
     "version": 6
   },
   "https://www.traildoaloia.com/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -44931,7 +45147,7 @@
     "version": 6
   },
   "https://www.traillavall.cat/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -44991,7 +45207,7 @@
     "version": 6
   },
   "https://www.trailpinosanto.com/": {
-    "consultado": "2026-12-10",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -45456,7 +45672,7 @@
     "version": 6
   },
   "https://www.xtrailseriesrun.com/ca/mataro": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": 800,
     "estado": null,
     "hora": "09:00",
@@ -45641,7 +45857,7 @@
     "version": 6
   },
   "https://www.zurichmaratonsevilla.es/en/zms-regulations-5k-breakfast-run-zurich-seville-marathon": {
-    "consultado": "2026-12-09",
+    "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
     "estado": null,
     "hora": null,
@@ -46061,15 +46277,8 @@
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8948": {
-    "consultado": "2026-12-09",
-    "desnivel_positivo_m": 884,
-    "estado": null,
-    "hora": null,
-    "inscritos": null,
-    "plazas_max": null,
-    "precio_desde": 19.0,
-    "resultados": [],
-    "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8949": {
@@ -46133,15 +46342,8 @@
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8958": {
-    "consultado": "2026-12-10",
-    "desnivel_positivo_m": null,
-    "estado": null,
-    "hora": null,
-    "inscritos": null,
-    "plazas_max": null,
-    "precio_desde": 5.0,
-    "resultados": [],
-    "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8962": {
@@ -46193,15 +46395,8 @@
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8985": {
-    "consultado": "2026-12-10",
-    "desnivel_positivo_m": null,
-    "estado": null,
-    "hora": null,
-    "inscritos": null,
-    "plazas_max": null,
-    "precio_desde": 8.0,
-    "resultados": [],
-    "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986": {
@@ -46229,15 +46424,8 @@
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8992": {
-    "consultado": "2026-12-09",
-    "desnivel_positivo_m": null,
-    "estado": null,
-    "hora": null,
-    "inscritos": null,
-    "plazas_max": null,
-    "precio_desde": 10.0,
-    "resultados": [],
-    "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8993": {
@@ -46313,15 +46501,8 @@
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9007": {
-    "consultado": "2026-12-09",
-    "desnivel_positivo_m": 600,
-    "estado": null,
-    "hora": null,
-    "inscritos": null,
-    "plazas_max": null,
-    "precio_desde": 10.0,
-    "resultados": [],
-    "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9009": {
@@ -46337,15 +46518,8 @@
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9037": {
-    "consultado": "2026-12-09",
-    "desnivel_positivo_m": 700,
-    "estado": null,
-    "hora": null,
-    "inscritos": null,
-    "plazas_max": null,
-    "precio_desde": 15.0,
-    "resultados": [],
-    "resultados_web": "https://youevent.es/sport/Clasificaciones.asp",
+    "bloqueado_robots": true,
+    "consultado": "2026-12-13",
     "version": 6
   },
   "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=9039": {
