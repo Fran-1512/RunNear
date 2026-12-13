@@ -1202,6 +1202,27 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/24h-non-stop-coslada"
  },
+ "carrera/29-vuelta-a-pie-nocturna-a-tous/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "carreraspopulares.com",
+   "url": "https://carreraspopulares.com"
+  },
+  "fuentes": [
+   "carreraspopulares.com"
+  ],
+  "id": "cp-vuelta-a-pie-nocturna-a-tous",
+  "municipio": "Tous",
+  "nombre": "29 Vuelta a Pie Nocturna a Tous",
+  "provincia": "Valencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.13975,
+   "lng": -0.58818
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/vuelta-a-pie-nocturna-a-tous"
+ },
  "carrera/3-dias-trail-ibiza-eivissa/": {
   "comunidad": "Baleares",
   "distancia_km": 78.0,
@@ -1686,6 +1707,40 @@
    "lng": -0.36466
   },
   "url_oficial": "https://multiesport.es/event/2026-ii-5k-miguel-rubio/"
+ },
+ "carrera/5k-y-10k-fuentes-de-ebro/": {
+  "comunidad": "Aragón",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   5.0,
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "08:00",
+  "id": "rl-5k-y-10k-fuentes-de-ebro",
+  "municipio": "Fuentes de Ebro",
+  "nombre": "5K y 10K Fuentes de Ebro",
+  "precio_desde": 12.0,
+  "provincia": "Zaragoza",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://fartlecksport.com/10k-fuentes-de-ebro/la-carrera/resultados-carrera/"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.51305,
+   "lng": -0.63118
+  },
+  "url_oficial": "https://fartlecksport.com/10k-fuentes-de-ebro/"
  },
  "carrera/5k10k-vic/": {
   "comunidad": "Cataluña",
@@ -3292,6 +3347,32 @@
   },
   "url_oficial": "https://www.runnea.com/carreras-populares/calendario/euskadi/"
  },
+ "carrera/benahadux/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cv-benahadux",
+  "municipio": "Benahadux",
+  "nombre": "CV Benahadux",
+  "provincia": "Almería",
+  "resultados_web": "https://www.todofondo.net/resultados/finalizadas/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.92666,
+   "lng": -2.4613
+  },
+  "url_oficial": "https://www.todofondo.net/prueba/ver/cv-benahadux---719/"
+ },
  "carrera/benat-elzo-mendi-lasterketa-hondarribia/": {
   "comunidad": "País Vasco",
   "distancia_km": 11.0,
@@ -3428,6 +3509,33 @@
    "lng": -0.01101
   },
   "url_oficial": "https://web.rockthesport.com/es/event/bodegas-xalo-bernia-moscatel-9e-circuit-trail-marina-2627"
+ },
+ "carrera/berrea-trail-race-orihuela-del-tremedal/": {
+  "comunidad": "Aragón",
+  "desnivel_positivo_m": 1500,
+  "distancia_km": 42.0,
+  "distancias_km": [
+   42.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "08:00",
+  "id": "rl-berrea-trail-race",
+  "municipio": "Orihuela del Tremedal",
+  "nombre": "Berrea Trail Race",
+  "provincia": "Teruel",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 40.55055,
+   "lng": -1.65057
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/viii-berrea-trail-race-2026"
  },
  "carrera/bestial-race-el-hierro/": {
   "comunidad": "Canarias",
@@ -5591,6 +5699,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/vii-carrera-contra-la-violencia-de-genero-de-lucillos-"
  },
+ "carrera/carrera-contra-la-violencia-de-genero-miranda-de-azan/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:30",
+  "id": "rl-carrera-contra-la-violencia-de-genero-miranda-de-azan",
+  "municipio": "Miranda de Azán",
+  "nombre": "Carrera Contra la Violencia de Género - Miranda de Azán",
+  "precio_desde": 8.0,
+  "provincia": "Salamanca",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.88712,
+   "lng": -5.68145
+  },
+  "url_oficial": "https://atletismosalmantino.org/MirandadeAzan/index.html"
+ },
  "carrera/carrera-contra-la-violencia-de-genero-villanueva-de-gallego/": {
   "comunidad": "Aragón",
   "fecha": "2026-11-22",
@@ -6183,6 +6318,139 @@
   },
   "url_oficial": "https://uno.es/carreras/carrera-de-la-salud-mental-2026"
  },
+ "carrera/carrera-de-navidad-alerre/": {
+  "comunidad": "Aragón",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-carrera-de-navidad-alerre",
+  "municipio": "Alerre",
+  "nombre": "Carrera de Navidad Alerre",
+  "precio_desde": 14.0,
+  "provincia": "Huesca",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.16372,
+   "lng": -0.46108
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/iv-carrera-navidad-de-alerre"
+ },
+ "carrera/carrera-de-navidad-callosa-de-segura/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:30",
+  "id": "rl-carrera-de-navidad-callosa-de-segura",
+  "municipio": "Callosa de Segura",
+  "nombre": "Carrera de Navidad Callosa de Segura",
+  "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "Autorización para menores",
+    "url": "https://www.alcanzatumeta.es/uploads/7645c0b84f4e6822bf810d0edc76acf427a10ece.pdf"
+   },
+   {
+    "texto": "5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/08297116c2cbfbae453f8f99230469b6.pdf"
+   },
+   {
+    "texto": "MARCHA NÓRDICA",
+    "url": "https://alcanzatumeta.es/uploads/resultados/c2b22954b593300c7634c4a415e64f16.pdf"
+   },
+   {
+    "texto": "EQUIPOS",
+    "url": "https://alcanzatumeta.es/uploads/resultados/92882111c56960461a963f108e42a8bd.pdf"
+   },
+   {
+    "texto": "8K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/8cb4961180699e6303f2b7347becd668.pdf"
+   },
+   {
+    "texto": "4.5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/746aacbbbbcf639fc52ccc628754a0ce.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.12694,
+   "lng": -0.8733
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/carrera-de-navidad-de-callosa-de-segura-2026"
+ },
+ "carrera/carrera-de-navidad-vera/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:30",
+  "id": "rl-carrera-de-navidad-vera",
+  "municipio": "Vera",
+  "nombre": "Carrera de Navidad Vera",
+  "provincia": "Almería",
+  "resultados": [
+   {
+    "texto": "Clasificación SUB 12",
+    "url": "https://alcanzatumeta.es/uploads/resultados/60326aa1c31f67a44f1bcf955594337bed0b52ea.pdf"
+   },
+   {
+    "texto": "Clasificación SUB 10",
+    "url": "https://alcanzatumeta.es/uploads/resultados/f3b7d64549f1ec50ab51c87b0cde7f058da763de.pdf"
+   },
+   {
+    "texto": "Clasificación SUB 8",
+    "url": "https://alcanzatumeta.es/uploads/resultados/ce7e81fd179d30bae38b5b6a493aea906007581c.pdf"
+   },
+   {
+    "texto": "Clasificación SUB 6",
+    "url": "https://alcanzatumeta.es/uploads/resultados/6562ffffd865956373b437fba2046f25a47ee81f.pdf"
+   },
+   {
+    "texto": "Clasificación equipos 10K · Mixto forzado (mín. 2 mujeres)",
+    "url": "https://alcanzatumeta.es/uploads/resultados/d8e40292607617092a1640f8f089e4f347527b1c.pdf"
+   },
+   {
+    "texto": "Clasificación 3.3K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/167e54fda1fea74850d851ec8bab41c913a48eb7.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.24768,
+   "lng": -1.86792
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/xiii-carrera-de-navidad-vera-2026"
+ },
  "carrera/carrera-de-papa-noel-la-florida-alicante-casco-antiguo-santa-cruz/": {
   "comunidad": "Comunidad Valenciana",
   "fecha": "2026-11-28",
@@ -6363,6 +6631,30 @@
    "lng": -0.91342
   },
   "url_oficial": "https://www.alcanzatumeta.es/xii-carrera-del-pavo-y-papa-noel"
+ },
+ "carrera/carrera-donacion-de-organos-alicante-alicante-alacant/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:00",
+  "id": "rl-carrera-donacion-de-organos-alicante",
+  "municipio": "Alicante (Alacant)",
+  "nombre": "Carrera Donación de Órganos Alicante",
+  "precio_desde": 8.0,
+  "provincia": "Alicante",
+  "resultados_web": "https://grupobrotons.com/clasificaciones/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.346,
+   "lng": -0.49069
+  },
+  "url_oficial": "https://grupobrotons.com/event/i-carrera-donacion-de-organos-alicante-2026/"
  },
  "carrera/carrera-e-del-telefono-de-la-esperanza-pamplona/": {
   "comunidad": "Navarra",
@@ -6684,6 +6976,43 @@
   },
   "url_oficial": "https://22q.es/contenido/56-VI-carrera-hazvisible22q.html"
  },
+ "carrera/carrera-ibero-navidena-ibros/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:30",
+  "id": "rl-carrera-ibero-navidena",
+  "municipio": "Ibros",
+  "nombre": "Carrera Ibero Navideña",
+  "provincia": "Jaén",
+  "resultados": [
+   {
+    "texto": "CLASIFICACIÓN POR CATEGORÍAS V CARRERA IBERO-NAVIDEÑA",
+    "url": "https://deportime.es/wp-content/uploads/2026/11/CLASIFICACION-POR-CATEGORIAS-V-CARRERA-IBERO-NAVIDENA-1.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN GENERAL V CARRERA IBERO-NAVIDEÑA",
+    "url": "https://deportime.es/wp-content/uploads/2026/11/CLASIFICACION-GENERAL-V-CARRERA-IBERO-NAVIDENA-1.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN V CARRERA IBERO-NAVIDEÑA INFANTIL",
+    "url": "https://deportime.es/wp-content/uploads/2026/11/CLASIFICACION-V-CARRERA-IBERO-NAVIDENA-INFANTIL.pdf"
+   }
+  ],
+  "resultados_web": "https://deportime.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.02044,
+   "lng": -3.50161
+  },
+  "url_oficial": "https://deportime.es/events/v-carrera-ibero-navidena-2026/"
+ },
  "carrera/carrera-inclusiva-metasport-clm-albacete/": {
   "comunidad": "Castilla-La Mancha",
   "distancia_km": 5.0,
@@ -6987,6 +7316,32 @@
    "lng": -3.72141
   },
   "url_oficial": "https://www.deporticket.com/web-evento/13115-13a-carrera-y-caminata-popular-por-la-diabetes"
+ },
+ "carrera/carrera-navidena-cortesina-hernan-cortes/": {
+  "comunidad": "Extremadura",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-navidena-cortesina",
+  "municipio": "Hernán Cortes",
+  "nombre": "Carrera Navideña Cortesina",
+  "precio_desde": 6.0,
+  "provincia": "Badajoz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.02784,
+   "lng": -5.93239
+  },
+  "url_oficial": "https://www.chipserena.es/web-evento/14227-xii-carrera-navidena-cortesina"
  },
  "carrera/carrera-nocturna-ciudad-de-camas/": {
   "comunidad": "Andalucía",
@@ -9219,6 +9574,31 @@
   },
   "url_oficial": "https://deportes.dipualba.es/deportes/FichaPrueba/1120"
  },
+ "carrera/carrera-popular-navidena-galvez/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-991fcd54",
+  "municipio": "Gálvez",
+  "nombre": "XXIII Carrera Popular Navideña Galvez 2026",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.70056,
+   "lng": -4.27371
+  },
+  "url_oficial": "https://inscripciones.runrunsports.com/eventos/xxiii-carrera-popular-navidena-galvez-2026"
+ },
  "carrera/carrera-popular-nocturna-dia-mundial-enfermos-de-alzheimer-san-fernando/": {
   "comunidad": "Andalucía",
   "distancia_km": 8.0,
@@ -9274,6 +9654,32 @@
    "lng": -5.44539
   },
   "url_oficial": "https://crono.sesca.es/carrera/?idCarrera=887&amp;nombre=xxxi-carrera-popular-nutrias-pantaneras"
+ },
+ "carrera/carrera-popular-paracuellos-de-jarama/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-popular-paracuellos-de-jarama",
+  "municipio": "Paracuellos de Jarama",
+  "nombre": "Carrera Popular Paracuellos de Jarama",
+  "precio_desde": 12.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.5056,
+   "lng": -3.53021
+  },
+  "url_oficial": "https://www.correparacuellos.es/"
  },
  "carrera/carrera-popular-paseo-de-consolacion-memorial-dionisio-delgado-utrera/": {
   "comunidad": "Andalucía",
@@ -9690,6 +10096,43 @@
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14408/"
  },
+ "carrera/carrera-popular-san-jeromin-de-benferri/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:00",
+  "id": "rl-carrera-popular-san-jeromin-de-benferri",
+  "municipio": "Benferri",
+  "nombre": "Carrera Popular San Jeromín de Benferri",
+  "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/24f2e8a343846e3272dc9880de3e45c657e19bbd10be9c01.pdf"
+   },
+   {
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/9be139395217e2772b8d8e1ac6ffe2ae.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.14249,
+   "lng": -0.96176
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/i-carrera-popular-san-jeromin-de-benferri-2026"
+ },
  "carrera/carrera-popular-san-roque-contra-la-violencia-de-genero/": {
   "comunidad": "Andalucía",
   "fecha": "2026-11-21",
@@ -9846,6 +10289,39 @@
    "lng": -3.79991
   },
   "url_oficial": "https://web.rockthesport.com/es/event/vii-carrera-contra-la-violencia-de-genero-corre-para-pararlo"
+ },
+ "carrera/carrera-popular-solidaria-memorial-tomas-dominguez-pelayo-boecillo/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:00",
+  "id": "rl-carrera-popular-solidaria-memorial-tomas-dominguez-pelayo",
+  "municipio": "Boecillo",
+  "nombre": "Carrera Popular Solidaria Memorial Tomás Domínguez Pelayo",
+  "precio_desde": 6.0,
+  "provincia": "Valladolid",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.runvasport.es/inscripcion/17a-carrera-popular-solidaria-memorial-tomas-dominguez-pelayo/clasificaciones/"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.54152,
+   "lng": -4.7006
+  },
+  "url_oficial": "https://inscripciones.runvasport.es/inscripcion/17a-carrera-popular-solidaria-memorial-tomas-dominguez-pelayo/"
  },
  "carrera/carrera-popular-solidaria-por-la-diabetes-toledo/": {
   "comunidad": "Castilla-La Mancha",
@@ -10247,6 +10723,31 @@
    "lng": -4.83197
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14416/"
+ },
+ "carrera/carrera-popular-villa-de-nescania-valle-de-abdalajis/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cp-villa-de-nescania-valle-de-abdalajis",
+  "municipio": "Valle de Abdalajís",
+  "nombre": "Carrera Popular Villa de Nescania - Valle de Abdalajís",
+  "provincia": "Málaga",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.93137,
+   "lng": -4.68426
+  },
+  "url_oficial": "https://web.faalive.com/ch/2026/14420/"
  },
  "carrera/carrera-popular-villa-de-oliva-oliva-de-la-frontera/": {
   "comunidad": "Extremadura",
@@ -13609,6 +14110,27 @@
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14575/"
  },
+ "carrera/circuito-diputacion-de-sevilla-de-campo-a-traves-las-cabezas-de-san-juan/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-circuito-diputacion-de-sevilla-de-campo-a-traves-las-cabezas-de-san-juan",
+  "municipio": "Las Cabezas de San Juan",
+  "nombre": "Circuito Diputación de Sevilla de Campo a Través - Las Cabezas de San Juan",
+  "provincia": "Sevilla",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.98029,
+   "lng": -5.93833
+  },
+  "url_oficial": "https://web.faalive.com/ch/2026/14550/"
+ },
  "carrera/circuito-diputacion-de-sevilla-de-campo-a-traves-mairena-del-alcor/": {
   "comunidad": "Andalucía",
   "distancia_km": 8.0,
@@ -15667,6 +16189,57 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/-xii-cross-el-arriero-eulate"
  },
+ "carrera/cross-el-hecho-de-guadalcazar/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-el-hecho-de-guadalcazar",
+  "municipio": "Guadalcázar",
+  "nombre": "Cross El Hecho de Guadalcázar",
+  "provincia": "Córdoba",
+  "resultados": [
+   {
+    "texto": "22/11 – XXXVI CAÑADA REAL SORIANA",
+    "url": "https://masatletismocrono.com/wp-content/uploads/CLAS_XXXVI_VILLARRUBIA.pdf"
+   },
+   {
+    "texto": "08/11 – VIII TRAIL TURDULOS BELALCAZAR",
+    "url": "https://masatletismocrono.com/wp-content/uploads/CLAS_VIII_TRAIL_TURDULOS.pdf"
+   },
+   {
+    "texto": "25/10 – IX TRAIL GALLO POZOBLANCO",
+    "url": "https://masatletismocrono.com/wp-content/uploads/CLAS_IX_TRAIL_GALLO.pdf"
+   },
+   {
+    "texto": "24/10 – XIV NOCTURNA RUNNING ALCOLEA",
+    "url": "https://masatletismocrono.com/wp-content/uploads/CLAS_XIV_NOCTURNA_ALCOLEA.pdf"
+   },
+   {
+    "texto": "10/10 – CXM POR LA SALUD MENTAL – CORDOBA",
+    "url": "https://masatletismocrono.com/wp-content/uploads/CLAS_CXM_SALUD_MENTAL.pdf"
+   },
+   {
+    "texto": "20/09 – SIERRA MORENA SUP FESTIVAL – ANDUJAR",
+    "url": "https://masatletismocrono.com/wp-content/uploads/CLAS_SIERRASUP_PADELSURF.pdf"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.75776,
+   "lng": -4.94353
+  },
+  "url_oficial": "https://masatletismo.com/2026/12/08/2026-12-12-atencion-que-quedan-solo-48-horas-para-el-cierre-de-inscripciones-en-el-xvi-cross-el-hecho-guadalcazar-cordoba/"
+ },
  "carrera/cross-estella-del-marques/": {
   "comunidad": "Andalucía",
   "distancia_km": 8.0,
@@ -16053,6 +16626,55 @@
   },
   "url_oficial": "https://crosscantimpalos.com/"
  },
+ "carrera/cross-navidad-marcilla/": {
+  "comunidad": "Navarra",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "15:30",
+  "id": "rl-cross-navidad",
+  "municipio": "Marcilla",
+  "nombre": "Cross Navidad - Marcilla",
+  "provincia": "Navarra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.32782,
+   "lng": -1.73806
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/cross-navidad-2026"
+ },
+ "carrera/cross-navideno-puerto-de-la-cruz/": {
+  "comunidad": "Canarias",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "19:00",
+  "id": "rl-cross-navideno-puerto-de-la-cruz",
+  "municipio": "Puerto de la Cruz",
+  "nombre": "Cross Navideño Puerto de la Cruz",
+  "precio_desde": 5.0,
+  "provincia": "Santa Cruz de Tenerife",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.41141,
+   "lng": -16.54496
+  },
+  "url_oficial": "https://inscripciones.chronotrackcanarias.com/inscripcion/iii-cross-navideno-puerto-de-la-cruz-2026/"
+ },
  "carrera/cross-nocturno-10k-ciudad-de-coria/": {
   "comunidad": "Extremadura",
   "distancia_km": 10.0,
@@ -16285,6 +16907,34 @@
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14526/"
  },
+ "carrera/cross-popular-competitivo-y-solidario-de-castellar-de-la-frontera/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-popular-ludico-y-solidario-de-castellar-de-la-frontera",
+  "municipio": "Castellar de la Frontera",
+  "nombre": "Cross Popular Competitivo y Solidario de Castellar de la Frontera",
+  "provincia": "Cádiz",
+  "resultados": [
+   {
+    "texto": "GENERAL SUB10",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/755/general-sub10.pdf"
+   }
+  ],
+  "resultados_web": "https://www.cronofinisher.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.28535,
+   "lng": -5.42028
+  },
+  "url_oficial": "https://www.cronofinisher.com/evento/iii-cross-popular-competitivo-y-solidario-de-castellar-de-la-frontera/"
+ },
  "carrera/cross-popular-de-sariegos-sariegos-del-bernesga/": {
   "comunidad": "Castilla y León",
   "distancia_km": 10.0,
@@ -16477,6 +17127,37 @@
    "lng": -0.77041
   },
   "url_oficial": "https://www.babelsport.com/evento/tarafa-2026/Reglamento/"
+ },
+ "carrera/cross-rural-asta-regia-8k-jerez-de-la-frontera/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-rural-asta-regia-8k",
+  "municipio": "Jerez de la Frontera",
+  "nombre": "Cross Rural Asta Regia 8K",
+  "provincia": "Cádiz",
+  "resultados": [
+   {
+    "texto": "Clasificación y Fotos",
+    "url": "https://crono.sesca.es/carrera/carrera-clasificacion/?idCarrera=920"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.68501,
+   "lng": -6.12607
+  },
+  "url_oficial": "https://crono.sesca.es/carrera/?idCarrera=920&amp;nombre=ii-cross-rural-asta-regia-8k-2026"
  },
  "carrera/cross-rural-torrecera-el-torno-la-barca-de-la-florida/": {
   "comunidad": "Andalucía",
@@ -16778,6 +17459,31 @@
    "lng": -4.58114
   },
   "url_oficial": "https://inscripciones.runvasport.es/inscripcion/xii-cross-tudela-de-duero-memorial-daniel-gonzalez-de-lucas/"
+ },
+ "carrera/cross-uam-madrid/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-uam",
+  "municipio": "Madrid",
+  "nombre": "Cross UAM",
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.51907,
+   "lng": -3.77588
+  },
+  "url_oficial": "https://www.crossuniversitario.com/carreras/20-2026-2027/89-xxxvii-cross-uam-2026-2027"
  },
  "carrera/cross-universidad-de-alcala-alcala-de-henares/": {
   "comunidad": "Comunidad de Madrid",
@@ -17255,6 +17961,31 @@
   },
   "url_oficial": "https://cursacamidesirga.picossatrail.cat/"
  },
+ "carrera/cursa-cami-reial-ferrerias/": {
+  "comunidad": "Baleares",
+  "distancia_km": 25.0,
+  "distancias_km": [
+   25.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-cami-reial",
+  "municipio": "Ferrerías",
+  "nombre": "Cursa Camí Reial",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.98316,
+   "lng": 4.01272
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566109"
+ },
  "carrera/cursa-caminada-dona-rural-riudecanyes/": {
   "comunidad": "Cataluña",
   "distancia_km": 7.0,
@@ -17376,6 +18107,27 @@
    "lng": 1.98693
   },
   "url_oficial": "https://www.cursacontralaviolenciadegenere.cat/"
+ },
+ "carrera/cursa-cec-collserola-barcelona/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-cec-collserola",
+  "municipio": "Barcelona",
+  "nombre": "Cursa CEC-Collserola",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.3874,
+   "lng": 2.16857
+  },
+  "url_oficial": "https://collserola.cec.cat/"
  },
  "carrera/cursa-companys-barcelona/": {
   "comunidad": "Cataluña",
@@ -17636,6 +18388,31 @@
    "lng": 1.15863
   },
   "url_oficial": "https://atleticmontblanc.cat/cursa-de-la-dona-2026/"
+ },
+ "carrera/cursa-de-la-llum-ripoll/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-de-la-llum",
+  "municipio": "Ripoll",
+  "nombre": "Cursa de la Llum",
+  "provincia": "Girona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.19946,
+   "lng": 2.19076
+  },
+  "url_oficial": "https://www.9hsports.cat/ca/informacio_cursa/1344"
  },
  "carrera/cursa-de-la-ratafia-santa-coloma-de-farners/": {
   "comunidad": "Cataluña",
@@ -18295,6 +19072,31 @@
   },
   "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566121"
  },
+ "carrera/cursa-ens-mou-cardedeu/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-ens-mou-cardedeu",
+  "municipio": "Cardedeu",
+  "nombre": "Cursa Ens Mou Cardedeu",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.6394,
+   "lng": 2.35915
+  },
+  "url_oficial": "https://ensmou.vivelloc.cat/"
+ },
  "carrera/cursa-entrepobles-la-garrotxa-olot/": {
   "comunidad": "Cataluña",
   "distancia_km": 10.0,
@@ -18484,6 +19286,32 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xxii-cursa-km-contra-el-cancer-santa-coloma-de-gramenet"
  },
+ "carrera/cursa-la-glacada-llica-de-vall/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-la-glacada-llica-de-vall",
+  "municipio": "Lliçà de Vall",
+  "nombre": "Cursa La Glaçada Lliçà de Vall",
+  "precio_desde": 5.0,
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.58319,
+   "lng": 2.23966
+  },
+  "url_oficial": "https://gesport.cat/cursa-la-glacada-llica-de-vall/"
+ },
  "carrera/cursa-marxa-contra-el-cancer-arboc-l-arboc/": {
   "comunidad": "Cataluña",
   "distancia_km": 5.0,
@@ -18665,6 +19493,31 @@
    "lng": 2.16687
   },
   "url_oficial": "https://cncaldes.cat/atletisme"
+ },
+ "carrera/cursa-muntanyes-arta/": {
+  "comunidad": "Baleares",
+  "distancia_km": 30.0,
+  "distancias_km": [
+   30.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-muntanyes-darta",
+  "municipio": "Artá",
+  "nombre": "Cursa Muntanyes d'Artà.",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.69462,
+   "lng": 3.35093
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7380124"
  },
  "carrera/cursa-neandertal-de-capellades/": {
   "comunidad": "Cataluña",
@@ -19445,6 +20298,47 @@
   },
   "url_oficial": "https://inscripciones.tecnocrono.com/inscripcion/iv-cxm-el-ronquillo/"
  },
+ "carrera/cxm-el-vergel-berchules-alcutar/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 24.0,
+  "distancias_km": [
+   24.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:00",
+  "id": "rl-cxm-el-vergel-berchules-alcutar",
+  "municipio": "Bérchules",
+  "nombre": "CxM el Vergel Bérchules-Alcútar",
+  "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/iv-cxm-el-vergel-berchules-alcutar-2026-trail-24-km"
+   },
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/iv-cxm-el-vergel-berchules-alcutar-2026-minitrail-12-km"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/REGLAMENTO_TRAIL_2026_1.pdf"
+   }
+  ],
+  "resultados_web": "https://www.cruzandolameta.es/resultados/",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 36.97516,
+   "lng": -3.19115
+  },
+  "url_oficial": "https://www.cruzandolameta.es/pruebas/iv-cxm-el-vergel-berchules-alcutar-2026/"
+ },
  "carrera/cxm-embalse-de-beas/": {
   "comunidad": "Andalucía",
   "distancia_km": 26.0,
@@ -19870,6 +20764,29 @@
    "lng": -16.73382
   },
   "url_oficial": "https://inscripciones.chronotrackcanarias.com/inscripcion/del-hard-rock-al-cielo-by-espiritu-triabona-adeje/"
+ },
+ "carrera/del-mar-al-techo-de-ceuta-memorial-capitan-alvaro-garcia-benzu/": {
+  "comunidad": "Ceuta",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-del-mar-al-techo-de-ceuta-memorial-capitan-alvaro-garcia",
+  "municipio": "Benzú",
+  "nombre": "Del Mar al Techo de Ceuta Memorial Capitán Álvaro García",
+  "plazas_max": 179,
+  "precio_desde": 5.0,
+  "provincia": "Ceuta",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 35.91603,
+   "lng": -5.37334
+  },
+  "url_oficial": "https://www.mistiemposconchip.com/es/eventos/del-mar-al-techo-de-ceuta-1er-memorial-capitan-alvaro-garcia"
  },
  "carrera/desafio-bomberos-san-sebastian-de-los-reyes/": {
   "comunidad": "Comunidad de Madrid",
@@ -20799,6 +21716,28 @@
    "lng": -1.83366
   },
   "url_oficial": "https://web.rockthesport.com/es/event/en-marcha-contra-el-cancer-ibdes-2026"
+ },
+ "carrera/en-marcha-contra-el-cancer-la-puebla-de-alfinden/": {
+  "comunidad": "Aragón",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:30",
+  "id": "rl-en-marcha-contra-el-cancer-la-puebla-de-alfinden",
+  "municipio": "La Puebla de Alfindén",
+  "nombre": "En Marcha Contra el Cáncer La Puebla de Alfindén",
+  "provincia": "Zaragoza",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.63242,
+   "lng": -0.74972
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/en-marcha-contra-el-cancer-la-puebla-de-alfinden-2026"
  },
  "carrera/en-marcha-contra-el-cancer-longares/": {
   "comunidad": "Aragón",
@@ -23859,6 +24798,31 @@
   },
   "url_oficial": "https://gesport.cat/2026cursa-la-vicentina-5k-10k/"
  },
+ "carrera/la-viorna-vertical-nocturno-potes/": {
+  "comunidad": "Cantabria",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-la-viorna-vertical-nocturno",
+  "municipio": "Potes",
+  "nombre": "La Viorna Vertical Nocturno",
+  "provincia": "Cantabria",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 43.1536,
+   "lng": -4.62361
+  },
+  "url_oficial": "https://www.gedsports.com/race/la-viorna-vertical-nocturno-gran-premio-ano-jubilar-lebaniego-2026"
+ },
  "carrera/lagotlon-puerto-de-la-cruz/": {
   "comunidad": "Canarias",
   "distancia_km": 6.0,
@@ -25238,6 +26202,41 @@
    "lng": -5.15103
   },
   "url_oficial": "https://www.maratoncostadelsol.com/"
+ },
+ "carrera/maraton-dany-sport-corralejo-grandes-playas-la-oliva/": {
+  "comunidad": "Canarias",
+  "distancia_km": 42.0,
+  "distancias_km": [
+   42.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-maraton-dany-sport-corralejo-grandes-playas",
+  "municipio": "La Oliva",
+  "nombre": "Maratón Dany Sport Corralejo Grandes Playas",
+  "provincia": "Las Palmas",
+  "resultados": [
+   {
+    "texto": "REGLAMENTO",
+    "url": "https://maratoncorralejo.com/wp-content/uploads/2026/01/REGLAMENTO-III-MARATON-DANY-SPORT-CORRALEJO-GRANDES-PLAYAS-2025-1.pdf"
+   },
+   {
+    "texto": "AUTORIZACIÓN RETIRADA DORSAL",
+    "url": "https://maratoncorralejo.com/wp-content/uploads/2026/12/AUTORIZACION-RETIRADA-DORSAL-2026.pdf"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.61008,
+   "lng": -13.92673
+  },
+  "url_oficial": "https://maratoncorralejo.com/"
  },
  "carrera/maraton-de-los-reyes-de-la-subbetica-cabra/": {
   "comunidad": "Andalucía",
@@ -27975,6 +28974,31 @@
   },
   "url_oficial": "https://www.millescerdanyola.com/"
  },
+ "carrera/mini-marato-formentera-san-francisco-javier/": {
+  "comunidad": "Baleares",
+  "distancia_km": 12.0,
+  "distancias_km": [
+   12.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-mini-marato-formentera",
+  "municipio": "San Francisco Javier",
+  "nombre": "Mini Marató Formentera",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.70545,
+   "lng": 1.4285
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566157"
+ },
  "carrera/minitrail-y-senderismo-contra-la-violencia-de-genero-trevelez/": {
   "comunidad": "Andalucía",
   "distancia_km": 7.0,
@@ -28824,6 +29848,32 @@
   },
   "url_oficial": "https://fegatri.org/evento/nada-e-corre-ribeira-clasificatoria-zona-3-2026/"
  },
+ "carrera/neblina-tres-valles-valleseco/": {
+  "comunidad": "Canarias",
+  "distancia_km": 16.0,
+  "distancias_km": [
+   16.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-neblina-tres-valles",
+  "municipio": "Valleseco",
+  "nombre": "Neblina Tres Valles",
+  "provincia": "Las Palmas",
+  "resultados_web": "https://tripasioneventos.com/eventos/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.05021,
+   "lng": -15.57509
+  },
+  "url_oficial": "https://tripasioneventos.com/event/neblina-tres-valles/"
+ },
  "carrera/night-city-trail-quimera-infinita-torrelavega/": {
   "comunidad": "Cantabria",
   "distancia_km": 15.0,
@@ -29594,6 +30644,33 @@
    "lng": -6.40584
   },
   "url_oficial": "https://www.deporticket.com/web-evento/14156-play-run-almendralejo"
+ },
+ "carrera/play-run-fuente-del-maestre/": {
+  "comunidad": "Extremadura",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-music-run-fuente-del-maestre",
+  "municipio": "Fuente del Maestre",
+  "nombre": "Play Run Fuente del Maestre",
+  "precio_desde": 50.0,
+  "provincia": "Badajoz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.52673,
+   "lng": -6.44901
+  },
+  "url_oficial": "https://www.playrunbadajoz.com/"
  },
  "carrera/play-run-merida/": {
   "comunidad": "Extremadura",
@@ -30966,6 +32043,156 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/san-marton-8km-2026"
  },
+ "carrera/san-silvestre-de-alcorcon/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-alcorcon",
+  "municipio": "Alcorcón",
+  "nombre": "San Silvestre de Alcorcón",
+  "precio_desde": 12.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.34685,
+   "lng": -3.82784
+  },
+  "url_oficial": "https://www.sansilvestrealcorcon.com/"
+ },
+ "carrera/san-silvestre-de-armilla/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-armilla",
+  "municipio": "Armilla",
+  "nombre": "San Silvestre de Armilla",
+  "provincia": "Granada",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.14392,
+   "lng": -3.62545
+  },
+  "url_oficial": "https://www.global-tempo.com/carreras.php?id=3319"
+ },
+ "carrera/san-silvestre-de-lacara-montijo/": {
+  "comunidad": "Extremadura",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-lacara",
+  "municipio": "Montijo",
+  "nombre": "San Silvestre de Lácara",
+  "provincia": "Badajoz",
+  "resultados": [
+   {
+    "texto": "CLASIFICACIÓN DEL CIRCUITO TRAS 3 PRUEBAS - ADULTOS",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/762/clasificacion-tras-3-prueba-adultos.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN DEL CIRCUITO TRAS 3 PRUEBAS - INFANTILES",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/762/clasificacion-infantiles-tras-3-pruebas.pdf"
+   },
+   {
+    "texto": "INSCRITOS ORDENADOS POR APELLIDO",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/762/listado-xv-san-silvestre-la-cara-orden-alfabe-tico-con-dorsal.pdf"
+   },
+   {
+    "texto": "CLASIFICACION SUB 8",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/762/sub-8-general.pdf"
+   },
+   {
+    "texto": "CLASIFICACION SUB 10- SUB12",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/762/s10-s12-general.pdf"
+   },
+   {
+    "texto": "CLASIFICACION SUB 14",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/762/s14-general.pdf"
+   }
+  ],
+  "resultados_web": "https://www.cronofinisher.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.90892,
+   "lng": -6.61721
+  },
+  "url_oficial": "https://www.cronofinisher.com/evento/xv-san-silvestre-lacara/"
+ },
+ "carrera/san-silvestre-senenchallenge-vega-de-gordon-la-pola-de-gordon/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-senenchallenge-vega-de-gordon",
+  "municipio": "La Pola de Gordón",
+  "nombre": "San Silvestre Senenchallenge - Vega de Gordón",
+  "provincia": "León",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.85438,
+   "lng": -5.67143
+  },
+  "url_oficial": "https://www.gedsports.com/race/san-silvestre-senenchallenge-2026"
+ },
+ "carrera/san-silvestre-solidaria-pobla-de-farnals-puebla-de-farnals/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-solidaria-pobla-de-farnals",
+  "municipio": "Puebla de Farnáls",
+  "nombre": "San Silvestre Solidaria Pobla de Farnals",
+  "provincia": "Valencia",
+  "resultados_web": "https://inscripciones.cronorunner.com/eventos-pasados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.57885,
+   "lng": -0.32666
+  },
+  "url_oficial": "https://inscripciones.cronorunner.com/evento/xi-san-silvestre-solidaria-pobla-de-farnals"
+ },
  "carrera/sanitas-marca-running-series-madrid/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 10.0,
@@ -31306,6 +32533,31 @@
   },
   "url_oficial": "https://runnerreg.co/race/sobrescobio-skyrace-2026"
  },
+ "carrera/social-run-solidaria-figueres/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 11.0,
+  "distancias_km": [
+   11.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-social-run-solidaria-figueres",
+  "municipio": "Figueres",
+  "nombre": "Social Run Solidària - Figueres",
+  "provincia": "Girona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.26551,
+   "lng": 2.9581
+  },
+  "url_oficial": "https://curses.cat/socialrun2026"
+ },
  "carrera/social-sunset-run-palma-puerto-de-palma/": {
   "comunidad": "Baleares",
   "distancia_km": 5.0,
@@ -31413,6 +32665,31 @@
    "lng": 2.65016
   },
   "url_oficial": "https://sportmaniacs.com/en/races/som-urban-race-2026"
+ },
+ "carrera/soxoguti-erronka-artziniega/": {
+  "comunidad": "País Vasco",
+  "distancia_km": 18.0,
+  "distancias_km": [
+   18.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-soxoguti-erronka",
+  "municipio": "Artziniega",
+  "nombre": "Soxoguti Erronka",
+  "provincia": "Álava",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.12058,
+   "lng": -3.12941
+  },
+  "url_oficial": "https://www.buscametas.com/modulos/ticket/evento.php?codigo=1390"
  },
  "carrera/spg-runningseries-aje-cordoba/": {
   "comunidad": "Andalucía",
@@ -32013,6 +33290,33 @@
    "lng": -17.23783
   },
   "url_oficial": "https://inscripciones.conchipcanarias.com/inscripcion/ix-trail-alajero-2026/"
+ },
+ "carrera/trail-ardenya-santa-cristina-d-aro/": {
+  "comunidad": "Cataluña",
+  "desnivel_positivo_m": 280,
+  "distancia_km": 23.0,
+  "distancias_km": [
+   23.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-trail-ardenya",
+  "municipio": "Santa Cristina d'Aro",
+  "nombre": "Trail Ardenya",
+  "precio_desde": 5.0,
+  "provincia": "Girona",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 41.81378,
+   "lng": 2.9973
+  },
+  "url_oficial": "https://www.matxacuca.com/portfolio/trail-ardenya/"
  },
  "carrera/trail-arona/": {
   "comunidad": "Canarias",
@@ -33393,6 +34697,39 @@
   },
   "url_oficial": "https://www.runnink.com/evento/ii-trail-las-aguilillas/98"
  },
+ "carrera/trail-las-palomas-zahara-de-la-sierra/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 39.0,
+  "distancias_km": [
+   39.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-trail-las-palomas",
+  "municipio": "Zahara de la Sierra",
+  "nombre": "Trail Las Palomas",
+  "plazas_max": 55,
+  "provincia": "Cádiz",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://gccsportevents.es/index.php/component/jdownloads/send/2-resultados25/57-resultados-xv-trail-las-palomas?Itemid=101"
+   }
+  ],
+  "resultados_web": "https://gccsportevents.es/index.php/resultados1",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 36.83949,
+   "lng": -5.39199
+  },
+  "url_oficial": "https://gccsportevents.es/index.php/trail-cxm/xv-trail-las-palomas"
+ },
  "carrera/trail-las-rozasrun-las-rozas-de-madrid/": {
   "comunidad": "Comunidad de Madrid",
   "desnivel_positivo_m": 85,
@@ -34246,6 +35583,33 @@
   },
   "url_oficial": "https://www.pulsaciones.net/carreras/08-11-2026-ivtrail-salvatrail-salvatierra-de-los-barros-2026/"
  },
+ "carrera/trail-san-silvestre-tembleca-tielmes/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:00",
+  "id": "rl-trail-san-silvestre-tembleca",
+  "municipio": "Tielmes",
+  "nombre": "Trail San Silvestre Tembleca",
+  "precio_desde": 8.0,
+  "provincia": "Madrid",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 40.24757,
+   "lng": -3.31245
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/iv-trail-san-silvestre-tembleca-"
+ },
  "carrera/trail-sant-galderic-ivorra/": {
   "comunidad": "Cataluña",
   "distancia_km": 10.0,
@@ -34889,6 +36253,27 @@
   },
   "url_oficial": "https://www.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7380234"
  },
+ "carrera/travesia-de-resistencia-milsendas-alpujarra-almocita/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-travesia-de-resistencia-milsendas-alpujarra",
+  "municipio": "Almócita",
+  "nombre": "Travesía de Resistencia MilSendas Alpujarra",
+  "provincia": "Almería",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.003,
+   "lng": -2.79012
+  },
+  "url_oficial": "https://inscripcion.online/almocitaactiva/"
+ },
  "carrera/travesia-de-resistencia-sierra-de-grazalema-prado-del-rey/": {
   "comunidad": "Andalucía",
   "distancia_km": 48.0,
@@ -35160,6 +36545,29 @@
   },
   "url_oficial": "https://ccnorte.com/evento/detalle/page/1/id/3400/li-trofeo-pedestrismo-concello-de-cangas-memorial-pepe-cordeiro"
  },
+ "carrera/trofeo-viveiberia-virgen-de-loreto-madrid/": {
+  "comunidad": "Comunidad de Madrid",
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:00",
+  "id": "rl-trofeo-viveiberia-virgen-de-loreto",
+  "municipio": "Madrid",
+  "nombre": "Trofeo Viveiberia Virgen de Loreto",
+  "precio_desde": 5.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.51907,
+   "lng": -3.77588
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/x-trofeo-viveiberia-virgen-de-loreto-2026"
+ },
  "carrera/trotabuhos-espinama/": {
   "comunidad": "Cantabria",
   "distancia_km": 16.0,
@@ -35237,6 +36645,33 @@
    "lng": -6.00722
   },
   "url_oficial": "https://www.tuskilometrosnosdanvida.org/carrera-informacion/"
+ },
+ "carrera/txantrea-krosa-pamplona/": {
+  "comunidad": "Navarra",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "12:00",
+  "id": "rl-txantrea-krosa",
+  "municipio": "Pamplona",
+  "nombre": "Txantrea Krosa",
+  "precio_desde": 15.0,
+  "provincia": "Navarra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.81253,
+   "lng": -1.64577
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/txantrea-krosa-26"
  },
  "carrera/txara-trail-marquina-jemein/": {
   "comunidad": "País Vasco",
@@ -36475,6 +37910,31 @@
   },
   "url_oficial": "https://inscripciones.cronorunner.com/evento/xli-10k-volta-a-peu-port-de-catarroja"
  },
+ "carrera/volta-a-peu-tous/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-vuelta-a-pie-tous",
+  "municipio": "Tous",
+  "nombre": "Volta a Peu Tous",
+  "provincia": "Valencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.13859,
+   "lng": -0.58609
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/vuelta-a-pie-nocturna-a-tous"
+ },
  "carrera/volta-aeroport-lleida-alguaire/": {
   "comunidad": "Cataluña",
   "distancia_km": 10.0,
@@ -36760,6 +38220,33 @@
    "lng": -4.11117
   },
   "url_oficial": "https://carrerasdemontana.com/2025/12/02/calendario-carreras-montana-castilla-la-mancha-2026-mayayo/"
+ },
+ "carrera/zizurkil-gau-cizurquil/": {
+  "comunidad": "País Vasco",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-12",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-zizurkil-gau",
+  "municipio": "Cizúrquil",
+  "nombre": "Zizurkil Gau",
+  "precio_desde": 5.0,
+  "provincia": "Gipuzkoa",
+  "resultados_web": "https://herrikrosa.eus/Clasificaciones.asp",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.19864,
+   "lng": -2.07418
+  },
+  "url_oficial": "https://herrikrosa.eus/Carreras2.asp?carrera=97&amp;Submit=Enviar"
  },
  "carrera/zurich-maraton-de-san-sebastian/": {
   "comunidad": "País Vasco",
