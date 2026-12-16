@@ -915,6 +915,7 @@
   "fuentes": [
    "Running.life"
   ],
+  "hora": "10:00",
   "id": "rl-10k-sant-mateu",
   "municipio": "San Mateo",
   "nombre": "10k Sant Mateu",
@@ -6573,28 +6574,28 @@
   "provincia": "Alicante",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=Carrera%20de%20Navidad%20de%20Callosa%20de%20Segura%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fcarrera-de-navidad-de-callosa-de-segura-2026"
+   },
+   {
+    "texto": "Clasificación MARCHA NÓRDICA",
+    "url": "https://alcanzatumeta.es/uploads/resultados/b33426878449dd53cf1d1c75d7c23a07c407500c.pdf"
+   },
+   {
+    "texto": "Clasificación 5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/0695b8dd65ee84d9bdcda52b5fb37c265e9a8d07.pdf"
+   },
+   {
     "texto": "Autorización para menores",
     "url": "https://www.alcanzatumeta.es/uploads/7645c0b84f4e6822bf810d0edc76acf427a10ece.pdf"
    },
    {
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/7443a12741360d7a0ed5ccb4f7f4893a241c7db6d735f5f8.pdf"
+   },
+   {
     "texto": "5K",
     "url": "https://alcanzatumeta.es/uploads/resultados/08297116c2cbfbae453f8f99230469b6.pdf"
-   },
-   {
-    "texto": "MARCHA NÓRDICA",
-    "url": "https://alcanzatumeta.es/uploads/resultados/c2b22954b593300c7634c4a415e64f16.pdf"
-   },
-   {
-    "texto": "EQUIPOS",
-    "url": "https://alcanzatumeta.es/uploads/resultados/92882111c56960461a963f108e42a8bd.pdf"
-   },
-   {
-    "texto": "8K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/8cb4961180699e6303f2b7347becd668.pdf"
-   },
-   {
-    "texto": "4.5K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/746aacbbbbcf639fc52ccc628754a0ce.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -6677,6 +6678,10 @@
   "provincia": "Almería",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=XIII%20Carrera%20de%20Navidad%20Vera%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxiii-carrera-de-navidad-vera-2026"
+   },
+   {
     "texto": "Clasificación SUB 12",
     "url": "https://alcanzatumeta.es/uploads/resultados/60326aa1c31f67a44f1bcf955594337bed0b52ea.pdf"
    },
@@ -6695,10 +6700,6 @@
    {
     "texto": "Clasificación equipos 10K · Mixto forzado (mín. 2 mujeres)",
     "url": "https://alcanzatumeta.es/uploads/resultados/d8e40292607617092a1640f8f089e4f347527b1c.pdf"
-   },
-   {
-    "texto": "Clasificación 3.3K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/167e54fda1fea74850d851ec8bab41c913a48eb7.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -8710,6 +8711,7 @@
     "url": "https://drive.google.com/drive/folders/1_rhKB80fmaXAnGrYVfK4gh30f3z3kdae"
    }
   ],
+  "resultados_web": "https://montureventos.com/ranking-list?event=55050&type=Carrera Popular 8km",
   "tipo": "popular",
   "ubicacion": {
    "lat": 37.28619,
@@ -10499,6 +10501,10 @@
   "provincia": "Alicante",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=I%20Carrera%20Popular%20San%20Jerom%C3%ADn%20de%20Benferri%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fi-carrera-popular-san-jeromin-de-benferri-2026"
+   },
+   {
     "texto": "5K",
     "url": "https://alcanzatumeta.es/uploads/resultados/24f2e8a343846e3272dc9880de3e45c657e19bbd10be9c01.pdf"
    },
@@ -10903,6 +10909,12 @@
   "municipio": "Vejer de la Frontera",
   "nombre": "Carrera Popular Vejer de la Frontera",
   "provincia": "Cádiz",
+  "resultados": [
+   {
+    "texto": "Clasificación y Fotos",
+    "url": "https://crono.sesca.es/carrera/carrera-clasificacion/?idCarrera=922"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 36.25203,
@@ -15670,7 +15682,7 @@
   "resultados": [
    {
     "texto": "Classificació provisional lliga 2026",
-    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Malgrat.pdf"
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-dAlella.pdf"
    }
   ],
   "tipo": "popular",
@@ -17474,6 +17486,18 @@
    {
     "texto": "INSCRITOS ORDENADOS POR APELLIDO",
     "url": "https://www.cronofinisher.com/images/biblioteca_eventos/763/inscritos-por-apellido.pdf"
+   },
+   {
+    "texto": "CLASIFICACION CARRERA ABSOLUTA POR CATEGORIAS",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/763/garro-categoria.pdf"
+   },
+   {
+    "texto": "CLASIFICACION GENERAL ABSOLUTA",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/763/garrovilla-absoluta-general.pdf"
+   },
+   {
+    "texto": "CLASIFICACION SUB 14",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/763/sub14-preparado.pdf"
    }
   ],
   "resultados_web": "https://www.cronofinisher.com/resultados/",
@@ -17586,6 +17610,12 @@
   "nombre": "Cross Pinar de la Barrosa",
   "precio_desde": 8.0,
   "provincia": "Cádiz",
+  "resultados": [
+   {
+    "texto": "CLASIFICACIONES",
+    "url": "https://gesconchip.es/clasificaciones/xxxiii-cross-pinar-de-la-barrosa/7-400-mtrs-sub-18-a-veteranos-g/general"
+   }
+  ],
   "resultados_web": "https://gesconchip.es/resultados",
   "tipo": "popular",
   "ubicacion": {
@@ -22069,6 +22099,16 @@
   "nombre": "Desafío Cimas de Blanca Trail",
   "precio_desde": 10.0,
   "provincia": "Murcia",
+  "resultados": [
+   {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=III%20Desaf%C3%ADo%20Cimas%20de%20Blanca%20Trail%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fiii-desafio-cimas-de-blanca-trail"
+   },
+   {
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/043cb9a71961067a74a4d85f60e8025555c6dba9f532eedf.pdf"
+   }
+  ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
   "tipo": "trail",
   "ubicacion": {
@@ -23732,6 +23772,24 @@
   "municipio": "Huércal de Almería",
   "nombre": "Extreme Iberus CxM Huércal de Almería",
   "provincia": "Almería",
+  "resultados": [
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/vii-extreme-iberus-cxm-cxm-iberus"
+   },
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/vii-extreme-iberus-cxm-mini-cxm-iberus"
+   },
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/vii-extreme-iberus-cxm-senderismo-travesia-11km"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/REGLAMENTO_CXM_HU%C3%89RCAL_DE_ALMER%C3%8DA_2026.pdf"
+   }
+  ],
   "resultados_web": "https://www.cruzandolameta.es/resultados/",
   "tipo": "trail",
   "ubicacion": {
@@ -26536,6 +26594,7 @@
   "municipio": "Carranque",
   "nombre": "III Legua Solidaria Carranque",
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.17058,
@@ -33754,6 +33813,12 @@
   "nombre": "San Silvestre de Alcorcón",
   "precio_desde": 12.0,
   "provincia": "Madrid",
+  "resultados": [
+   {
+    "texto": "Clasificaciones",
+    "url": "https://www.atletismomadrid.com/images/stories/ficheros/eventos/2026.12.12_San_Silvestre_Alcorcon.pdf?073708"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.34685,
@@ -36059,8 +36124,17 @@
    {
     "texto": "Quiénes somos",
     "url": "https://amidasports.com/wp-content/uploads/2026/11/Dossier_Amida_Sports.pdf"
+   },
+   {
+    "texto": "📄 Clasificación Trail 21K",
+    "url": "https://amidasports.com/wp-content/uploads/2026/12/CLAS-2026-2-AGUAS-21K.pdf"
+   },
+   {
+    "texto": "📄 Clasificación Sprint Trail 11K",
+    "url": "https://amidasports.com/wp-content/uploads/2026/12/CLAS-2026-2-AGUAS-11K.pdf"
    }
   ],
+  "resultados_web": "https://amidasports.com/evolutiva-circuito-trail-senda-de-gigantes/",
   "tipo": "trail",
   "ubicacion": {
    "lat": 39.28869,
@@ -38380,6 +38454,13 @@
   "municipio": "Guijuelo",
   "nombre": "Trofeo de Navidad \"Carrera del Turrón\" Diputación de Salamanca",
   "provincia": "Salamanca",
+  "resultados": [
+   {
+    "texto": "CARRERA ABSOLUTA Resultados",
+    "url": "https://www.orycronsport.com/competiciones/52184/resultados"
+   }
+  ],
+  "resultados_web": "https://www.orycronsport.com/competiciones/52185/resultados",
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.55901,
@@ -38625,7 +38706,7 @@
   "id": "rl-tus-kilometros-nos-dan-vida-mallorca",
   "municipio": "Palma",
   "nombre": "Tus Kilómetros Nos Dan Vida Mallorca",
-  "precio_desde": 14.0,
+  "precio_desde": 17.0,
   "provincia": "Baleares",
   "tipo": "popular",
   "ubicacion": {
