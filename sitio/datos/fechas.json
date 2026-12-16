@@ -1,6 +1,6 @@
 {
  "calendario/": [
-  "5fe591f077dd",
+  "57e70bb4013a",
   "2026-12-16"
  ],
  "calendario/abril-2027/": [
@@ -8,7 +8,7 @@
   "2026-12-11"
  ],
  "calendario/andalucia/": [
-  "f7aa053363b7",
+  "0b6f4cc728f5",
   "2026-12-16"
  ],
  "calendario/andalucia/almeria/": [
@@ -24,7 +24,7 @@
   "2026-12-16"
  ],
  "calendario/andalucia/granada/": [
-  "9d8696478ba4",
+  "70c5eedd0e8b",
   "2026-12-16"
  ],
  "calendario/andalucia/huelva/": [
@@ -60,7 +60,7 @@
   "2026-12-16"
  ],
  "calendario/asturias/": [
-  "9e9aa3a58879",
+  "3d0fcaf96904",
   "2026-12-16"
  ],
  "calendario/baleares/": [
@@ -84,7 +84,7 @@
   "2026-12-16"
  ],
  "calendario/castilla-la-mancha/": [
-  "dc6a42bc5432",
+  "9bd9b5c7ce1d",
   "2026-12-16"
  ],
  "calendario/castilla-la-mancha/albacete/": [
@@ -104,11 +104,11 @@
   "2026-12-16"
  ],
  "calendario/castilla-la-mancha/toledo/": [
-  "399a8856b8cb",
+  "85445b1ac8ce",
   "2026-12-16"
  ],
  "calendario/castilla-y-leon/": [
-  "cfaad8db3c8d",
+  "d1f96b03d34f",
   "2026-12-16"
  ],
  "calendario/castilla-y-leon/avila/": [
@@ -120,12 +120,12 @@
   "2026-12-16"
  ],
  "calendario/castilla-y-leon/leon/": [
-  "13eaf872eea8",
-  "2026-12-13"
+  "bd710b16581f",
+  "2026-12-16"
  ],
  "calendario/castilla-y-leon/palencia/": [
-  "cc20213e1b87",
-  "2026-12-11"
+  "400491ac1c81",
+  "2026-12-16"
  ],
  "calendario/castilla-y-leon/salamanca/": [
   "b629e92eb8f6",
@@ -176,7 +176,7 @@
   "2026-12-16"
  ],
  "calendario/comunidad-valenciana/": [
-  "805b61764f35",
+  "dfa6bf38d25c",
   "2026-12-16"
  ],
  "calendario/comunidad-valenciana/alicante/": [
@@ -188,19 +188,19 @@
   "2026-12-16"
  ],
  "calendario/comunidad-valenciana/valencia/": [
-  "658397d0a17f",
+  "4bd44d8d0deb",
   "2026-12-16"
  ],
  "calendario/diciembre-2026/": [
-  "70e9b381484c",
+  "bbea184f81ac",
   "2026-12-16"
  ],
  "calendario/enero-2027/": [
-  "377f99d26428",
+  "b29dcb2f7174",
   "2026-12-16"
  ],
  "calendario/extremadura/": [
-  "0a066f19c4b5",
+  "2d0430027c16",
   "2026-12-16"
  ],
  "calendario/extremadura/badajoz/": [
@@ -208,11 +208,11 @@
   "2026-12-16"
  ],
  "calendario/extremadura/caceres/": [
-  "3b6762d6d2b6",
+  "157d08d8e138",
   "2026-12-16"
  ],
  "calendario/febrero-2027/": [
-  "ca097a6c4674",
+  "b9ea4c76d1ca",
   "2026-12-16"
  ],
  "calendario/fin-de-semana/": [
@@ -220,11 +220,11 @@
   "2026-12-16"
  ],
  "calendario/galicia/": [
-  "8ce364eb2864",
+  "4914f1ce7996",
   "2026-12-16"
  ],
  "calendario/galicia/a-coruna/": [
-  "b27fd52a19c1",
+  "94d891dc4219",
   "2026-12-16"
  ],
  "calendario/galicia/lugo/": [
@@ -947,6 +947,10 @@
   "ee89c3de2827",
   "2026-12-11"
  ],
+ "carrera/carrera-de-navidad-legua-las-4-torres-villa-de-paredes-paredes-de-nava/": [
+  "70d2f3206fc7",
+  "2026-12-16"
+ ],
  "carrera/carrera-de-navidad-memorial-antonio-jimenez-avila/": [
   "614178d667c7",
   "2026-10-24"
@@ -974,6 +978,10 @@
  "carrera/carrera-de-reyes-5k-san-esteban-muros-de-nalon/": [
   "2a2d1edff689",
   "2026-12-12"
+ ],
+ "carrera/carrera-de-reyes-ayuntamiento-de-sariegos-sariegos-del-bernesga/": [
+  "9669dc1deda6",
+  "2026-12-16"
  ],
  "carrera/carrera-de-reyes-de-san-fulgencio/": [
   "e6d4b5a8e913",
@@ -1428,8 +1436,8 @@
   "2026-10-24"
  ],
  "carrera/carrera-popular-san-blas-los-yebenes/": [
-  "38fa6ae405d8",
-  "2026-12-11"
+  "23fa07d83ed6",
+  "2026-12-16"
  ],
  "carrera/carrera-popular-san-jeromin-de-benferri/": [
   "80b7bea54077",
@@ -1698,10 +1706,6 @@
  "carrera/carrera-solidaria-hermandad-cristo-rey-y-maria-santisima-estrella-san-fernando/": [
   "9a29011b3e50",
   "2026-11-23"
- ],
- "carrera/carrera-solidaria-inclusiva-ies-costa-teguise/": [
-  "0d218b2216f8",
-  "2026-11-22"
  ],
  "carrera/carrera-solidaria-kilometros-que-dan-vida-olias-del-rey/": [
   "a7ed1d4cea57",
@@ -3207,6 +3211,10 @@
   "8d529c6cdd95",
   "2026-11-30"
  ],
+ "carrera/la-valmojadena-valmojado/": [
+  "b7a2cd1d447f",
+  "2026-12-16"
+ ],
  "carrera/la-viorna-vertical-nocturno-potes/": [
   "d2f30fdb8c39",
   "2026-10-24"
@@ -4435,6 +4443,10 @@
   "a4955719f7cd",
   "2026-12-11"
  ],
+ "carrera/san-silvestre-de-neda-fene/": [
+  "cd7a1b25aeda",
+  "2026-12-16"
+ ],
  "carrera/san-silvestre-de-olite-erri-berri/": [
   "08edc169aee9",
   "2026-12-12"
@@ -4696,8 +4708,8 @@
   "2026-12-11"
  ],
  "carrera/san-silvestre-nambroca/": [
-  "d6b489ae11ee",
-  "2026-12-10"
+  "0717f1631c57",
+  "2026-12-16"
  ],
  "carrera/san-silvestre-navacerrada/": [
   "aeb0f0f5d86f",
@@ -4968,8 +4980,8 @@
   "2026-11-20"
  ],
  "carrera/san-silvestre-villacanera-villacanas/": [
-  "bf2d50b8d924",
-  "2026-12-10"
+  "738c8d03968f",
+  "2026-12-16"
  ],
  "carrera/san-silvestre-villarcayesa-villarcayo/": [
   "4517ccad0783",
