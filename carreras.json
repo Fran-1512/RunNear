@@ -6647,10 +6647,8 @@
       "lng": -13.5596
     },
     "ubicacion_exacta": true,
-    "distancia_km": 6.0,
-    "distancias_km": [
-      6.0
-    ],
+    "distancia_km": null,
+    "distancias_km": [],
     "url_oficial": "https://sportmaniacs.com/en/races/carrera-solidaria-inclusiva-ies-costa-teguise-2026",
     "fuente": {
       "nombre": "Running.life",
@@ -6692,32 +6690,6 @@
     "comunidad": "Comunidad de Madrid",
     "precio_desde": 6.0,
     "hora": "20:00"
-  },
-  {
-    "id": "rl-san-silvestre-colegio-la-asuncion-josefinas-caceres",
-    "nombre": "San Silvestre Colegio la Asunción – Josefinas Cáceres",
-    "tipo": "popular",
-    "fecha": "2026-12-17",
-    "municipio": "Cáceres",
-    "provincia": "Cáceres",
-    "ubicacion": {
-      "lat": 39.47511,
-      "lng": -6.37145
-    },
-    "ubicacion_exacta": true,
-    "distancia_km": null,
-    "distancias_km": [],
-    "url_oficial": "https://sportmaniacs.com/en/races/17-12-2026-7ordm-san-silvestre-colegio-la-asuncin-ndash-josefinas-cceres-2026",
-    "fuente": {
-      "nombre": "Running.life",
-      "url": "https://running.life"
-    },
-    "fuentes": [
-      "Running.life"
-    ],
-    "actualizado": "2026-12-16",
-    "comunidad": "Extremadura",
-    "resultados_web": "https://sportmaniacs.com/en/results"
   },
   {
     "id": "rl-san-silvestre-villa-de-salobrena",
@@ -12872,20 +12844,20 @@
     "hora": "16:00"
   },
   {
-    "id": "rl-san-silvestre-ciudad-de-durcal",
-    "nombre": "San Silvestre Ciudad de Dúrcal",
+    "id": "rl-san-silvestre-chestana",
+    "nombre": "San Silvestre Chestana",
     "tipo": "popular",
     "fecha": "2026-12-26",
-    "municipio": "Dúrcal",
-    "provincia": "Granada",
+    "municipio": "Cheste",
+    "provincia": "Valencia",
     "ubicacion": {
-      "lat": 36.98791,
-      "lng": -3.56626
+      "lat": 39.49348,
+      "lng": -0.68561
     },
     "ubicacion_exacta": true,
     "distancia_km": null,
     "distancias_km": [],
-    "url_oficial": "https://www.global-tempo.com/carreras.php?id=3337",
+    "url_oficial": "https://sportmaniacs.com/en/races/san-silvestre-chestena-2026",
     "fuente": {
       "nombre": "Running.life",
       "url": "https://running.life"
@@ -12894,8 +12866,8 @@
       "Running.life"
     ],
     "actualizado": "2026-12-16",
-    "comunidad": "Andalucía",
-    "precio_desde": 10.0
+    "comunidad": "Comunidad Valenciana",
+    "resultados_web": "https://sportmaniacs.com/en/results"
   },
   {
     "id": "rl-san-silvestre-el-campello",
@@ -22436,12 +22408,14 @@
       "url": "https://carrerasclm.es"
     },
     "fuentes": [
-      "Carreras CLM"
+      "Carreras CLM",
+      "Running.life"
     ],
     "ubicacion": {
-      "lat": 39.79784,
-      "lng": -3.94446
+      "lat": 39.79746,
+      "lng": -3.94577
     },
+    "ubicacion_exacta": true,
     "actualizado": "2026-12-16",
     "comunidad": "Castilla-La Mancha",
     "resultados_web": "https://sportmaniacs.com/es/results"
@@ -23332,6 +23306,31 @@
     "hora": "12:00"
   },
   {
+    "id": "rl-san-silvestre-villaviciosa",
+    "nombre": "San Silvestre Villaviciosa",
+    "tipo": "popular",
+    "fecha": "2026-12-31",
+    "municipio": "Villaviciosa",
+    "provincia": "Asturias",
+    "ubicacion": {
+      "lat": 43.48172,
+      "lng": -5.43557
+    },
+    "ubicacion_exacta": true,
+    "distancia_km": null,
+    "distancias_km": [],
+    "url_oficial": "https://inscripciones.cronoempate.com/es/evento/26-san-silvestre-villaviciosa-2026",
+    "fuente": {
+      "nombre": "Running.life",
+      "url": "https://running.life"
+    },
+    "fuentes": [
+      "Running.life"
+    ],
+    "actualizado": "2026-12-16",
+    "comunidad": "Asturias"
+  },
+  {
     "id": "rl-san-silvestre-zamora",
     "nombre": "San Silvestre Zamora",
     "tipo": "popular",
@@ -23760,6 +23759,33 @@
     "actualizado": "2026-12-16",
     "comunidad": "Región de Murcia",
     "resultados_web": "https://www.laverdad.es/deportes/resultados-clasificaciones/"
+  },
+  {
+    "id": "rl-san-silvestre-de-neda",
+    "nombre": "San Silvestre de Neda",
+    "tipo": "popular",
+    "fecha": "2026-12-31",
+    "municipio": "Fene",
+    "provincia": "A Coruña",
+    "ubicacion": {
+      "lat": 43.4753,
+      "lng": -8.16624
+    },
+    "ubicacion_exacta": true,
+    "distancia_km": 5.0,
+    "distancias_km": [
+      5.0
+    ],
+    "url_oficial": "https://www.carreirasgalegas.com/events/v-san-silvestre-de-neda/AmkKpEm4",
+    "fuente": {
+      "nombre": "Running.life",
+      "url": "https://running.life"
+    },
+    "fuentes": [
+      "Running.life"
+    ],
+    "actualizado": "2026-12-16",
+    "comunidad": "Galicia"
   },
   {
     "id": "rl-san-silvestre-de-olite-erri-berri",
@@ -24884,12 +24910,14 @@
       "url": "https://carrerasclm.es"
     },
     "fuentes": [
-      "Carreras CLM"
+      "Carreras CLM",
+      "Running.life"
     ],
     "ubicacion": {
-      "lat": 39.62138,
-      "lng": -3.3393
+      "lat": 39.62473,
+      "lng": -3.33732
     },
+    "ubicacion_exacta": true,
     "actualizado": "2026-12-16",
     "comunidad": "Castilla-La Mancha",
     "precio_desde": 8.0,
@@ -25422,6 +25450,34 @@
     "comunidad": "Asturias"
   },
   {
+    "id": "rl-carrera-de-navidad-x-legua-las-4-torres-villa-de-paredes",
+    "nombre": "Carrera de Navidad Legua las 4 Torres Villa de Paredes",
+    "tipo": "popular",
+    "fecha": "2027-01-03",
+    "municipio": "Paredes de Nava",
+    "provincia": "Palencia",
+    "ubicacion": {
+      "lat": 42.1516,
+      "lng": -4.69284
+    },
+    "ubicacion_exacta": true,
+    "distancia_km": 5.0,
+    "distancias_km": [
+      5.0
+    ],
+    "url_oficial": "https://inscripciones.runvasport.es/inscripcion/xxv-carrera-de-navidad-xii-legua-las-4-torres-villa-de-paredes/",
+    "fuente": {
+      "nombre": "Running.life",
+      "url": "https://running.life"
+    },
+    "fuentes": [
+      "Running.life"
+    ],
+    "actualizado": "2026-12-16",
+    "comunidad": "Castilla y León",
+    "hora": "11:45"
+  },
+  {
     "id": "rl-carrera-de-navidad-de-olula-del-rio",
     "nombre": "Carrera de Navidad de Olula del Río",
     "tipo": "popular",
@@ -25476,6 +25532,35 @@
     "actualizado": "2026-12-16",
     "comunidad": "Andalucía",
     "inscritos": 46
+  },
+  {
+    "id": "rl-carrera-de-reyes-ayuntamiento-de-sariegos",
+    "nombre": "Carrera de Reyes Ayuntamiento de Sariegos",
+    "tipo": "popular",
+    "fecha": "2027-01-03",
+    "municipio": "Sariegos del Bernesga",
+    "provincia": "León",
+    "ubicacion": {
+      "lat": 42.6525,
+      "lng": -5.63439
+    },
+    "ubicacion_exacta": true,
+    "distancia_km": 6.0,
+    "distancias_km": [
+      6.0
+    ],
+    "url_oficial": "https://inscripciones.runvasport.es/inscripcion/xiii-carrera-de-reyes-ayuntamiento-de-sariegos-1/",
+    "fuente": {
+      "nombre": "Running.life",
+      "url": "https://running.life"
+    },
+    "fuentes": [
+      "Running.life"
+    ],
+    "actualizado": "2026-12-16",
+    "comunidad": "Castilla y León",
+    "precio_desde": 5.0,
+    "hora": "10:30"
   },
   {
     "id": "rl-carrera-de-reyes-de-san-fulgencio",
@@ -32274,12 +32359,14 @@
       "url": "https://carrerasclm.es"
     },
     "fuentes": [
-      "Carreras CLM"
+      "Carreras CLM",
+      "Running.life"
     ],
     "ubicacion": {
-      "lat": 39.58234,
-      "lng": -3.87024
+      "lat": 39.58114,
+      "lng": -3.86935
     },
+    "ubicacion_exacta": true,
     "actualizado": "2026-12-16",
     "comunidad": "Castilla-La Mancha",
     "precio_desde": 8.0,
@@ -32518,6 +32605,35 @@
         "url": "https://fartlecksport.com/10k-frio-extremo/la-carrera/resultados-carrera/"
       }
     ]
+  },
+  {
+    "id": "rl-la-valmojadena",
+    "nombre": "La Valmojadeña",
+    "tipo": "popular",
+    "fecha": "2027-02-06",
+    "municipio": "Valmojado",
+    "provincia": "Toledo",
+    "ubicacion": {
+      "lat": 40.20495,
+      "lng": -4.08871
+    },
+    "ubicacion_exacta": true,
+    "distancia_km": 8.0,
+    "distancias_km": [
+      8.0
+    ],
+    "url_oficial": "https://sportmaniacs.com/en/races/xix-carrera-popular-urbana-la-valmojadetildea",
+    "fuente": {
+      "nombre": "Running.life",
+      "url": "https://running.life"
+    },
+    "fuentes": [
+      "Running.life"
+    ],
+    "actualizado": "2026-12-16",
+    "comunidad": "Castilla-La Mancha",
+    "precio_desde": 10.0,
+    "resultados_web": "https://sportmaniacs.com/en/results"
   },
   {
     "id": "rl-maraton-murcia-costa-calida",

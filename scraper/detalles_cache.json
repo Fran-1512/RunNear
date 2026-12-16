@@ -13865,6 +13865,18 @@
     "resultados_web": null,
     "version": 6
   },
+  "https://inscripciones.cronoempate.com/es/evento/26-san-silvestre-villaviciosa-2026": {
+    "consultado": "2026-12-16",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
   "https://inscripciones.cronoempate.com/es/evento/allande-extremo-2027": {
     "consultado": "2026-12-10",
     "desnivel_positivo_m": null,
@@ -15807,6 +15819,18 @@
     "resultados_web": null,
     "version": 6
   },
+  "https://inscripciones.runvasport.es/inscripcion/xiii-carrera-de-reyes-ayuntamiento-de-sariegos-1/": {
+    "consultado": "2026-12-16",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": "10:30",
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": 5.0,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
   "https://inscripciones.runvasport.es/inscripcion/xlii-media-maraton-popular-medina-del-campo-y-10000-m-villa-de-las-ferias/": {
     "consultado": "2026-12-13",
     "desnivel_positivo_m": null,
@@ -15886,6 +15910,18 @@
         "url": "https://inscripciones.runvasport.es/inscripcion/xxix-media-maraton-nacional-villa-del-tratado-de-tordesillas/clasificaciones/"
       }
     ],
+    "resultados_web": null,
+    "version": 6
+  },
+  "https://inscripciones.runvasport.es/inscripcion/xxv-carrera-de-navidad-xii-legua-las-4-torres-villa-de-paredes/": {
+    "consultado": "2026-12-16",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": "11:45",
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
     "resultados_web": null,
     "version": 6
   },
@@ -22101,6 +22137,18 @@
     "resultados_web": "https://sportmaniacs.com/en/results",
     "version": 6
   },
+  "https://sportmaniacs.com/en/races/san-silvestre-chestena-2026": {
+    "consultado": "2026-12-16",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": "https://sportmaniacs.com/en/results",
+    "version": 6
+  },
   "https://sportmaniacs.com/en/races/san-silvestre-gilet-2026": {
     "consultado": "2026-11-25",
     "desnivel_positivo_m": null,
@@ -22449,6 +22497,18 @@
     "inscritos": null,
     "plazas_max": null,
     "precio_desde": 12.0,
+    "resultados": [],
+    "resultados_web": "https://sportmaniacs.com/en/results",
+    "version": 6
+  },
+  "https://sportmaniacs.com/en/races/xix-carrera-popular-urbana-la-valmojadetildea": {
+    "consultado": "2026-12-16",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": 10.0,
     "resultados": [],
     "resultados_web": "https://sportmaniacs.com/en/results",
     "version": 6
@@ -35483,6 +35543,18 @@
     "version": 6
   },
   "https://www.carreirasgalegas.com/events/san-silvestre-vigo-2026/AmkK7Em4": {
+    "consultado": "2026-12-16",
+    "desnivel_positivo_m": null,
+    "estado": null,
+    "hora": null,
+    "inscritos": null,
+    "plazas_max": null,
+    "precio_desde": null,
+    "resultados": [],
+    "resultados_web": null,
+    "version": 6
+  },
+  "https://www.carreirasgalegas.com/events/v-san-silvestre-de-neda/AmkKpEm4": {
     "consultado": "2026-12-16",
     "desnivel_positivo_m": null,
     "estado": null,
