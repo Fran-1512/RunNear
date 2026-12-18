@@ -12462,6 +12462,29 @@
   },
   "url_oficial": "https://carrera-spatana.org/"
  },
+ "carrera/carrera-solidaria-inclusiva-ies-costa-teguise/": {
+  "comunidad": "Canarias",
+  "fecha": "2026-12-17",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-solidaria-inclusiva-ies-costa-teguise",
+  "municipio": "Teguise",
+  "nombre": "Carrera Solidaria Inclusiva IES Costa Teguise",
+  "precio_desde": 5.0,
+  "provincia": "Las Palmas",
+  "resultados_web": "https://sportmaniacs.com/en/results",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 29.05995,
+   "lng": -13.5596
+  },
+  "url_oficial": "https://sportmaniacs.com/en/races/carrera-solidaria-inclusiva-ies-costa-teguise-2026"
+ },
  "carrera/carrera-solidaria-kilometros-que-dan-vida-olias-del-rey/": {
   "comunidad": "Castilla-La Mancha",
   "distancia_km": 8.0,
@@ -26548,6 +26571,33 @@
   },
   "url_oficial": "https://carreras.dxtchiprun.es/carrera/legua-los-patos-2026"
  },
+ "carrera/legua-nocturna-productos-jesus-villa-de-daganzo-daganzo-de-arriba/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-17",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "20:00",
+  "id": "rl-legua-nocturna-productos-jesus-villa-de-daganzo",
+  "municipio": "Daganzo de Arriba",
+  "nombre": "Legua Nocturna Productos Jesús Villa de Daganzo",
+  "precio_desde": 6.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.54503,
+   "lng": -3.45741
+  },
+  "url_oficial": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-nocturna-productos-jesus-villa-de-daganzo-2026/"
+ },
  "carrera/legua-popular-subida-al-castillo-fuentiduena-de-tajo/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 6.0,
@@ -33974,6 +34024,29 @@
    "lng": -0.32666
   },
   "url_oficial": "https://inscripciones.cronorunner.com/evento/xi-san-silvestre-solidaria-pobla-de-farnals"
+ },
+ "carrera/san-silvestre-villa-de-salobrena/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-17",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-villa-de-salobrena",
+  "municipio": "Salobreña",
+  "nombre": "San Silvestre Villa de Salobreña",
+  "plazas_max": 55,
+  "provincia": "Granada",
+  "resultados_web": "https://gccsportevents.es/index.php/resultados1",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.74294,
+   "lng": -3.58507
+  },
+  "url_oficial": "https://gccsportevents.es/index.php/atletismo-ruta-cross/xii-san-silvestre-villa-de-salobrena"
  },
  "carrera/sanitas-marca-running-series-madrid/": {
   "comunidad": "Comunidad de Madrid",
