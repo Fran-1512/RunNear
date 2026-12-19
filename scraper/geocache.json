@@ -1,4 +1,8 @@
 {
+  "A Coruña|A Coruña": {
+    "lat": 43.34546,
+    "lng": -8.41385
+  },
   "Aguas Nuevas|Albacete": {
     "lat": 38.92023,
     "lng": -1.9197
@@ -66,6 +70,10 @@
   "Almagro|Ciudad Real": {
     "lat": 38.88824,
     "lng": -3.71182
+  },
+  "Almansa|Albacete": {
+    "lat": 38.86821,
+    "lng": -1.09786
   },
   "Almería|Almería": {
     "lat": 36.86857,
@@ -431,6 +439,10 @@
   "La Cartuja|Zaragoza": {
     "lat": 41.60754,
     "lng": -0.83035
+  },
+  "La Garrotxa|Girona": {
+    "lat": 42.14433,
+    "lng": 2.51709
   },
   "La Mata|Toledo": {
     "lat": 39.9426,
