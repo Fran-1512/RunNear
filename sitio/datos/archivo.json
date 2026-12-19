@@ -3132,6 +3132,7 @@
  },
  "carrera/backyard-ultra-llagostera/": {
   "comunidad": "Cataluña",
+  "desnivel_positivo_m": 118,
   "distancia_km": 7.0,
   "distancias_km": [
    7.0
@@ -3144,10 +3145,18 @@
   "fuentes": [
    "Running.life"
   ],
+  "hora": "09:00",
   "id": "rl-back-yard-ultra-llagostera",
   "municipio": "Llagostera",
   "nombre": "Backyard Ultra Llagostera",
+  "precio_desde": 38.0,
   "provincia": "Girona",
+  "resultados": [
+   {
+    "texto": "Fotos · Jordi Santacana",
+    "url": "https://drive.google.com/drive/folders/1wWQWHXW9Y_RCUZXnArjuxeQcCILz5oQG"
+   }
+  ],
   "tipo": "trail",
   "ubicacion": {
    "lat": 41.82655,
@@ -16678,6 +16687,32 @@
   },
   "url_oficial": "https://www.avaibooksports.com/inscripcion/47-cross-de-navidad-de-san-fernando-de-henares/"
  },
+ "carrera/cross-de-navidad-santa-cruz-de-la-palma/": {
+  "comunidad": "Canarias",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-18",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-de-navidad-santa-cruz-de-la-palma",
+  "municipio": "Santa Cruz de la Palma",
+  "nombre": "Cross de Navidad - Santa Cruz de la Palma",
+  "provincia": "Santa Cruz de Tenerife",
+  "resultados_web": "https://fitters.es/clasificaciones-eventos/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.68399,
+   "lng": -17.76457
+  },
+  "url_oficial": "https://fitters.es/49-cross-de-navidad-s-c-de-la-palma-2025/"
+ },
  "carrera/cross-de-pravia/": {
   "comunidad": "Asturias",
   "distancia_km": 5.0,
@@ -17947,7 +17982,9 @@
   "id": "clm-955c403d",
   "municipio": "Mora",
   "nombre": "IV Cross Popular del Aceite - Mora",
+  "precio_desde": 5.0,
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.68322,
@@ -24020,6 +24057,31 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/fondo-popular-cornalvo-mirandilla"
  },
+ "carrera/fondo-solidario-villa-de-guarena/": {
+  "comunidad": "Extremadura",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-18",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-fondo-solidario-villa-de-guarena",
+  "municipio": "Guareña",
+  "nombre": "Fondo Solidario Villa de Guareña",
+  "provincia": "Badajoz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.85857,
+   "lng": -6.10102
+  },
+  "url_oficial": "https://www.chipserena.es/web-evento/14289-xiv-fondo-solidario-villa-de-guarena"
+ },
  "carrera/full-moon-trail-tijarafe/": {
   "comunidad": "Canarias",
   "distancia_km": 24.0,
@@ -26591,6 +26653,12 @@
   "nombre": "Legua Nocturna Productos Jesús Villa de Daganzo",
   "precio_desde": 6.0,
   "provincia": "Madrid",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-nocturna-productos-jesus-villa-de-daganzo-2026/clasificaciones/"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.54503,
@@ -32138,6 +32206,39 @@
   },
   "url_oficial": "https://www.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566117"
  },
+ "carrera/pasai-antxoko-gabonetako-krosa-pasajes/": {
+  "comunidad": "País Vasco",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-18",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "20:00",
+  "id": "rl-pasai-antxoko-gabonetako-krosa",
+  "municipio": "Pasajes",
+  "nombre": "Pasai Antxoko Gabonetako Krosa",
+  "precio_desde": 12.0,
+  "provincia": "Gipuzkoa",
+  "resultados": [
+   {
+    "texto": "Emaitzak",
+    "url": "https://inscripcion.kirolprobak.com/inscripcion/pasai-antxoko-xiii-gabonetako-krosa/clasificaciones/"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.32547,
+   "lng": -1.93014
+  },
+  "url_oficial": "https://inscripcion.kirolprobak.com/inscripcion/pasai-antxoko-xiii-gabonetako-krosa/"
+ },
  "carrera/passafred-blanes/": {
   "comunidad": "Cataluña",
   "distancia_km": 21.0,
@@ -33844,6 +33945,59 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/san-marton-8km-2026"
  },
+ "carrera/san-silvestre-ciudad-de-motril/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-18",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:00",
+  "id": "rl-san-silvestre-ciudad-de-motril",
+  "municipio": "Motril",
+  "nombre": "San Silvestre Ciudad de Motril",
+  "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "🏁 PITUFOS Final",
+    "url": "https://www.cruzandolameta.es/resultados/san-silvestre-ciudad-de-motril-pitufos"
+   },
+   {
+    "texto": "🏁 SUB 8 Y SUB 10 Final",
+    "url": "https://www.cruzandolameta.es/resultados/san-silvestre-ciudad-de-motril-sub-8-y-sub-10"
+   },
+   {
+    "texto": "🏁 SUB 12 Y SUB 14 Final",
+    "url": "https://www.cruzandolameta.es/resultados/san-silvestre-ciudad-de-motril-sub-12-y-sub-14"
+   },
+   {
+    "texto": "🏁 SUB 16 Final",
+    "url": "https://www.cruzandolameta.es/resultados/san-silvestre-ciudad-de-motril-sub-16"
+   },
+   {
+    "texto": "🏁 ABSOLUTOS Final",
+    "url": "https://www.cruzandolameta.es/resultados/san-silvestre-ciudad-de-motril-absolutos"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/Normativa_San_Silvestre_Ciudad_de_Motril_2026_1.pdf"
+   }
+  ],
+  "resultados_web": "https://www.cruzandolameta.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.74897,
+   "lng": -3.51804
+  },
+  "url_oficial": "https://www.cruzandolameta.es/pruebas/san-silvestre-ciudad-de-motril/"
+ },
  "carrera/san-silvestre-de-alcorcon/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 10.0,
@@ -34040,6 +34194,12 @@
   "nombre": "San Silvestre Villa de Salobreña",
   "plazas_max": 55,
   "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://gccsportevents.es/index.php/component/jdownloads/send/2-resultados25/58-resultados-xii-san-silvestre-villa-de-salobrena?Itemid=101"
+   }
+  ],
   "resultados_web": "https://gccsportevents.es/index.php/resultados1",
   "tipo": "popular",
   "ubicacion": {
@@ -38895,6 +39055,28 @@
    "lng": -2.88141
   },
   "url_oficial": "https://web.rockthesport.com/es/event/txulato-trail-zambrana"
+ },
+ "carrera/ucarunner-puerto-real/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-18",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-ucarunner",
+  "inscritos": 105,
+  "municipio": "Puerto Real",
+  "nombre": "UCArunner",
+  "provincia": "Cádiz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.53165,
+   "lng": -6.18319
+  },
+  "url_oficial": "https://www.dorsalchip.es/carrera/2026/12/18/UCARunner_2026.aspx"
  },
  "carrera/ultra-de-los-castillos-la-parra/": {
   "comunidad": "Extremadura",
