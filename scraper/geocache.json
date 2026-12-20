@@ -769,6 +769,10 @@
     "lat": 38.59737,
     "lng": -2.34585
   },
+  "Pepino|Toledo": {
+    "lat": 40.03263,
+    "lng": -4.80244
+  },
   "Peñarroya de Tastavins|Zaragoza": null,
   "Peñas de San Pedro|Albacete": {
     "lat": 38.72662,
@@ -809,6 +813,10 @@
   "Rivas Vaciamadrid|Madrid": {
     "lat": 40.35361,
     "lng": -3.53109
+  },
+  "Riópar|Albacete": {
+    "lat": 38.49885,
+    "lng": -2.4176
   },
   "Ruidera|Ciudad Real": {
     "lat": 38.97739,
@@ -973,6 +981,10 @@
   "Villalba de la Sierra|Cuenca": {
     "lat": 40.2356,
     "lng": -2.0893
+  },
+  "Villaminaya|Toledo": {
+    "lat": 39.71142,
+    "lng": -3.87115
   },
   "Villanueva De Alcardete|Toledo": {
     "lat": 39.69583,

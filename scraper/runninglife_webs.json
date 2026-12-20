@@ -83,6 +83,10 @@
   "consultado": "2026-12-14",
   "url": "https://web.rockthesport.com/es/event/10k-camargo-2027"
  },
+ "rl-10k-carchuna-calahonda": {
+  "consultado": "2026-12-20",
+  "url": "https://www.cruzandolameta.es/pruebas/10a-carrera-carchuna-calahonda-2027/"
+ },
  "rl-10k-ciudad-de-astorga": {
   "consultado": "2026-11-15",
   "url": "https://10kmastorga.es/"
@@ -188,7 +192,7 @@
   "url": "https://inscripciones.cronorunner.com/evento/vii-10k-solidaria-marines"
  },
  "rl-10k-valladolid": {
-  "consultado": "2026-11-19",
+  "consultado": "2026-12-20",
   "url": "https://inscripciones.runvasport.es/inscripcion/10k-valladolid-4a-carrera-de-las-familias/"
  },
  "rl-10k-vilafranca": {
@@ -1343,6 +1347,10 @@
   "consultado": "2026-10-11",
   "url": "https://magmasports.es/es/evento/xiv-carreira-solidaria-eu-movome-pola-esclerose-multiple"
  },
+ "rl-carrera-091-huelva": {
+  "consultado": "2026-12-20",
+  "url": "https://www.dorsalchip.es/carrera/2027/2/14/Carrera_091_Huelva.aspx"
+ },
  "rl-carrera-10kfem": {
   "consultado": "2026-12-13",
   "url": "https://www.carrera10kfem.com/"
@@ -1616,8 +1624,8 @@
   "url": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026"
  },
  "rl-carrera-de-los-valientes": {
-  "consultado": "2026-11-10",
-  "url": "https://www.ninoscontraelcancer.org/ya-estan-abiertas-las-inscripciones-para-la-x-carrera-de-los-valientes-a-favor-de-ninos-contra-el-cancer/"
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/xi-carrera-de-los-valientes"
  },
  "rl-carrera-de-montana-caminos-de-san-juan-de-la-cruz": {
   "consultado": "2026-12-18",
@@ -1995,6 +2003,10 @@
   "consultado": "2026-11-30",
   "url": "https://www.lospalacios.org/Noticia/13387/xxi-carrera-nocturna-de-la-mistela"
  },
+ "rl-carrera-nocturna-de-rincon-de-soto": {
+  "consultado": "2026-12-20",
+  "url": "https://www.avaibooksports.com/inscripcion/carrera-nocturna-de-rincon-de-soto-2027/"
+ },
  "rl-carrera-nocturna-de-segovia-ciudades-patrimonio-de-la-humanidad": {
   "consultado": "2026-12-03",
   "url": "https://eventsthinker.com/nocturnasegovia"
@@ -2011,6 +2023,10 @@
   "consultado": "2026-10-11",
   "url": "https://masatletismo.com/2026/10/05/2026-10-24-ya-puedes-inscribirte-en-la-xiv-carrera-nocturna-running-alcolea-estamos-ya-cerca-de-los-300/"
  },
+ "rl-carrera-nocturna-san-anton-arquillos": {
+  "consultado": "2026-12-20",
+  "url": "https://deportime.es/events/iii-edicion-carrera-nocturna-san-anton-arquillos-854/"
+ },
  "rl-carrera-nocturna-san-anton-churriana": {
   "consultado": "2026-12-11",
   "url": "https://www.dorsalchip.es/carrera/2027/1/23/CARRERA_NOCTURNA_SAN_ANTON.aspx"
@@ -2018,6 +2034,10 @@
  "rl-carrera-nocturna-san-silvestre-santa-fe": {
   "consultado": "2026-11-28",
   "url": "https://www.cruzandolameta.es/pruebas/carrera-nocturna-san-silvestre-santa-fe-2026/"
+ },
+ "rl-carrera-nocturna-santiago-del-teide": {
+  "consultado": "2026-12-20",
+  "url": "https://inscripciones.chronotrackcanarias.com/inscripcion/carrera-nocturna-santiago-del-teide-2027/"
  },
  "rl-carrera-nocturna-solidaria-los-rosales": {
   "consultado": "2026-11-11",
@@ -2327,6 +2347,10 @@
   "consultado": "2026-11-11",
   "url": "https://inscripciones.croniussport.es/inscripcion/i-carrera-popular-la-borriquita-gibraleon/"
  },
+ "rl-carrera-popular-la-fundacional": {
+  "consultado": "2026-12-20",
+  "url": "https://www.dorsalchip.es/carrera/2027/2/7/XIV_Carrera_Popular_&quot;La_Fundacional&quot;_Villamartin.aspx"
+ },
  "rl-carrera-popular-la-joaquinesca": {
   "consultado": "2026-12-12",
   "url": "https://www.alcanzatumeta.es/xiv-carrera-popular-la-joaquinesca-5-y-10k-bigastro"
@@ -2454,6 +2478,10 @@
  "rl-carrera-popular-ruta-de-los-lagares-rupestres": {
   "consultado": "2026-10-11",
   "url": "https://www.orycronsport.com/competiciones/52154"
+ },
+ "rl-carrera-popular-ruta-de-los-secaderos": {
+  "consultado": "2026-12-20",
+  "url": "https://www.cruzandolameta.es/pruebas/xiv-carrera-popular-ruta-de-los-secaderos-2027/"
  },
  "rl-carrera-popular-rute-en-navidad": {
   "consultado": "2026-11-15",
@@ -3419,6 +3447,18 @@
   "consultado": "2026-11-11",
   "url": "https://www.corredorespopulares.es/inscripcion/corre_mundo_sostenible/index.php"
  },
+ "rl-corre-por-una-causa-bilbao": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/corre-por-una-causa-bilbao-2027"
+ },
+ "rl-corre-por-una-causa-madrid": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/corre-por-una-causa-madrid-2027"
+ },
+ "rl-corre-por-una-causa-valladolid": {
+  "consultado": "2026-12-20",
+  "url": "https://correporunacausa.org/"
+ },
  "rl-corre-sin-resistencias": {
   "consultado": "2026-11-11",
   "url": "https://web.rockthesport.com/es/event/corre-sin-resistencias-26"
@@ -3718,6 +3758,10 @@
  "rl-cross-de-las-penas-de-tafalla": {
   "consultado": "2026-12-03",
   "url": "https://web.rockthesport.com/es/event/xlvii-cross-de-las-penas-de-tafalla-2026"
+ },
+ "rl-cross-de-liskar": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/v-cross-de-liskar"
  },
  "rl-cross-de-los-dolores": {
   "consultado": "2026-11-20",
@@ -4088,7 +4132,7 @@
   "url": "https://inscripciones.runvasport.es/inscripcion/cross-san-silvestre-nava-del-rey-1/"
  },
  "rl-cross-solidario-entre-castillos": {
-  "consultado": "2026-11-19",
+  "consultado": "2026-12-20",
   "url": "https://gccsportevents.es/index.php/atletismo-ruta-cross/v-cross-solidario-entre-castillos"
  },
  "rl-cross-solidario-jaime-baldo-alicante": {
@@ -4191,6 +4235,10 @@
   "consultado": "2026-12-04",
   "url": "https://www.runnink.com/evento/cross-villamart-n/148"
  },
+ "rl-cross-virgen-de-fatima": {
+  "consultado": "2026-12-20",
+  "url": "https://www.runnink.com/evento/iv-cross-virgen-de-f-tima/149"
+ },
  "rl-cross-vuelta-al-plantio": {
   "consultado": "2026-11-11",
   "url": "https://web.rockthesport.com/es/event/cross-vuelta-al-plantio-2026"
@@ -4200,7 +4248,7 @@
   "url": "https://crono.sesca.es/carrera/?idCarrera=933&amp;nombre=v-cross-y-marcha-senderista-2027"
  },
  "rl-ctt-trail": {
-  "consultado": "2026-11-15",
+  "consultado": "2026-12-20",
   "url": "https://sportmaniacs.com/en/races/ctt-trail-2026"
  },
  "rl-cursa-10km-per-la-marato-de-3cat-manlleu": {
@@ -4766,6 +4814,10 @@
  "rl-cursa-per-la-pau-i-antiracista": {
   "consultado": "2026-11-30",
   "url": "https://www.santquirzevalles.cat/temes/solidaritat-i-cooperacio/agenda/cursa-per-la-pau-i-antiracista"
+ },
+ "rl-cursa-popular-camiral": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/5a-cursa-popular-camiral"
  },
  "rl-cursa-popular-ciutat-de-cornella": {
   "consultado": "2026-10-11",
@@ -5767,6 +5819,10 @@
   "consultado": "2026-11-11",
   "url": "https://cronoaddiction.es/carreras/xiv-gran-premio-ruta-molins-llucena"
  },
+ "rl-gran-premio-ultrafondo-ciudad-de-malaga": {
+  "consultado": "2026-12-20",
+  "url": "https://www.dorsalchip.es/carrera/2027/2/20/Gran_Premio_de_Fondo_Ciudad_de_Malaga.aspx"
+ },
  "rl-gran-trail-penalara": {
   "consultado": "2026-11-26",
   "url": "https://grantrailgtp.com/"
@@ -5952,7 +6008,7 @@
   "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8325"
  },
  "rl-iberika-trail-guadalix-de-la-sierra": {
-  "consultado": "2026-11-15",
+  "consultado": "2026-12-20",
   "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8948"
  },
  "rl-iberika-trail-la-cabrera": {
@@ -6548,7 +6604,7 @@
   "url": "https://multiesport.es/event/2026-les-gerres-trail/"
  },
  "rl-lezo-jaizkibel-mendi-lasterketa": {
-  "consultado": "2026-11-15",
+  "consultado": "2026-12-20",
   "url": "https://lezojaizkibelml.wordpress.com/"
  },
  "rl-liga-de-cross-avs": {
@@ -6923,6 +6979,10 @@
   "consultado": "2026-11-11",
   "url": "https://cursesplaestany.cat/marxa-popular-ciutat-banyoles/"
  },
+ "rl-marxa-solidaria-contra-el-cancer-infantil-pels-valents": {
+  "consultado": "2026-12-20",
+  "url": "https://www.inscripcions.cat/pelsvalents2027/"
+ },
  "rl-media-del-lince": {
   "consultado": "2026-12-12",
   "url": "https://medialince.com/"
@@ -7260,7 +7320,7 @@
   "url": "https://medievalxtremrace.com/informacion-carrera-de-obstaculos-peniscola/"
  },
  "rl-medieval-xtrem-race-polop": {
-  "consultado": "2026-11-15",
+  "consultado": "2026-12-20",
   "url": "https://medievalxtremrace.com/informacion-polop/"
  },
  "rl-medio-maraton-almeria": {
@@ -7406,6 +7466,10 @@
  "rl-millas-ilipense-de-alcala-del-rio": {
   "consultado": "2026-10-11",
   "url": "https://inscripciones.croniussport.es/inscripcion/4o-v-millas-ilipense-de-alcala-del-rio/"
+ },
+ "rl-millas-peralta-falces": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/copy-x-millas-peralta-falces-2027"
  },
  "rl-millas-romanas-101k": {
   "consultado": "2026-11-11",
@@ -8119,6 +8183,10 @@
   "consultado": "2026-12-19",
   "url": "https://ccnorte.com/evento/detalle/page/1/id/3431/quedada-fin-de-temporada-pena-lar"
  },
+ "rl-quedada-matarrana-autentico": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/vi-quedada-matarrana-autentico"
+ },
  "rl-quedada-ningun-nino-sin-juguete": {
   "consultado": "2026-12-06",
   "url": "https://web.rockthesport.com/es/event/viii-quedada-ningun-nino-sin-juguete-"
@@ -8603,6 +8671,10 @@
   "consultado": "2026-12-12",
   "url": "https://www.sansilvestredealmeria.com/"
  },
+ "rl-san-silvestre-ciudad-de-arrecife": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/san-silvestre-ciudad-de-arrecife-2026"
+ },
  "rl-san-silvestre-ciudad-de-ceuta": {
   "consultado": "2026-12-16",
   "url": "https://www.mistiemposconchip.com/es/eventos/49o-san-silvestre-ciudad-de-ceuta-21o-san-silvestre-baby"
@@ -8750,6 +8822,10 @@
  "rl-san-silvestre-de-cartagena": {
   "consultado": "2026-11-23",
   "url": "https://www.alcanzatumeta.es/san-silvestre-de-cartagena-2026"
+ },
+ "rl-san-silvestre-de-ciempozuelos": {
+  "consultado": "2026-12-20",
+  "url": "https://web.rockthesport.com/es/event/xi-san-silvestre-de-ciempozuelos-2026"
  },
  "rl-san-silvestre-de-comares": {
   "consultado": "2026-11-26",
@@ -8951,6 +9027,10 @@
   "consultado": "2026-12-12",
   "url": "https://sportmaniacs.com/en/races/etxebarri-san-silvestre-2026"
  },
+ "rl-san-silvestre-fermosellana-solidaria": {
+  "consultado": "2026-12-20",
+  "url": "https://smartchip.es/carrera.php?id=2612312"
+ },
  "rl-san-silvestre-fuente-de-cantos": {
   "consultado": "2026-12-01",
   "url": "https://www.cronofinisher.com/evento/iii-san-silvestre-fuente-de-cantos/"
@@ -9004,7 +9084,7 @@
   "url": "https://www.chiplevante.com/es/prueba/san-silvestre-elche-1134-2026"
  },
  "rl-san-silvestre-iliturgitana": {
-  "consultado": "2026-11-19",
+  "consultado": "2026-12-20",
   "url": "https://gccsportevents.es/index.php/atletismo-ruta-cross/xiii-san-silvestre-iliturgitana"
  },
  "rl-san-silvestre-immoderatus-ayamonte": {
