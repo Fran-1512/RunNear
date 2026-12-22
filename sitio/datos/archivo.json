@@ -7528,8 +7528,14 @@
   "id": "rl-carrera-del-turron-y-del-polvoron-arroyo-de-la-encomienda",
   "municipio": "Arroyo de la Encomienda",
   "nombre": "Carrera del Turrón y del Polvorón - Arroyo de la Encomienda",
-  "precio_desde": 5.0,
+  "precio_desde": 12.0,
   "provincia": "Valladolid",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.runvasport.es/inscripcion/xxx-carrera-del-turron-y-del-polvoron-arroyo-de-la-encomienda/clasificaciones/"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 41.61266,
@@ -8323,6 +8329,12 @@
   "municipio": "Baeza",
   "nombre": "Carrera Navideña Ciudad de Baeza",
   "provincia": "Jaén",
+  "resultados": [
+   {
+    "texto": "PODIUM",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/776/podium.pdf"
+   }
+  ],
   "resultados_web": "https://www.cronofinisher.com/resultados/",
   "tipo": "popular",
   "ubicacion": {
@@ -8603,6 +8615,16 @@
   "municipio": "Santa Fe",
   "nombre": "Carrera Nocturna San Silvestre Santa Fe",
   "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/carrera-nocturna-san-silvestre-santa-fe-2026-absoluta-2011-y-anterior"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/CARRERA_SAN_SILVESTRE_26.pdf"
+   }
+  ],
   "resultados_web": "https://www.cruzandolameta.es/resultados/",
   "tipo": "popular",
   "ubicacion": {
@@ -10978,28 +11000,28 @@
   "provincia": "Murcia",
   "resultados": [
    {
-    "texto": "PRUEBA ABSOLUTA (6K)",
-    "url": "https://alcanzatumeta.es/uploads/resultados/4323fa6624773ee7f767d6ae1f7f589e.pdf"
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=Carrera%20Popular%20de%20Navidad%20Subida%20al%20Castillo%20de%20%C3%81guilas%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fcarrera-popular-de-navidad-subida-al-castillo-de-aguilas-2026"
    },
    {
-    "texto": "SUB 16",
-    "url": "https://alcanzatumeta.es/uploads/resultados/17cb89e5ad3e2e4c05d8eaa4f564c8b0.pdf"
+    "texto": "Clasificación PRUEBA ABSOLUTA (6K)",
+    "url": "https://alcanzatumeta.es/uploads/resultados/215b64e09202bd45d3175a9b7e86426d2e28e76a.pdf"
    },
    {
-    "texto": "SUB 14",
-    "url": "https://alcanzatumeta.es/uploads/resultados/4fbe1ef07f30f0a0c53d6bd2715ea183.pdf"
+    "texto": "Clasificación SUB 16",
+    "url": "https://alcanzatumeta.es/uploads/resultados/ebcc23744778aec5e0f117925fa278cc12cff574.pdf"
    },
    {
-    "texto": "SUB 12",
-    "url": "https://alcanzatumeta.es/uploads/resultados/97401ac2bc3adda042826fc0f84b7f3f.pdf"
+    "texto": "Clasificación SUB 14",
+    "url": "https://alcanzatumeta.es/uploads/resultados/a3b5a13b020ee8b02337b5b938425a687bf8079f.pdf"
    },
    {
-    "texto": "SUB 10",
-    "url": "https://alcanzatumeta.es/uploads/resultados/24abb0566b5a229a22c23c1da1f68ab8.pdf"
+    "texto": "Clasificación SUB 12",
+    "url": "https://alcanzatumeta.es/uploads/resultados/abd1ff23168728d4b4798c5ac4927e46659bd9bd.pdf"
    },
    {
-    "texto": "SUB 8",
-    "url": "https://alcanzatumeta.es/uploads/resultados/1679b68d8374211cb4edc00772a11b52.pdf"
+    "texto": "Clasificación SUB 10",
+    "url": "https://alcanzatumeta.es/uploads/resultados/47e50bddd8cc9d2fe5957afa36a7ec402344734a.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -13059,6 +13081,28 @@
   "municipio": "Atarfe",
   "nombre": "Carrera San Silvestre Atarfe",
   "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/iv-carrera-san-silvestre-atarfe-2026-carrera-competitiva-5k-13-00h"
+   },
+   {
+    "texto": "🏁 CARRERA PARTICIPATIVA 2K ADULTOS (12:00H) Pendiente",
+    "url": "https://www.cruzandolameta.es/resultados/iv-carrera-san-silvestre-atarfe-2026-carrera-participativa-2k-adultos-12-00h"
+   },
+   {
+    "texto": "🏁 CARRERA PARTICIPATIVA 2K INFANTIL (12:00H) Pendiente",
+    "url": "https://www.cruzandolameta.es/resultados/iv-carrera-san-silvestre-atarfe-2026-carrera-participativa-2k-infantil-12-00h"
+   },
+   {
+    "texto": "🏁 CARRERAS INFANTILES COMPETITIVA (10:00H) Pendiente",
+    "url": "https://www.cruzandolameta.es/resultados/iv-carrera-san-silvestre-atarfe-2026-carreras-infantiles-competitiva-10-00h"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/BASES_IV_SAN_SILVESTRE_2026.pdf"
+   }
+  ],
   "resultados_web": "https://www.cruzandolameta.es/resultados/",
   "tipo": "popular",
   "ubicacion": {
@@ -14489,6 +14533,13 @@
   "municipio": "Adra",
   "nombre": "Carrera Solidaria San Silvestre - Adra",
   "provincia": "Almería",
+  "resultados": [
+   {
+    "texto": "CLASIFICIACIÓN",
+    "url": "https://montureventos.com/wp-content/uploads/2026/11/CLASIFICIACION-1.pdf"
+   }
+  ],
+  "resultados_web": "https://montureventos.com/ranking-list?event=57564&type=Carrera Navidad Competitiva 7km",
   "tipo": "popular",
   "ubicacion": {
    "lat": 36.7479,
@@ -15345,24 +15396,28 @@
   "provincia": "Alicante",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=Carrera%20y%20Marcha%20de%20Navidad%20San%20Miguel%20de%20Salinas%202026%20%C2%B7%20resultados%20y%20fotos%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fcarrera-y-marcha-de-navidad-san-miguel-de-salinas-2026"
+   },
+   {
+    "texto": "Clasificación 5K CARRERA DE NAVIDAD",
+    "url": "https://alcanzatumeta.es/uploads/resultados/7955cfa2423e76db53c5005a0f10639609103bc2.pdf"
+   },
+   {
+    "texto": "Clasificación 2.5K MARCHA DE NAVIDAD · PARTICIPATIVA",
+    "url": "https://alcanzatumeta.es/uploads/resultados/e8d19ab1bc3a60d3f2e4039dd145e34bbedb2a6f.pdf"
+   },
+   {
+    "texto": "Fotos en Google Drive ↗",
+    "url": "https://drive.google.com/drive/folders/1wwYpg3Tw1XraWAkagMLJKER7y3AToTmN?usp=share_link"
+   },
+   {
     "texto": "Resultados_5K",
     "url": "https://alcanzatumeta.es/uploads/resultados/596d678ff669a9352f855c79be180aec.pdf"
    },
    {
     "texto": "resultados_2.5k_marcha",
     "url": "https://alcanzatumeta.es/uploads/resultados/a51380b3ed9dc567acd81043b1bcec29.pdf"
-   },
-   {
-    "texto": "resultados_5k",
-    "url": "https://alcanzatumeta.es/uploads/resultados/faa928c448a894e00d201a8981026dc7.pdf"
-   },
-   {
-    "texto": "5K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/65125a408ebf562941b5f24ab9c206dc.pdf"
-   },
-   {
-    "texto": "5K Carrera Navidad San Miguel",
-    "url": "https://alcanzatumeta.es/uploads/resultados/a8fff5df6499d2f87c983da7ee8779dc.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -17318,7 +17373,7 @@
   "resultados": [
    {
     "texto": "Classificació provisional lliga 2026",
-    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-dAlella.pdf"
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Santa-Susanna.pdf"
    }
   ],
   "tipo": "popular",
@@ -17376,7 +17431,7 @@
   "resultados": [
    {
     "texto": "Classificació provisional lliga 2026",
-    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-dAlella.pdf"
+    "url": "https://gesport.cat/wp-content/uploads/2026/12/Classificacio-Lliga-despres-de-Santa-Susanna.pdf"
    }
   ],
   "tipo": "popular",
@@ -18302,6 +18357,24 @@
   "nombre": "Cross de Navidad (Avilés)",
   "precio_desde": 5.0,
   "provincia": "Asturias",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=583"
+   },
+   {
+    "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=608"
+   },
+   {
+    "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=601"
+   },
+   {
+    "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=613"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 43.55795,
@@ -18387,6 +18460,12 @@
   "municipio": "Carbajosa de la Sagrada",
   "nombre": "Cross de Navidad Prado de la Vega",
   "provincia": "Salamanca",
+  "resultados": [
+   {
+    "texto": "Buscador de resultados",
+    "url": "https://racetime.es/evento/i-cross-de-navidad-prado-de-la-vega/resultados"
+   }
+  ],
   "resultados_web": "https://racetime.es/eventos",
   "tipo": "popular",
   "ubicacion": {
@@ -20529,6 +20608,12 @@
   "nombre": "Cross Venta de Baños",
   "precio_desde": 5.0,
   "provincia": "Palencia",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.runvasport.es/inscripcion/xxiii-carrera-popular-venta-de-banos/clasificaciones/"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 41.92093,
@@ -26630,6 +26715,14 @@
    {
     "texto": "LISTADO DE PARTICIPANTES ORDENADOS POR APELLIDOS",
     "url": "https://www.cronofinisher.com/images/biblioteca_eventos/764/modelo-de-listado.pdf"
+   },
+   {
+    "texto": "CLASIFICACION GENERAL",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/764/general-2.pdf"
+   },
+   {
+    "texto": "CLASIFICACION POR CATEGORIAS",
+    "url": "https://www.cronofinisher.com/images/biblioteca_eventos/764/categorias-2.pdf"
    }
   ],
   "resultados_web": "https://www.cronofinisher.com/resultados/",
@@ -27216,9 +27309,13 @@
    {
     "texto": "Clasificaciones 2026",
     "url": "https://iberikatrail.es/info/la-cabrera/clasificaciones-2026"
+   },
+   {
+    "texto": "Clasificaciones 2026",
+    "url": "https://iberikatrail.es/info/-molar/clasificaciones-2026"
    }
   ],
-  "resultados_web": "https://iberikatrail.es/info/-molar/clasificaciones-2025",
+  "resultados_web": "https://iberikatrail.es/info/torrelaguna/clasificaciones-2024",
   "tipo": "trail",
   "ubicacion": {
    "lat": 40.74465,
@@ -30725,6 +30822,7 @@
   "municipio": "Huércal-Overa",
   "nombre": "Marcha Solidaria Camino de Esperanza",
   "provincia": "Almería",
+  "resultados_web": "https://montureventos.com/ranking-list?event=56327&type=Trail 12km",
   "tipo": "popular",
   "ubicacion": {
    "lat": 37.39622,
@@ -31115,6 +31213,14 @@
   "provincia": "Murcia",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=XXXVII%20Media%20Marat%C3%B3n%20Ciudad%20de%20Cieza%20y%20XVII%2011.3K%20Solidarios%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxxxvii-media-maraton-ciudad-de-cieza-y-xvii-11-3k-solidarios-2026"
+   },
+   {
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/255f9a242ca125c99dbf83a99182ca17.pdf"
+   },
+   {
     "texto": "Equipos",
     "url": "https://alcanzatumeta.es/uploads/resultados/c5b666bf48eec0585ded62650d26cb82.pdf"
    },
@@ -31129,14 +31235,6 @@
    {
     "texto": "Media Maratón Hermandad",
     "url": "https://alcanzatumeta.es/uploads/resultados/e4d86fddc407cec36d5065a6aa8112d1.pdf"
-   },
-   {
-    "texto": "Media Maratón Diversidad Funcional",
-    "url": "https://alcanzatumeta.es/uploads/resultados/fa71b6aaba4354cf87fa6ffe36404e96.pdf"
-   },
-   {
-    "texto": "Media Maratón Locales",
-    "url": "https://alcanzatumeta.es/uploads/resultados/b7ab99dec39c4373a8074a8d19000a4f.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -31261,7 +31359,7 @@
   "id": "rl-media-maraton-ciudad-de-tacoronte",
   "municipio": "Tacoronte",
   "nombre": "Media Maratón Ciudad de Tacoronte",
-  "precio_desde": 5.0,
+  "precio_desde": 18.0,
   "provincia": "Santa Cruz de Tenerife",
   "tipo": "popular",
   "ubicacion": {
@@ -32403,6 +32501,32 @@
   "nombre": "Media Maratón Villa de Aspe",
   "precio_desde": 5.0,
   "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "CLASIFICACIÓN GENERAL",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1797780999_551O6V0U7Y.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN GENERAL FEMENINA",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1797781013_4T3487UJ4Z.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN CATEGORÍAS",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1797781022_V80K1WVS35.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN LOCAL",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1797781031_1269GF6I5.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN GENERAL",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1797781067_BUF533900Y.pdf"
+   },
+   {
+    "texto": "CLASIFICACIÓN GENERAL FEMENINA",
+    "url": "https://www.chiplevante.com/files/clasificaciones/pdfs/1797781074_0164S03Z9O.pdf"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 38.34359,
@@ -36959,6 +37083,12 @@
   "municipio": "Almodóvar del Pinar",
   "nombre": "I San Silvestre Almodovar del Pinar",
   "provincia": "Cuenca",
+  "resultados": [
+   {
+    "texto": "Descargar resultados - SAN SILVESTRE ALMODOVAR DEL PINAR",
+    "url": "https://dorsal1.com/wp-content/uploads/2026/12/CLAS-2026-SS-ALMODOVAR.pdf"
+   }
+  ],
   "resultados_web": "https://dorsal1.com/resultados/",
   "tipo": "popular",
   "ubicacion": {
@@ -37586,6 +37716,16 @@
   "municipio": "Los Guájares",
   "nombre": "San Silvestre Subida al Castillejo",
   "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/xvi-san-silvestre-subida-al-castillejo-subida-al-castillejo"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/Reglamento_actua_de_la_XVI_S._Silvestre_Subida_al_Castillejo.pdf"
+   }
+  ],
   "resultados_web": "https://www.cruzandolameta.es/resultados/",
   "tipo": "trail",
   "ubicacion": {
@@ -38643,6 +38783,18 @@
   "provincia": "Almería",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=V%20Subida%20al%20Pilarico%20Christmas%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fv-subida-al-pilarico-christmas"
+   },
+   {
+    "texto": "Clasificación CARRERA 9 45K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/0183020a65950086df45eaa97e72e9b9d49c5c3b.pdf"
+   },
+   {
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/0b05357a8fd154a2c5cca7e3fd1f7c88500b6b972d79f659.pdf"
+   },
+   {
     "texto": "9.45K",
     "url": "https://alcanzatumeta.es/uploads/resultados/c3e55480e37e775325ce6e48c9552006.pdf"
    },
@@ -38653,10 +38805,6 @@
    {
     "texto": "CARRERA",
     "url": "https://alcanzatumeta.es/uploads/resultados/f7ec7b6c11419bd0f1f8a27d4cc3d499.pdf"
-   },
-   {
-    "texto": "CLASIFICACIÓN GENERAL CARRERA 7.8K",
-    "url": "https://alcanzatumeta.es/uploads/resultados/b6feb99a9c37131253cc910afd326643.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -38711,6 +38859,20 @@
   "municipio": "Motril",
   "nombre": "Subida Pedestre al Conjuro",
   "provincia": "Granada",
+  "resultados": [
+   {
+    "texto": "Ver clasificación",
+    "url": "https://www.cruzandolameta.es/resultados/xxvii-subida-pedestre-al-conjuro-subida-al-conjuro"
+   },
+   {
+    "texto": "📄 Reglamento PDF",
+    "url": "https://inscrik.com/media/documentos/Reglamento_XXVII_Subida_Al_Conjuro_2026_v3.pdf"
+   },
+   {
+    "texto": "📄 Guía del atleta PDF",
+    "url": "https://inscrik.com/media/documentos/Guia_del_Atleta_XXVII_Subida_al_Conjuro_2026.pdf"
+   }
+  ],
   "resultados_web": "https://www.cruzandolameta.es/resultados/",
   "tipo": "trail",
   "ubicacion": {
@@ -40238,7 +40400,7 @@
  },
  "carrera/trail-el-pinalete-la-guancha/": {
   "comunidad": "Canarias",
-  "desnivel_positivo_m": 373,
+  "desnivel_positivo_m": 300,
   "distancia_km": 5.0,
   "distancias_km": [
    5.0
@@ -40254,7 +40416,7 @@
   "id": "rl-trail-el-pinalete",
   "municipio": "La Guancha",
   "nombre": "Trail El Pinalete",
-  "precio_desde": 16.0,
+  "precio_desde": 100.0,
   "provincia": "Santa Cruz de Tenerife",
   "tipo": "trail",
   "ubicacion": {
