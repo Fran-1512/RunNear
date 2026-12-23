@@ -8680,15 +8680,15 @@
    },
    {
     "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=614"
-   },
-   {
-    "texto": "Resultados",
     "url": "https://www.321go.es/Carrera/Results?idCarrera=608"
    },
    {
     "texto": "Resultados",
     "url": "https://www.321go.es/Carrera/Results?idCarrera=601"
+   },
+   {
+    "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=613"
    }
   ],
   "tipo": "popular",
@@ -13618,6 +13618,27 @@
    "lng": -5.45623
   },
   "url_oficial": "https://olarivers.com/eventos/xiii-carrera-solidaria-de-navidad-de-algeciras/"
+ },
+ "carrera/carrera-solidaria-de-navidad-villa-de-otura/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-22",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-solidaria-de-navidad-villa-de-otura",
+  "municipio": "Otura",
+  "nombre": "Carrera Solidaria de Navidad Villa de Otura",
+  "provincia": "Granada",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.09128,
+   "lng": -3.63455
+  },
+  "url_oficial": "https://www.global-tempo.com/carreras.php?id=3327"
  },
  "carrera/carrera-solidaria-desafio-ela-tarifa/": {
   "comunidad": "Andalucía",
@@ -19417,6 +19438,7 @@
   "municipio": "Talavera de la Reina",
   "nombre": "IX Cross Navideño Club Los Alcores",
   "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.95224,
@@ -20743,6 +20765,27 @@
    "lng": -6.72457
   },
   "url_oficial": "https://www.321go.es/Carrera/Detail/587-crossvilladenavia2026"
+ },
+ "carrera/cross-villa-de-parla/": {
+  "comunidad": "Comunidad de Madrid",
+  "fecha": "2026-12-22",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cross-villa-de-parla",
+  "municipio": "Parla",
+  "nombre": "Cross Villa de Parla",
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.23237,
+   "lng": -3.76891
+  },
+  "url_oficial": "https://www.deporticket.com/web-evento/14230-xxxiii-cross-villa-de-parla"
  },
  "carrera/cross-villamantilla/": {
   "comunidad": "Comunidad de Madrid",
