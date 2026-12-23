@@ -47,6 +47,10 @@
     "lat": 39.78848,
     "lng": -4.87009
   },
+  "Alcoi|Alicante": {
+    "lat": 38.69823,
+    "lng": -0.47476
+  },
   "Alcoy|Alicante": {
     "lat": 38.69823,
     "lng": -0.47476
@@ -262,6 +266,10 @@
   "Cobisa|Toledo": {
     "lat": 39.80442,
     "lng": -4.02473
+  },
+  "Cocentaina|Alicante": {
+    "lat": 38.74416,
+    "lng": -0.44007
   },
   "Consuegra|Toledo": {
     "lat": 39.46092,
