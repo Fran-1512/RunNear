@@ -6696,6 +6696,32 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/carrera-de-la-mujer-zaragoza"
  },
+ "carrera/carrera-de-la-navidad-5k-vitoria-gasteiz/": {
+  "comunidad": "País Vasco",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-23",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-de-la-navidad-5k-vitoria-gasteiz",
+  "municipio": "Vitoria-Gasteiz",
+  "nombre": "Carrera de la Navidad 5K - Vitoria-Gasteiz",
+  "precio_desde": 10.0,
+  "provincia": "Álava",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.85319,
+   "lng": -2.67324
+  },
+  "url_oficial": "https://clubatletismoelprado.com/carrera-navidad-2026/"
+ },
  "carrera/carrera-de-la-navidad-loeches/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 5.0,
@@ -34725,6 +34751,33 @@
   },
   "url_oficial": "https://www.deporticket.com/web-evento/13265-iv-nocturna-de-azuqueca"
  },
+ "carrera/nocturna-de-la-triasica-colunga/": {
+  "comunidad": "Asturias",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-23",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "20:00",
+  "id": "rl-nocturna-de-la-triasica",
+  "municipio": "Colunga",
+  "nombre": "Nocturna de la Triásica",
+  "precio_desde": 8.0,
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.48491,
+   "lng": -5.27122
+  },
+  "url_oficial": "https://inscripciones.empa-t.com/inscripcion/4a-nocturna-de-la-triasica-2026/"
+ },
  "carrera/nocturna-el-rosario-la-esperanza/": {
   "comunidad": "Canarias",
   "distancia_km": 6.0,
@@ -38150,6 +38203,27 @@
    "lng": 3.1624
   },
   "url_oficial": "https://cercadeti.cruzroja.es/SantSilvestrePalafrugell26"
+ },
+ "carrera/sant-silvestre-la-pobla-de-vallbona/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-23",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-silvestre-la-pobla-de-vallbona",
+  "municipio": "La Pobla de Vallbona",
+  "nombre": "Sant Silvestre la Pobla de Vallbona",
+  "provincia": "Valencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.5963,
+   "lng": -0.55178
+  },
+  "url_oficial": "https://sportmaniacs.com/en/races/sant-silvestre-la-pobla-de-vallbona-2026"
  },
  "carrera/sant-silvestre-sarrianenca-sarria-de-ter/": {
   "comunidad": "Cataluña",

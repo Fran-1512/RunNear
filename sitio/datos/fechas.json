@@ -1,91 +1,91 @@
 {
  "calendario/": [
-  "6bd878c23782",
-  "2026-12-23"
+  "95752f51ae93",
+  "2026-12-24"
  ],
  "calendario/abril-2027/": [
   "85f151fbe011",
   "2026-12-20"
  ],
  "calendario/andalucia/": [
-  "b1657be7836e",
-  "2026-12-23"
+  "c8824d2a0472",
+  "2026-12-24"
  ],
  "calendario/andalucia/almeria/": [
-  "d7765bb9d64b",
-  "2026-12-22"
+  "b63baa144c75",
+  "2026-12-24"
  ],
  "calendario/andalucia/cadiz/": [
-  "b380279a1f46",
-  "2026-12-22"
+  "eb51fad842ed",
+  "2026-12-24"
  ],
  "calendario/andalucia/cordoba/": [
-  "2bbb54141e1e",
-  "2026-12-22"
+  "b0e821e8f476",
+  "2026-12-24"
  ],
  "calendario/andalucia/granada/": [
-  "0fef6ab0011f",
-  "2026-12-23"
+  "bb888fe0b319",
+  "2026-12-24"
  ],
  "calendario/andalucia/huelva/": [
   "44f6b4fcc1b5",
   "2026-12-20"
  ],
  "calendario/andalucia/jaen/": [
-  "37bd388514b3",
-  "2026-12-22"
+  "a8376586cafb",
+  "2026-12-24"
  ],
  "calendario/andalucia/malaga/": [
-  "ed119d64f49a",
-  "2026-12-22"
+  "231302d76e42",
+  "2026-12-24"
  ],
  "calendario/andalucia/sevilla/": [
-  "3a5f037a0d4f",
-  "2026-12-22"
+  "2de6e521bf03",
+  "2026-12-24"
  ],
  "calendario/aragon/": [
-  "5098502790c1",
-  "2026-12-22"
+  "4f56851dccb4",
+  "2026-12-24"
  ],
  "calendario/aragon/huesca/": [
-  "d62f5af8684d",
-  "2026-12-22"
+  "79b4e8443800",
+  "2026-12-24"
  ],
  "calendario/aragon/teruel/": [
   "0e99d86ba04a",
   "2026-12-22"
  ],
  "calendario/aragon/zaragoza/": [
-  "1d7fbf286c0d",
-  "2026-12-22"
+  "18061880a882",
+  "2026-12-24"
  ],
  "calendario/asturias/": [
-  "1a7dcd4e32b1",
-  "2026-12-22"
+  "8d8ce8fe8733",
+  "2026-12-24"
  ],
  "calendario/baleares/": [
-  "720147f10851",
-  "2026-12-22"
+  "d0c9d4483ee3",
+  "2026-12-24"
  ],
  "calendario/canarias/": [
-  "8bc239321f90",
-  "2026-12-22"
+  "7bdfd1c58f79",
+  "2026-12-24"
  ],
  "calendario/canarias/las-palmas/": [
   "94a1079899d2",
   "2026-12-20"
  ],
  "calendario/canarias/santa-cruz-de-tenerife/": [
-  "4e72c7b41f19",
-  "2026-12-22"
+  "09ec49b5555e",
+  "2026-12-24"
  ],
  "calendario/cantabria/": [
   "ddd5bb1590dc",
   "2026-12-22"
  ],
  "calendario/castilla-la-mancha/": [
-  "2d6ab53ef20f",
-  "2026-12-23"
+  "fb2b1c8b1a47",
+  "2026-12-24"
  ],
  "calendario/castilla-la-mancha/albacete/": [
   "db0a530a7e13",
@@ -104,32 +104,32 @@
   "2026-12-21"
  ],
  "calendario/castilla-la-mancha/toledo/": [
-  "e2c38398be55",
-  "2026-12-22"
+  "cf51112f71d2",
+  "2026-12-24"
  ],
  "calendario/castilla-y-leon/": [
-  "d7d084ad9755",
-  "2026-12-22"
+  "703cba601e32",
+  "2026-12-24"
  ],
  "calendario/castilla-y-leon/avila/": [
-  "63b1a258c6e3",
-  "2026-12-22"
+  "c3cc49fd2ed8",
+  "2026-12-24"
  ],
  "calendario/castilla-y-leon/burgos/": [
   "8c18b9341d0a",
   "2026-12-20"
  ],
  "calendario/castilla-y-leon/leon/": [
-  "cc2dc2393833",
-  "2026-12-20"
+  "2798680563c2",
+  "2026-12-24"
  ],
  "calendario/castilla-y-leon/palencia/": [
   "4a22d2c454b9",
   "2026-12-20"
  ],
  "calendario/castilla-y-leon/salamanca/": [
-  "11c0da28d31f",
-  "2026-12-22"
+  "92f551d108a2",
+  "2026-12-24"
  ],
  "calendario/castilla-y-leon/segovia/": [
   "27308bd3db26",
@@ -148,96 +148,96 @@
   "2026-12-20"
  ],
  "calendario/cataluna/": [
-  "6e6d6c7e3c45",
-  "2026-12-22"
+  "6d9bd11f99af",
+  "2026-12-24"
  ],
  "calendario/cataluna/barcelona/": [
-  "1a5ab19e6e4f",
-  "2026-12-22"
+  "f4c77fb4b3bb",
+  "2026-12-24"
  ],
  "calendario/cataluna/girona/": [
   "e502f0189476",
   "2026-12-21"
  ],
  "calendario/cataluna/lleida/": [
-  "1d86cdea746c",
-  "2026-12-22"
+  "1a8d48b4f7f2",
+  "2026-12-24"
  ],
  "calendario/cataluna/tarragona/": [
-  "01bab881fbfb",
-  "2026-12-21"
+  "a82783a9194f",
+  "2026-12-24"
  ],
  "calendario/ceuta/": [
   "cb9415652fa3",
   "2026-12-20"
  ],
  "calendario/comunidad-de-madrid/": [
-  "185bc77ddcab",
-  "2026-12-23"
+  "ccbe176cad35",
+  "2026-12-24"
  ],
  "calendario/comunidad-valenciana/": [
-  "bc4a242299d6",
-  "2026-12-23"
+  "7fe80d7b1b74",
+  "2026-12-24"
  ],
  "calendario/comunidad-valenciana/alicante/": [
-  "1a27c8d6c042",
-  "2026-12-23"
+  "7472b5bfaf49",
+  "2026-12-24"
  ],
  "calendario/comunidad-valenciana/castellon/": [
   "1b3024407ede",
   "2026-12-21"
  ],
  "calendario/comunidad-valenciana/valencia/": [
-  "6d4531b95f3e",
-  "2026-12-22"
+  "792d4fdc1156",
+  "2026-12-24"
  ],
  "calendario/diciembre-2026/": [
-  "c7d6185de7a3",
-  "2026-12-23"
+  "7f8758dd1aef",
+  "2026-12-24"
  ],
  "calendario/enero-2027/": [
-  "dce3ea0ff870",
-  "2026-12-23"
+  "b3acfccc63a7",
+  "2026-12-24"
  ],
  "calendario/extremadura/": [
-  "389c0d50c480",
-  "2026-12-22"
+  "d35f6beacc50",
+  "2026-12-24"
  ],
  "calendario/extremadura/badajoz/": [
-  "77e79ef821d5",
-  "2026-12-22"
+  "c412f63ddb26",
+  "2026-12-24"
  ],
  "calendario/extremadura/caceres/": [
   "c8cf6f433869",
   "2026-12-21"
  ],
  "calendario/febrero-2027/": [
-  "63ba41e5f5a6",
-  "2026-12-23"
+  "511c1064e3f5",
+  "2026-12-24"
  ],
  "calendario/fin-de-semana/": [
-  "35f337c5ca84",
-  "2026-12-22"
+  "3920a377b682",
+  "2026-12-24"
  ],
  "calendario/galicia/": [
-  "ffa4dd47f38c",
-  "2026-12-23"
+  "4af9d34e5b95",
+  "2026-12-24"
  ],
  "calendario/galicia/a-coruna/": [
   "5bf2f0a9f272",
   "2026-12-23"
  ],
  "calendario/galicia/lugo/": [
-  "2bdc624cdf5a",
-  "2026-12-21"
+  "354fd4da0d1d",
+  "2026-12-24"
  ],
  "calendario/galicia/ourense/": [
   "918ce6147ae3",
   "2026-12-21"
  ],
  "calendario/galicia/pontevedra/": [
-  "dcba1ce5bd0f",
-  "2026-12-22"
+  "1a59dbb4c807",
+  "2026-12-24"
  ],
  "calendario/julio-2027/": [
   "c05953cf4f8b",
@@ -248,20 +248,20 @@
   "2026-12-11"
  ],
  "calendario/la-rioja/": [
-  "a03141a98654",
-  "2026-12-22"
+  "ebd1f16c3c09",
+  "2026-12-24"
  ],
  "calendario/marzo-2027/": [
-  "e09187c65de2",
-  "2026-12-22"
+  "cbd9314b4e64",
+  "2026-12-24"
  ],
  "calendario/mayo-2027/": [
   "ef24074cdd28",
   "2026-12-19"
  ],
  "calendario/navarra/": [
-  "1b15baf136a4",
-  "2026-12-22"
+  "13687f802811",
+  "2026-12-24"
  ],
  "calendario/noviembre-2027/": [
   "8962d0859c1a",
@@ -272,16 +272,16 @@
   "2026-12-11"
  ],
  "calendario/pais-vasco/": [
-  "342a20224b75",
-  "2026-12-22"
+  "c4c1443629fd",
+  "2026-12-24"
  ],
  "calendario/pais-vasco/alava/": [
-  "d84d51886d28",
-  "2026-12-22"
+  "163e77d2c83b",
+  "2026-12-24"
  ],
  "calendario/pais-vasco/bizkaia/": [
-  "e84500c5a364",
-  "2026-12-22"
+  "c81adb929fc5",
+  "2026-12-24"
  ],
  "calendario/pais-vasco/gipuzkoa/": [
   "8f54997a37d3",
@@ -340,8 +340,8 @@
   "2026-12-20"
  ],
  "carrera/10k-ciudad-de-teruel/": [
-  "5bbc5106904f",
-  "2026-12-21"
+  "c23d65abf3b6",
+  "2026-12-24"
  ],
  "carrera/10k-ciudad-de-tomelloso/": [
   "251a4271bd93",
@@ -367,10 +367,6 @@
   "04282da67242",
   "2026-11-02"
  ],
- "carrera/10k-dulantzi-alegria-dulantzi/": [
-  "375dba28c72d",
-  "2026-12-22"
- ],
  "carrera/10k-dulces-de-casinos/": [
   "7fc818e8f4b3",
   "2026-12-13"
@@ -390,6 +386,10 @@
  "carrera/10k-ibiza-platja-en-bossa-sant-jordi-de-ses-salines/": [
   "1c01ad96baa6",
   "2026-12-11"
+ ],
+ "carrera/10k-internacional-vila-de-santa-pola/": [
+  "e3636f12b17c",
+  "2026-12-24"
  ],
  "carrera/10k-los-montesinos/": [
   "2800c1734ea1",
@@ -439,13 +439,13 @@
   "6abfb2f67b69",
   "2026-12-20"
  ],
+ "carrera/15-km-madrid/": [
+  "ca6120cfb0a6",
+  "2026-12-24"
+ ],
  "carrera/15-subida-al-raco-de-la-morera-elche/": [
   "3a724411a58e",
   "2026-12-11"
- ],
- "carrera/15km-metlife-madrid-activa/": [
-  "d6f973c1d389",
-  "2026-12-20"
  ],
  "carrera/24-horas-backgreen-dalias/": [
   "4a3299ca8172",
@@ -520,8 +520,8 @@
   "2026-12-20"
  ],
  "carrera/5k-y-10k-ciudad-de-carinena/": [
-  "b3fc69e32b38",
-  "2026-12-21"
+  "b033c163d160",
+  "2026-12-24"
  ],
  "carrera/5k-y-10k-fuentes-de-ebro/": [
   "1cb5e20d8781",
@@ -551,9 +551,9 @@
   "c7bfa9774612",
   "2026-10-24"
  ],
- "carrera/acantilados-del-norte-skyrace-garafia/": [
-  "a7018575c2ef",
-  "2026-12-22"
+ "carrera/acantilados-del-norte-skyrace-barlovento/": [
+  "a0f121fc24f6",
+  "2026-12-24"
  ],
  "carrera/adobe-sant-carles-trail-santa-eulalia-del-rio/": [
   "bdfbb71aedad",
@@ -682,10 +682,6 @@
  "carrera/atzavares-trail-orba/": [
   "d86a50048cef",
   "2026-12-20"
- ],
- "carrera/avenc-trail-quatretonda-cuatretonda/": [
-  "ebd07b2f07af",
-  "2026-12-22"
  ],
  "carrera/azkoitiko-herri-lasterketa-azcoitia/": [
   "41452fbd6e6e",
@@ -991,14 +987,6 @@
   "37063607d14f",
   "2026-12-20"
  ],
- "carrera/carrera-de-la-mola-novelda-monforte-del-cid/": [
-  "ea726d5a132e",
-  "2026-12-22"
- ],
- "carrera/carrera-de-la-mujer-ibiza/": [
-  "7596b448206b",
-  "2026-12-22"
- ],
  "carrera/carrera-de-la-navidad-5k-vitoria-gasteiz/": [
   "5ed0175de23c",
   "2026-11-20"
@@ -1038,10 +1026,6 @@
  "carrera/carrera-de-los-valientes-pamplona/": [
   "18e48d5d2a87",
   "2026-12-20"
- ],
- "carrera/carrera-de-montana-caminos-de-san-juan-de-la-cruz-beas-de-segura/": [
-  "1c32fdbc1b09",
-  "2026-12-22"
  ],
  "carrera/carrera-de-montana-guia-de-isora/": [
   "eaa84d5c5070",
@@ -1687,10 +1671,6 @@
   "0020a0708746",
   "2026-11-23"
  ],
- "carrera/carrera-popular-villa-de-herrera/": [
-  "70eaf60ce7ae",
-  "2026-12-22"
- ],
  "carrera/carrera-popular-villa-de-muel/": [
   "9cb86db523aa",
   "2026-12-11"
@@ -1803,6 +1783,10 @@
   "fb8b53f2ec4a",
   "2026-12-06"
  ],
+ "carrera/carrera-san-silvestre-de-logrono/": [
+  "fbaab7dc153d",
+  "2026-12-24"
+ ],
  "carrera/carrera-san-silvestre-huesa/": [
   "99ddd7482c0d",
   "2026-12-22"
@@ -1830,10 +1814,6 @@
  "carrera/carrera-solidaria-auxiliar-conservera-molina-de-segura/": [
   "e7e67b464f16",
   "2026-12-07"
- ],
- "carrera/carrera-solidaria-ave-maria-granada/": [
-  "0c6ef908ea0f",
-  "2026-12-22"
  ],
  "carrera/carrera-solidaria-caritas-alzira/": [
   "311a90ea463e",
@@ -2035,10 +2015,6 @@
   "325868a220d2",
   "2026-10-24"
  ],
- "carrera/carrera-y-caminata-por-la-igualdad-zaragoza/": [
-  "9a601155dd84",
-  "2026-12-22"
- ],
  "carrera/carrera-y-marcha-condado-de-roche-la-union/": [
   "41e99385f08c",
   "2026-12-22"
@@ -2122,10 +2098,6 @@
  "carrera/circuit-vall-de-sego-carreres-populars-benavites/": [
   "2fc8fe3fd53d",
   "2026-11-29"
- ],
- "carrera/circuito-campo-a-traves-alhendin/": [
-  "01a91d2361c9",
-  "2026-12-22"
  ],
  "carrera/circuito-campo-a-traves-baza/": [
   "205d39edb5cc",
@@ -2286,10 +2258,6 @@
  "carrera/cross-aniversario-alcala-patrimonio-mundial-alcala-de-henares/": [
   "29046dd42aa1",
   "2026-12-11"
- ],
- "carrera/cross-batalla-de-munda-montilla/": [
-  "bb0dff293f9a",
-  "2026-12-22"
  ],
  "carrera/cross-challenge-los-fresnos-torrejon-de-ardoz/": [
   "40e0cd9b3a42",
@@ -2455,17 +2423,13 @@
   "c2f1ee9d0b1e",
   "2026-12-05"
  ],
- "carrera/cross-nocturno-saxun/": [
-  "1c7a338fadb9",
-  "2026-12-12"
+ "carrera/cross-nocturno-saxun-villa-de-sax/": [
+  "11ac57c41aae",
+  "2026-12-24"
  ],
  "carrera/cross-patron-de-los-bomberos-caceres/": [
   "dbd4b777c019",
   "2026-11-22"
- ],
- "carrera/cross-perleta-maitino-elche/": [
-  "cca0894f3bbb",
-  "2026-12-22"
  ],
  "carrera/cross-pinar-de-la-barrosa-chiclana-de-la-frontera/": [
   "52e141351014",
@@ -2704,8 +2668,8 @@
   "2026-10-24"
  ],
  "carrera/cursa-de-la-dona-de-cornella-cornella-de-llobregat/": [
-  "20a99270f9b5",
-  "2026-12-21"
+  "cc2401aa79ee",
+  "2026-12-24"
  ],
  "carrera/cursa-de-la-dona-de-la-jonquera/": [
   "9c4c2ba4b2f6",
@@ -2931,10 +2895,6 @@
   "88c5184483b5",
   "2026-11-25"
  ],
- "carrera/cursa-per-la-igualtat-bigues-riells-bigues-i-riells/": [
-  "6824f82d36c8",
-  "2026-12-22"
- ],
  "carrera/cursa-per-la-pau-antiracista-sant-quirze-del-valles/": [
   "16e54e752add",
   "2026-12-20"
@@ -3010,6 +2970,10 @@
  "carrera/cursa-sant-silvestre-cassa-de-la-selva/": [
   "933b0b64f696",
   "2026-11-20"
+ ],
+ "carrera/cursa-sant-silvestre-de-ampolla-l-ampolla/": [
+  "1dc57a2d05bc",
+  "2026-12-24"
  ],
  "carrera/cursa-sant-silvestre-de-girona/": [
   "703e194804fc",
@@ -3315,6 +3279,10 @@
   "8fb4c1fd99d6",
   "2026-12-11"
  ],
+ "carrera/eurobec-running-badajoz/": [
+  "173149e9dc8b",
+  "2026-12-24"
+ ],
  "carrera/extreme-iberus-cxm-huercal-de-almeria/": [
   "1c640d226914",
   "2026-12-16"
@@ -3342,10 +3310,6 @@
  "carrera/gabonetako-krosa-de-portugalete-y-memorial-javi-mendoza/": [
   "f9412de807c6",
   "2026-12-21"
- ],
- "carrera/galar-trail-2-0/": [
-  "2af07d7e170c",
-  "2026-12-22"
  ],
  "carrera/ganxotrail-sant-feliu-de-guixols/": [
   "47e2c8434dea",
@@ -3532,8 +3496,8 @@
   "2026-10-26"
  ],
  "carrera/la-bufavents-el-perello/": [
-  "a47e1dcbfc1c",
-  "2026-12-21"
+  "ddac1a0e383e",
+  "2026-12-24"
  ],
  "carrera/la-cencerrona-santa-cilia/": [
   "ebd338d65a80",
@@ -3583,10 +3547,6 @@
   "ca1226cd1d63",
   "2026-11-15"
  ],
- "carrera/la-maasaiada-campins/": [
-  "3a080dec5fd6",
-  "2026-12-22"
- ],
  "carrera/la-mes-freda-el-pont-de-suert/": [
   "e60dd04c4742",
   "2026-12-11"
@@ -3605,10 +3565,6 @@
  ],
  "carrera/la-sotabosc-sant-esteve-de-palautordera/": [
   "87ffa710da4c",
-  "2026-12-22"
- ],
- "carrera/la-tragamillas-collado-villalba/": [
-  "4b21a59ead66",
   "2026-12-22"
  ],
  "carrera/la-ultima-carrera-del-ano-herrera-del-duque/": [
@@ -3642,6 +3598,10 @@
  "carrera/las-calderas-trail-race-la-oliva/": [
   "72864bca4842",
   "2026-12-06"
+ ],
+ "carrera/lastrema-vila-de-suria/": [
+  "977fcd79ee0c",
+  "2026-12-24"
  ],
  "carrera/laudio-herri-krosa-laudio-llodio/": [
   "ba0c99b82334",
@@ -3852,8 +3812,8 @@
   "2026-12-07"
  ],
  "carrera/marbella-epic-trail/": [
-  "c7fc5e499737",
-  "2026-12-21"
+  "27d7d5b7d025",
+  "2026-12-24"
  ],
  "carrera/marcha-carrera-por-el-autismo-medina-sidonia/": [
   "db7338b83b5a",
@@ -3864,8 +3824,8 @@
   "2026-12-21"
  ],
  "carrera/marcha-del-norte-ruiloba/": [
-  "c0cb26fe67dc",
-  "2026-12-21"
+  "c5f5f7d45c67",
+  "2026-12-24"
  ],
  "carrera/marcha-navidena-el-polvoron-medina-de-pomar/": [
   "8bb780c99476",
@@ -3907,10 +3867,6 @@
   "07d5721002b1",
   "2026-12-07"
  ],
- "carrera/media-maraton-alora/": [
-  "1dc4908517e8",
-  "2026-12-22"
- ],
  "carrera/media-maraton-azkoitia-azpeitia/": [
   "e495f7b7f69b",
   "2026-11-28"
@@ -3924,8 +3880,8 @@
   "2026-12-20"
  ],
  "carrera/media-maraton-cartagena/": [
-  "5e27f5d127f2",
-  "2026-12-22"
+  "f07f92bfd1ff",
+  "2026-12-24"
  ],
  "carrera/media-maraton-castellon/": [
   "df837c304ef0",
@@ -3933,10 +3889,6 @@
  ],
  "carrera/media-maraton-ciudad-de-cieza/": [
   "40fbf7f6d53f",
-  "2026-12-22"
- ],
- "carrera/media-maraton-ciudad-de-huesca/": [
-  "ae21c7f9d1c1",
   "2026-12-22"
  ],
  "carrera/media-maraton-ciudad-de-motril/": [
@@ -3950,10 +3902,6 @@
  "carrera/media-maraton-ciudad-de-roquetas-roquetas-de-mar/": [
   "a5f843a883ff",
   "2026-12-07"
- ],
- "carrera/media-maraton-ciudad-de-salamanca/": [
-  "a2e4aa4d7428",
-  "2026-12-22"
  ],
  "carrera/media-maraton-ciudad-de-tacoronte/": [
   "119b245c8a33",
@@ -3992,12 +3940,8 @@
   "2026-12-20"
  ],
  "carrera/media-maraton-de-malaga/": [
-  "626bc4db1d75",
-  "2026-12-22"
- ],
- "carrera/media-maraton-de-utrera/": [
-  "e560dc1b56de",
-  "2026-12-22"
+  "b89c43c803bd",
+  "2026-12-24"
  ],
  "carrera/media-maraton-de-vitoria-gasteiz/": [
   "90e9e98f918d",
@@ -4092,8 +4036,8 @@
   "2026-12-07"
  ],
  "carrera/media-maraton-solidaria-la-cal-y-el-olivo-arahal/": [
-  "a44b03d1844a",
-  "2026-12-20"
+  "26079118fc26",
+  "2026-12-24"
  ],
  "carrera/media-maraton-tierra-y-olivo-ciudad-de-dos-hermanas/": [
   "294aca5636be",
@@ -4235,10 +4179,6 @@
   "5f3670fda0c8",
   "2026-12-20"
  ],
- "carrera/mitja-marato-balaguer/": [
-  "b4fc7f824954",
-  "2026-12-22"
- ],
  "carrera/mitja-marato-barcelona/": [
   "1282d550f473",
   "2026-12-20"
@@ -4283,14 +4223,6 @@
   "d5a08a5dbca9",
   "2026-12-11"
  ],
- "carrera/mitja-marato-internacional-vila-de-santa-pola/": [
-  "53a0e7015293",
-  "2026-11-20"
- ],
- "carrera/mitja-marato-la-garrotxa/": [
-  "8112cbce037d",
-  "2026-12-22"
- ],
  "carrera/mitja-marato-la-puebla/": [
   "27ab79fbeb29",
   "2026-12-20"
@@ -4330,10 +4262,6 @@
  "carrera/multievento-trail-lousame-trail-curto-e-longo/": [
   "90c8fba84831",
   "2026-12-11"
- ],
- "carrera/muro-de-filipides-huevar-del-aljarafe/": [
-  "3b9e7a0d1383",
-  "2026-12-22"
  ],
  "carrera/muskiz-3-milia/": [
   "d2ff90b75676",
@@ -4398,10 +4326,6 @@
  "carrera/ogro-trail-autol/": [
   "b0e9e140bb19",
   "2026-12-20"
- ],
- "carrera/oli-trail-montserrat-olesa-de-montserrat/": [
-  "eed89c0d838d",
-  "2026-12-22"
  ],
  "carrera/ordiziako-mendi-lasterketa/": [
   "fc05d6b6b0e1",
@@ -4556,8 +4480,8 @@
   "2026-12-11"
  ],
  "carrera/quiroga-trail-challenge/": [
-  "f0b227794f0b",
-  "2026-12-21"
+  "f140e9d1d040",
+  "2026-12-24"
  ],
  "carrera/relevos-por-equipos-la-alqueria-adra/": [
   "d21b8f7a2b1d",
@@ -4578,10 +4502,6 @@
  "carrera/roller-masters-trail-la-union/": [
   "d5f1dd298169",
   "2026-12-07"
- ],
- "carrera/run-walk-illescas/": [
-  "20ef80ed2ba6",
-  "2026-12-22"
  ],
  "carrera/runcancer-alcasser-alcacer/": [
   "d326a2ca7d2b",
@@ -4628,8 +4548,8 @@
   "2026-12-22"
  ],
  "carrera/salmon-trail-cornellana-salas/": [
-  "14ef6d7bebe5",
-  "2026-12-20"
+  "416862f4c83b",
+  "2026-12-24"
  ],
  "carrera/salto-15k-donostia-san-sebastian/": [
   "377f2a3c0918",
@@ -4722,10 +4642,6 @@
  "carrera/san-silvestre-antequerana/": [
   "a25913e8dc48",
   "2026-11-22"
- ],
- "carrera/san-silvestre-arandina-aranda-de-duero/": [
-  "81ada4c56ada",
-  "2026-11-23"
  ],
  "carrera/san-silvestre-archena/": [
   "31c9276bc961",
@@ -4955,6 +4871,10 @@
   "e9810caf1a3a",
   "2026-12-17"
  ],
+ "carrera/san-silvestre-de-carracedelo/": [
+  "13b88d315a69",
+  "2026-12-24"
+ ],
  "carrera/san-silvestre-de-carrascalejo/": [
   "8e6c653a9b1c",
   "2026-11-03"
@@ -5176,8 +5096,8 @@
   "2026-11-03"
  ],
  "carrera/san-silvestre-jerez-de-los-caballeros/": [
-  "888ab7061729",
-  "2026-12-21"
+  "2f5d2066a2e3",
+  "2026-12-24"
  ],
  "carrera/san-silvestre-jerreirana-carnota/": [
   "f599b6922ce4",
@@ -5304,8 +5224,8 @@
   "2026-12-16"
  ],
  "carrera/san-silvestre-navacerrada/": [
-  "aeb0f0f5d86f",
-  "2026-11-23"
+  "c310344dad49",
+  "2026-12-24"
  ],
  "carrera/san-silvestre-navalcarnero/": [
   "0d0e992c4a8d",
@@ -5366,6 +5286,10 @@
  "carrera/san-silvestre-popular-valenciana/": [
   "3568015a8ed7",
   "2026-12-11"
+ ],
+ "carrera/san-silvestre-pradejon/": [
+  "566fc6d7d2da",
+  "2026-12-24"
  ],
  "carrera/san-silvestre-praviana/": [
   "7e6d434138b1",
@@ -5700,8 +5624,8 @@
   "2026-11-30"
  ],
  "carrera/sant-silvestre-cncatalunya-barcelona/": [
-  "b90a88c5c87c",
-  "2026-12-21"
+  "1209ae4aa272",
+  "2026-12-24"
  ],
  "carrera/sant-silvestre-de-bellver-prats/": [
   "69fb0e3b9a7f",
@@ -5804,8 +5728,8 @@
   "2026-11-02"
  ],
  "carrera/sierra-blanca-trail-marbella/": [
-  "34995ff094b8",
-  "2026-12-21"
+  "88a7019296eb",
+  "2026-12-24"
  ],
  "carrera/sierra-cazorla-trails-quesada/": [
   "6a99dd71649e",
@@ -5820,8 +5744,8 @@
   "2026-11-10"
  ],
  "carrera/sismica-race-sant-andreu-de-la-barca/": [
-  "a28b71dd94f1",
-  "2026-12-21"
+  "a5e523f2717b",
+  "2026-12-24"
  ],
  "carrera/sitges-rock-trail/": [
   "45e3fd7b7f44",
@@ -5850,10 +5774,6 @@
  "carrera/soxoguti-erronka-artziniega/": [
   "237cd31c7e59",
   "2026-10-24"
- ],
- "carrera/spring-run-playa-de-la-americas/": [
-  "74e68bffd0f8",
-  "2026-12-22"
  ],
  "carrera/sprint-trail-eco-marcha-colegio-santa-ana-sr-alcoy/": [
   "36ec87840dab",
@@ -5893,10 +5813,6 @@
  ],
  "carrera/subida-al-pilarico-christmas-antas/": [
   "492f01121cff",
-  "2026-12-22"
- ],
- "carrera/subida-al-santuario-de-rodanas-epila/": [
-  "24c168bc0ba0",
   "2026-12-22"
  ],
  "carrera/subida-pedestre-al-conjuro-motril-2026-12-20/": [
@@ -6055,9 +5971,9 @@
   "e1ec819eb294",
   "2026-10-26"
  ],
- "carrera/trail-de-balconete-memorial-juan-ramos-pazos-irueste/": [
-  "a556c384a35f",
-  "2026-12-22"
+ "carrera/trail-de-balconete-memorial-juan-ramos-pazos/": [
+  "d6fcee27c7ac",
+  "2026-12-24"
  ],
  "carrera/trail-de-calar-de-la-santa-moratalla/": [
   "1af0fd6381c3",
@@ -6068,8 +5984,8 @@
   "2026-11-15"
  ],
  "carrera/trail-de-cela-bueu/": [
-  "1038818b181f",
-  "2026-12-06"
+  "7094ad86969e",
+  "2026-12-24"
  ],
  "carrera/trail-de-llerena/": [
   "854d7862962e",
@@ -6175,13 +6091,9 @@
   "ad6b7ebc5b46",
   "2026-11-23"
  ],
- "carrera/trail-gegants-cabuts-de-la-font-de-la-figuera-fuente-la-higuera/": [
-  "f719d838cd0d",
-  "2026-12-22"
- ],
  "carrera/trail-gijon/": [
-  "61370d388e4a",
-  "2026-12-21"
+  "bbf66892da2d",
+  "2026-12-24"
  ],
  "carrera/trail-guerrera-valentina-jerez-de-la-frontera/": [
   "e6a671642f2b",
@@ -6195,10 +6107,6 @@
   "a36c917f6b26",
   "2026-12-13"
  ],
- "carrera/trail-la-cebrera-el-barraco/": [
-  "1d58404efc51",
-  "2026-12-22"
- ],
  "carrera/trail-la-foguera-canals/": [
   "a7f1cc0e9c13",
   "2026-12-12"
@@ -6210,10 +6118,6 @@
  "carrera/trail-la-vall-bellcaire-d-emporda/": [
   "27b015916d42",
   "2026-10-24"
- ],
- "carrera/trail-las-3-cuevas-setenil-de-las-bodegas/": [
-  "a25dded56bc4",
-  "2026-12-22"
  ],
  "carrera/trail-las-antenas-arroyo-de-san-servan/": [
   "29eaeeede773",
@@ -6264,16 +6168,16 @@
   "2026-12-03"
  ],
  "carrera/trail-montes-de-malaga/": [
-  "058671a0ff26",
-  "2026-12-20"
+  "6d9b1fc1d36d",
+  "2026-12-24"
+ ],
+ "carrera/trail-munique-cross-tinajo/": [
+  "6f916594f6bd",
+  "2026-12-24"
  ],
  "carrera/trail-muntanya-de-vallada/": [
   "c504409ecd2d",
   "2026-10-24"
- ],
- "carrera/trail-natura-rivas-vaciamadrid/": [
-  "069ab949773c",
-  "2026-12-22"
  ],
  "carrera/trail-navarres-los-chorradores/": [
   "e6c3233eeda6",
@@ -6383,10 +6287,6 @@
   "196d88a61642",
   "2026-10-24"
  ],
- "carrera/trail-sierra-de-maria-andres-la-parra/": [
-  "a294581932bc",
-  "2026-12-22"
- ],
  "carrera/trail-sierra-partara-ainsa/": [
   "b25787fa2e39",
   "2026-12-22"
@@ -6398,6 +6298,10 @@
  "carrera/trail-solidario-contra-duchenne-y-becker-almeria/": [
   "7fd45ccefbf1",
   "2026-12-07"
+ ],
+ "carrera/trail-terras-de-buron-a-fonsagrada/": [
+  "898a9da55696",
+  "2026-12-24"
  ],
  "carrera/trail-terras-de-buron-fonsagrada/": [
   "cbc79a388e76",
@@ -6518,6 +6422,10 @@
  "carrera/ultrahelike-elche/": [
   "e8386965a11a",
   "2026-12-20"
+ ],
+ "carrera/ultramediterrania-max-50k-turballos-alcoi/": [
+  "75f39330aee8",
+  "2026-12-24"
  ],
  "carrera/ultramediterrania-pro-160k-alcoi/": [
   "7a65c12c1652",
