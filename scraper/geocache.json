@@ -3,6 +3,10 @@
     "lat": 43.34546,
     "lng": -8.41385
   },
+  "A Fonsagrada|Lugo": {
+    "lat": 43.14741,
+    "lng": -7.06044
+  },
   "Aguas Nuevas|Albacete": {
     "lat": 38.92023,
     "lng": -1.9197
@@ -376,6 +380,7 @@
     "lat": 38.96759,
     "lng": -0.18034
   },
+  "Gorga-Alcoi|Alicante": null,
   "Granada|Granada": {
     "lat": 37.1735,
     "lng": -3.59953
@@ -945,6 +950,10 @@
   "Tous|Valencia": {
     "lat": 39.13975,
     "lng": -0.58818
+  },
+  "Turballos-Alcoi|Alicante": {
+    "lat": 38.80522,
+    "lng": -0.44123
   },
   "Turleque|Toledo": {
     "lat": 39.60115,
