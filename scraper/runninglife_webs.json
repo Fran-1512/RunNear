@@ -883,6 +883,10 @@
   "consultado": "2026-12-14",
   "url": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566194"
  },
+ "rl-backyard-ultra-vall-llobrega": {
+  "consultado": "2026-12-25",
+  "url": "https://senglanots.club/backyard/"
+ },
  "rl-badajoz-race-calamonte": {
   "consultado": "2026-10-11",
   "url": "https://www.chipserena.es/web-evento/13941-badajoz-race-hybrid-calamonte"
@@ -1780,7 +1784,7 @@
   "url": "https://sanestebandegormaz.org/actividades/carrera-de-reyes-2027"
  },
  "rl-carrera-de-reyes-trasmulas": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://www.dorsalchip.es/carrera/2027/1/3/I_Carrera_de_Reyes.aspx"
  },
  "rl-carrera-de-sant-silvestre-ciutat-de-castello": {
@@ -4504,7 +4508,7 @@
   "url": "https://www.runatica.com/event/cursa-nadal-colldejou-2026"
  },
  "rl-cursa-de-nadalt": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://cursadenadalt.com/"
  },
  "rl-cursa-de-nou-barris": {
@@ -5108,7 +5112,7 @@
   "url": "https://inscripciones.tecnocrono.com/inscripcion/iv-cxm-el-ronquillo/"
  },
  "rl-cxm-el-saliente": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://montureventos.com/eventos/iv-cxm-en-edad-escolar-y-ii-cxm-el-saliente/"
  },
  "rl-cxm-el-vergel-berchules-alcutar": {
@@ -5144,8 +5148,8 @@
   "url": "https://inscripciones.tecnocrono.com/inscripcion/ix-cxm-los-molinos-del-ciudadeja/"
  },
  "rl-cxm-mancor-xtrem-mancor-xtrem-xs": {
-  "consultado": "2026-11-24",
-  "url": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7644062"
+  "consultado": "2026-12-25",
+  "url": "https://cxmmancorextreme.com/"
  },
  "rl-cxm-miranda-empresas": {
   "consultado": "2026-10-11",
@@ -5216,7 +5220,7 @@
   "url": "https://www.global-tempo.com/carreras.php?id=3329"
  },
  "rl-cxm-vertical-el-saliente": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://montureventos.com/eventos/iii-cxm-vertical-el-saliente/"
  },
  "rl-cxm-villa-de-felix": {
@@ -5462,6 +5466,10 @@
  "rl-el-derbi-de-las-aficiones": {
   "consultado": "2026-10-11",
   "url": "https://www.derbidelasaficiones.com/"
+ },
+ "rl-el-desafio-de-helios": {
+  "consultado": "2026-12-25",
+  "url": "https://desafiohelios.com/laprueba/"
  },
  "rl-el-privilegio-100-millas": {
   "consultado": "2026-12-06",
@@ -6887,6 +6895,10 @@
   "consultado": "2026-10-16",
   "url": "https://www.zaragozamaraton.com/"
  },
+ "rl-maraton-del-meridiano": {
+  "consultado": "2026-12-25",
+  "url": "https://www.maratondelmeridiano.com/"
+ },
  "rl-maraton-internacional-elche-alicante": {
   "consultado": "2026-12-12",
   "url": "https://maratonelchealicante.com/"
@@ -7420,7 +7432,7 @@
   "url": "https://www.valenciaciudaddelrunning.com/medio/medio-maraton/"
  },
  "rl-medio-maraton-vega-del-guadalquivir": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://inscripciones.croniussport.es/inscripcion/i-medio-maraton-vega-del-guadalquivir/"
  },
  "rl-medio-maraton-vigbay": {
@@ -7918,6 +7930,10 @@
  "rl-oncodines-trail": {
   "consultado": "2026-11-27",
   "url": "https://www.oncodinestrail.cat/"
+ },
+ "rl-oncoultra-girones": {
+  "consultado": "2026-12-25",
+  "url": "https://oncolligagirona.cat/oncos/oncoultra.html"
  },
  "rl-onddo-lasterketa": {
   "consultado": "2026-10-11",
@@ -8524,8 +8540,8 @@
   "url": "https://www.cruzandolameta.es/pruebas/vi-san-silvestrail-villa-de-fines/"
  },
  "rl-san-silvestre-a-coruna": {
-  "consultado": "2026-11-24",
-  "url": "https://sansilvestrecoruna.com/"
+  "consultado": "2026-12-25",
+  "url": "https://sansilvestrecoruna.com/gl/web/evento/detalle/"
  },
  "rl-san-silvestre-a-rocafort": {
   "consultado": "2026-12-21",
@@ -8660,7 +8676,7 @@
   "url": "https://inscripciones.cronorunner.com/evento/i-san-silvestre-benifaio-2026"
  },
  "rl-san-silvestre-berciana": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://www.deporticket.com/web-evento/14283-san-silvestre-berciana-2026"
  },
  "rl-san-silvestre-betanceira": {
@@ -8688,7 +8704,7 @@
   "url": "https://www.timingsys.com/event/807"
  },
  "rl-san-silvestre-candelaria": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://inscripciones.chronotrackcanarias.com/inscripcion/xiii-san-silvestre-candelaria/"
  },
  "rl-san-silvestre-caparroso": {
@@ -9124,12 +9140,12 @@
   "url": "https://web.rockthesport.com/es/event/48-san-silvestre-galapagar"
  },
  "rl-san-silvestre-garachico": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://inscripciones.chronotrackcanarias.com/inscripcion/xiv-san-silvestre-garachiquense-2026/"
  },
  "rl-san-silvestre-gijon": {
-  "consultado": "2026-11-24",
-  "url": "https://www.321go.es/Carrera/Detail/597-57totalenergiessansilvestregijn2026"
+  "consultado": "2026-12-25",
+  "url": "https://www.sansilvestregijon.es/"
  },
  "rl-san-silvestre-gilet": {
   "consultado": "2026-11-22",
@@ -9392,7 +9408,7 @@
   "url": "https://www.sgpontevedra.com/sansilvestre/"
  },
  "rl-san-silvestre-popular-ceheginera": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://www.alcanzatumeta.es/san-silvestre-popular-ceheginera"
  },
  "rl-san-silvestre-popular-ciudad-de-leon": {
@@ -9404,7 +9420,7 @@
   "url": "https://www.deporticket.com/web-evento/14288-12a-san-silvestre-popular-de-larrabasterra"
  },
  "rl-san-silvestre-popular-real-sitio-de-san-ildefonso": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8926"
  },
  "rl-san-silvestre-pradejon": {
@@ -9812,7 +9828,7 @@
   "url": "https://inscripciones.cronorunner.com/evento/vi-sant-silvestre-ciutat-de-xirivella"
  },
  "rl-sant-silvestre-ciutat-dinca": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566174"
  },
  "rl-sant-silvestre-cncatalunya-barcelona": {
@@ -9860,7 +9876,7 @@
   "url": "https://www.aeekke.com/inscripcions/formulario/plusfresc-sant-silvestre-lleida-2026-531"
  },
  "rl-sant-silvestre-de-manlleu": {
-  "consultado": "2026-11-24",
+  "consultado": "2026-12-25",
   "url": "https://www.olimpicmanlleu.cat/st-silvestre-manlleuenca/"
  },
  "rl-sant-silvestre-de-montserrat": {
@@ -10644,8 +10660,8 @@
   "url": "https://traildelsenglar.com/llavaneres/"
  },
  "rl-trail-del-serrucho": {
-  "consultado": "2026-11-24",
-  "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/trail-del-serrucho-14/"
+  "consultado": "2026-12-25",
+  "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/trail-del-serrucho-15/"
  },
  "rl-trail-del-tamburiello": {
   "consultado": "2026-11-11",
@@ -11411,6 +11427,10 @@
   "consultado": "2026-10-21",
   "url": "https://www.deporticket.com/web-evento/14100-xlii-trofeo-diputacion-de-caceres-de-campo-a-traves"
  },
+ "rl-trofeo-internacional-murcia-costa-calida-de-orientacion": {
+  "consultado": "2026-12-25",
+  "url": "https://costacalidaopie.com/"
+ },
  "rl-trofeo-jose-cano": {
   "consultado": "2026-11-21",
   "url": "https://web.rockthesport.com/es/event/xlvi-trofeo-jose-cano"
@@ -11830,6 +11850,10 @@
  "rl-we-run-uma": {
   "consultado": "2026-11-03",
   "url": "https://web.faalive.com/ch/2026/14597/"
+ },
+ "rl-wild-trail-salou": {
+  "consultado": "2026-12-25",
+  "url": "https://www.cecostadauradatrail.com/wild-trail-salou"
  },
  "rl-wildcross-almeria": {
   "consultado": "2026-12-03",

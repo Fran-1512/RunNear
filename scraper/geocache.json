@@ -111,6 +111,10 @@
     "lat": 43.17669,
     "lng": -2.93454
   },
+  "Ayna|Albacete": {
+    "lat": 38.55328,
+    "lng": -2.07151
+  },
   "Azkoitia|Gipuzkoa": {
     "lat": 43.17816,
     "lng": -2.3115
@@ -347,7 +351,15 @@
     "lat": 40.1439,
     "lng": -3.92029
   },
+  "Elche de la Sierra|Albacete": {
+    "lat": 38.44836,
+    "lng": -2.049
+  },
   "Elda|Barcelona": null,
+  "Escalonilla|Toledo": {
+    "lat": 39.92498,
+    "lng": -4.34892
+  },
   "Eslida|Castellón": {
     "lat": 39.87943,
     "lng": -0.30793
@@ -721,6 +733,10 @@
     "lat": 39.27991,
     "lng": -1.71843
   },
+  "Nerpio|Albacete": {
+    "lat": 38.14825,
+    "lng": -2.30143
+  },
   "Noblejas|Toledo": {
     "lat": 39.98032,
     "lng": -3.44039
@@ -1022,6 +1038,10 @@
   "Villarta de San Juan|Ciudad Real": {
     "lat": 39.2384,
     "lng": -3.42352
+  },
+  "Villaseca de la Sagra|Toledo": {
+    "lat": 39.96576,
+    "lng": -3.86458
   },
   "Villaseca|Toledo": {
     "lat": 40.07006,
