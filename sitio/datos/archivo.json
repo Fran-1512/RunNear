@@ -7073,6 +7073,29 @@
   },
   "url_oficial": "https://www.timingsys.com/event/809"
  },
+ "carrera/carrera-de-navidad-laredo/": {
+  "comunidad": "Cantabria",
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-de-navidad-laredo",
+  "municipio": "Laredo",
+  "nombre": "Carrera de Navidad - Laredo",
+  "precio_desde": 5.0,
+  "provincia": "Cantabria",
+  "resultados_web": "https://uno.es/clasificaciones",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.40963,
+   "lng": -3.42838
+  },
+  "url_oficial": "https://uno.es/carreras/carrera-de-navidad-laredo-2026"
+ },
  "carrera/carrera-de-navidad-memorial-antonio-jimenez-avila/": {
   "comunidad": "Castilla y León",
   "distancia_km": 5.0,
@@ -7120,6 +7143,31 @@
    "lng": -4.76657
   },
   "url_oficial": "https://www.corredorespopulares.es/inscripcion/puente_genil_navidad/index.php"
+ },
+ "carrera/carrera-de-navidad-san-gregorio-calera-y-chozas/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.3,
+  "distancias_km": [
+   5.3
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-ab451048",
+  "municipio": "Calera y Chozas",
+  "nombre": "VIII Carrera de Navidad San Gregorio",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.88146,
+   "lng": -4.97862
+  },
+  "url_oficial": "https://inscripciones.runrunsports.com/eventos/viii-carrera-de-navidad-san-gregorio"
  },
  "carrera/carrera-de-navidad-santa-cruz-sevilla/": {
   "comunidad": "Andalucía",
@@ -7406,6 +7454,38 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xx-carrera-centenaro-brihuega"
  },
+ "carrera/carrera-del-cochinillo-miguel-esteban/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-c66b39f2",
+  "municipio": "Miguel Esteban",
+  "nombre": "VII Carrera del Cochinillo – Miguel Esteban 2026",
+  "provincia": "Toledo",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://crono3.es/files/RESULTADOS/COCHINILLO26.pdf"
+   }
+  ],
+  "resultados_web": "https://crono3.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.52605,
+   "lng": -3.07619
+  },
+  "url_oficial": "https://crono3.es/evento/vii-carrera-del-cochinillo-miguel-esteban-2026/"
+ },
  "carrera/carrera-del-desierto-de-tabernas/": {
   "comunidad": "Andalucía",
   "distancia_km": 10.0,
@@ -7465,6 +7545,31 @@
    "lng": -5.60445
   },
   "url_oficial": "https://gesconchip.es/prueba/informacion/xvii-carrera-del-estrecho"
+ },
+ "carrera/carrera-del-mazapan-polan/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-ab1a1131",
+  "municipio": "Polán",
+  "nombre": "XXII Carrera del Mazapán",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.78886,
+   "lng": -4.16671
+  },
+  "url_oficial": "https://inscripciones.runrunsports.com/eventos/xxii-carrera-del-mazapan"
  },
  "carrera/carrera-del-pavo-benalmadena/": {
   "comunidad": "Andalucía",
@@ -8106,6 +8211,32 @@
    "lng": -3.61545
   },
   "url_oficial": "https://youevent.es/sport/Tabla_FichaEventoDeportivo.asp?id_competicion=8986"
+ },
+ "carrera/carrera-legua-castellana-de-alcabon/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.65,
+  "distancias_km": [
+   3.1,
+   5.65
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-9891b7c1",
+  "municipio": "Alcabón",
+  "nombre": "Carrera Legua Castellana de Alcabón 2026",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.00378,
+   "lng": -4.3688
+  },
+  "url_oficial": "https://sportmaniacs.com/es/races/carrera-ldquolegua-castellana-de-alcabn-2026rdquo"
  },
  "carrera/carrera-marcha-rosa-de-amuma-ciudad-real/": {
   "comunidad": "Castilla-La Mancha",
@@ -10084,6 +10215,33 @@
    "lng": -6.01631
   },
   "url_oficial": "https://www.deporticket.com/web-evento/14254-carrera-popular-de-navidad-2026"
+ },
+ "carrera/carrera-popular-de-nochebuena-gijon/": {
+  "comunidad": "Asturias",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-carrera-popular-de-nochebuena",
+  "municipio": "Gijón",
+  "nombre": "Carrera Popular de Nochebuena - Gijón",
+  "precio_desde": 8.0,
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.5322,
+   "lng": -5.66112
+  },
+  "url_oficial": "https://www.321go.es/Carrera/Detail/604-39carrerapopulardenochebuenaporfundacingijnrural"
  },
  "carrera/carrera-popular-de-olivares/": {
   "comunidad": "Andalucía",
@@ -12628,6 +12786,32 @@
   },
   "url_oficial": "https://carreradelos1000pasos.es/"
  },
+ "carrera/carrera-popular-yepes-navirun/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   3.0,
+   6.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-3230b15e",
+  "municipio": "Yepes",
+  "nombre": "Carrera Popular VII Yepes Navirun",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.91774,
+   "lng": -3.6763
+  },
+  "url_oficial": "https://sportmaniacs.com/es/races/carrera-popular-ldquovii-yepes-navirunrdquo"
+ },
  "carrera/carrera-por-el-uso-prudente-de-los-antibioticos-y-bum-murcia/": {
   "comunidad": "Región de Murcia",
   "distancia_km": 5.0,
@@ -13665,6 +13849,31 @@
    "lng": -3.63455
   },
   "url_oficial": "https://www.global-tempo.com/carreras.php?id=3327"
+ },
+ "carrera/carrera-solidaria-de-navidad-villanueva-de-la-serena/": {
+  "comunidad": "Extremadura",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-solidaria-de-navidad-villanueva-de-la-serena",
+  "municipio": "Villanueva de la Serena",
+  "nombre": "Carrera Solidaria de Navidad Villanueva de la Serena",
+  "provincia": "Badajoz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.97358,
+   "lng": -5.79973
+  },
+  "url_oficial": "https://www.chipserena.es/web-evento/14300-xv-carrera-solidaria-de-navidad-villanueva-de-la-serena"
  },
  "carrera/carrera-solidaria-desafio-ela-tarifa/": {
   "comunidad": "Andalucía",
@@ -17741,6 +17950,29 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/cross-nacional-aniversario-alcala-patrimonio-mundial"
  },
+ "carrera/cross-beach-hondartzako-krosa-san-sebastian/": {
+  "comunidad": "País Vasco",
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-cross-beach-hondartzako-krosa",
+  "municipio": "San Sebastián",
+  "nombre": "Cross-Beach Hondartzako Krosa",
+  "precio_desde": 6.0,
+  "provincia": "Gipuzkoa",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.31833,
+   "lng": -1.98123
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/45-cross-beach-hondartzako-krosa"
+ },
  "carrera/cross-can-mercader-cornella-de-llobregat/": {
   "comunidad": "Cataluña",
   "distancia_km": 9.0,
@@ -18134,6 +18366,33 @@
   },
   "url_oficial": "https://www.crossdelaartilleria.com/"
  },
+ "carrera/cross-de-la-ballena-oteiza/": {
+  "comunidad": "Navarra",
+  "distancia_km": 12.0,
+  "distancias_km": [
+   12.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:00",
+  "id": "rl-cross-de-la-ballena",
+  "municipio": "Oteiza",
+  "nombre": "Cross de la Ballena",
+  "precio_desde": 18.0,
+  "provincia": "Navarra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.61888,
+   "lng": -1.95269
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/xi-cross-de-la-ballena"
+ },
  "carrera/cross-de-la-castana-sejas-de-aliste/": {
   "comunidad": "Castilla y León",
   "distancia_km": 8.0,
@@ -18407,6 +18666,10 @@
   "resultados": [
    {
     "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=604"
+   },
+   {
+    "texto": "Resultados",
     "url": "https://www.321go.es/Carrera/Results?idCarrera=583"
    },
    {
@@ -18416,10 +18679,6 @@
    {
     "texto": "Resultados",
     "url": "https://www.321go.es/Carrera/Results?idCarrera=601"
-   },
-   {
-    "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=613"
    }
   ],
   "tipo": "popular",
@@ -27854,6 +28113,32 @@
   },
   "url_oficial": "https://inscripcion.kirolprobak.com/inscripcion/xlii-iurreta-hiri-proba-urbana-iurreta-10k/"
  },
+ "carrera/jarama-maria-de-villota-san-sebastian-de-los-reyes/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-jarama-maria-de-villota",
+  "municipio": "San Sebastián de los Reyes",
+  "nombre": "Jarama María de Villota",
+  "provincia": "Madrid",
+  "resultados_web": "https://jaramamariadevillota.com/clasificaciones/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.55897,
+   "lng": -3.6262
+  },
+  "url_oficial": "https://jaramamariadevillota.com/"
+ },
  "carrera/jean-bouin-barcelona/": {
   "comunidad": "Cataluña",
   "distancia_km": 10.0,
@@ -29107,6 +29392,33 @@
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14403/"
  },
+ "carrera/legua-de-perales-de-tajuna/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-legua-de-perales-de-tajuna",
+  "municipio": "Perales de Tajuña",
+  "nombre": "Legua de Perales de Tajuña",
+  "precio_desde": 12.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.23241,
+   "lng": -3.35149
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/xvi-legua-de-perales-de-tajuna"
+ },
  "carrera/legua-huertana-de-puente-tocinos/": {
   "comunidad": "Región de Murcia",
   "distancia_km": 6.0,
@@ -29163,6 +29475,33 @@
    "lng": -4.11117
   },
   "url_oficial": "https://carreras.dxtchiprun.es/carrera/legua-los-patos-2026"
+ },
+ "carrera/legua-navidena-de-camarma-camarma-de-esteruelas/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:45",
+  "id": "rl-legua-navidena-de-camarma",
+  "municipio": "Camarma de Esteruelas",
+  "nombre": "Legua Navideña de Camarma",
+  "precio_desde": 12.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.54741,
+   "lng": -3.37669
+  },
+  "url_oficial": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-navidena-de-camarma-2026/"
  },
  "carrera/legua-nocturna-productos-jesus-villa-de-daganzo-daganzo-de-arriba/": {
   "comunidad": "Comunidad de Madrid",
@@ -31283,11 +31622,11 @@
   "resultados": [
    {
     "texto": "WhatsApp",
-    "url": "https://wa.me/?text=XXXVII%20Media%20Marat%C3%B3n%20Ciudad%20de%20Cieza%20y%20XVII%2011.3K%20Solidarios%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxxxvii-media-maraton-ciudad-de-cieza-y-xvii-11-3k-solidarios-2026"
+    "url": "https://wa.me/?text=XXXVII%20Media%20Marat%C3%B3n%20Ciudad%20de%20Cieza%20y%20XVII%2011.3K%20Solidarios%202026%20%C2%B7%20resultados%20y%20fotos%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxxxvii-media-maraton-ciudad-de-cieza-y-xvii-11-3k-solidarios-2026"
    },
    {
-    "texto": "Reglamento ↗",
-    "url": "https://alcanzatumeta.es/uploads/Reglamento/255f9a242ca125c99dbf83a99182ca17.pdf"
+    "texto": "Fotos en Google Drive ↗",
+    "url": "https://drive.google.com/drive/folders/1PleEZhuW1jMVF5R2D46B6-eRHuQqljVP"
    },
    {
     "texto": "Equipos",
@@ -36375,6 +36714,32 @@
    "lng": -1.00004
   },
   "url_oficial": "https://www.babelsport.com/evento/zeneta-2026/Reglamento/"
+ },
+ "carrera/reto-24d-24k-almeria/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 24.0,
+  "distancias_km": [
+   24.0
+  ],
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-reto-24d-x-24k-almeria",
+  "municipio": "Almería",
+  "nombre": "Reto 24D x 24K - Almería",
+  "provincia": "Almería",
+  "resultados_web": "https://www.todofondo.net/resultados/finalizadas/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.83405,
+   "lng": -2.46371
+  },
+  "url_oficial": "https://www.todofondo.net/prueba/ver/carrera-reto-24d-x-24k---721/"
  },
  "carrera/road-navalcarnero-25/": {
   "comunidad": "Comunidad de Madrid",
@@ -44557,6 +44922,28 @@
    "lng": 0.5849
   },
   "url_oficial": "https://lomakot.cat/cartell-2/"
+ },
+ "carrera/volta-nadal-vinaros/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-24",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "19:00",
+  "id": "rl-volta-nadal-vinaros",
+  "municipio": "Vinaròs",
+  "nombre": "Volta Nadal Vinaròs",
+  "provincia": "Castellón",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.46799,
+   "lng": 0.47473
+  },
+  "url_oficial": "https://www.hj-crono.es/eventos/volta-a-peu-de-nadal-ciutat-de-vinaros-2026"
  },
  "carrera/vuelta-al-santuario-virgen-de-la-esperanza-y-ruta-senderista-calasparra/": {
   "comunidad": "Región de Murcia",
