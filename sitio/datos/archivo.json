@@ -8833,6 +8833,10 @@
   "resultados": [
    {
     "texto": "Resultados",
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=604"
+   },
+   {
+    "texto": "Resultados",
     "url": "https://www.321go.es/Carrera/Results?idCarrera=583"
    },
    {
@@ -8842,10 +8846,6 @@
    {
     "texto": "Resultados",
     "url": "https://www.321go.es/Carrera/Results?idCarrera=601"
-   },
-   {
-    "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=613"
    }
   ],
   "tipo": "popular",
@@ -29496,6 +29496,12 @@
   "nombre": "Legua Navideña de Camarma",
   "precio_desde": 12.0,
   "provincia": "Madrid",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripcionesdeportivas.timinglap.com/inscripcion/xix-legua-navidena-de-camarma-2026/clasificaciones/"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 40.54741,
@@ -35117,6 +35123,31 @@
   },
   "url_oficial": "https://inscripciones.empa-t.com/inscripcion/4a-nocturna-de-la-triasica-2026/"
  },
+ "carrera/nocturna-de-nadal-ferse-pontevedra/": {
+  "comunidad": "Galicia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-25",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-nocturna-de-nadal-ferse",
+  "municipio": "Pontevedra",
+  "nombre": "Nocturna de Nadal Ferse",
+  "provincia": "Pontevedra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.42988,
+   "lng": -8.64462
+  },
+  "url_oficial": "https://www.deporticket.com/web-evento/14211-xvii-nocturna-de-nadal-ferse-2026"
+ },
  "carrera/nocturna-el-rosario-la-esperanza/": {
   "comunidad": "Canarias",
   "distancia_km": 6.0,
@@ -36232,6 +36263,27 @@
    "lng": -5.54204
   },
   "url_oficial": "https://web.rockthesport.com/es/event/puerto-serrano-en-marcha-contra-el-cancer"
+ },
+ "carrera/pujada-a-la-mola-per-nadal-matadepera/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-25",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-pujada-a-la-mola-per-nadal",
+  "municipio": "Matadepera",
+  "nombre": "Pujada a la Mola per Nadal",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.61442,
+   "lng": 2.01106
+  },
+  "url_oficial": "https://www.inscripcions.cat/pujadalamola2026/"
  },
  "carrera/pujada-a-la-mola-pilar-de-la-mola/": {
   "comunidad": "Baleares",
@@ -38583,6 +38635,7 @@
   "municipio": "La Pobla de Vallbona",
   "nombre": "Sant Silvestre la Pobla de Vallbona",
   "provincia": "Valencia",
+  "resultados_web": "https://sportmaniacs.com/en/results",
   "tipo": "popular",
   "ubicacion": {
    "lat": 39.5963,
@@ -39754,6 +39807,27 @@
    "lng": -2.07509
   },
   "url_oficial": "https://web.rockthesport.com/es/event/tolosako-xxxviii-herri-krosa"
+ },
+ "carrera/torrotrotada-lerida/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-25",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-torrotrotada",
+  "municipio": "Lérida",
+  "nombre": "Torrotrotada",
+  "provincia": "Lleida",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.61772,
+   "lng": 0.62002
+  },
+  "url_oficial": "https://www.iter5.cat/inscripcions/formCursa.php?id=2168"
  },
  "carrera/trail-alajero/": {
   "comunidad": "Canarias",
