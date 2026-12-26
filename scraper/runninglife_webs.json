@@ -1884,8 +1884,8 @@
   "url": "https://www.lineadesalida.net/carreras/ii-carrera-familiar-animal-el-campo-en-marcha"
  },
  "rl-carrera-fin-de-ano-la-pola-siero": {
-  "consultado": "2026-11-25",
-  "url": "https://event.addon-sport.com/es/carrera-fin-de-ano-la-pola-siero-2026"
+  "consultado": "2026-12-26",
+  "url": "https://www.ayto-siero.es/carrera-fin-de-ano-2026/"
  },
  "rl-carrera-fran-castillo-villanueva-del-ariscal": {
   "consultado": "2026-11-23",
@@ -2824,8 +2824,8 @@
   "url": "https://inscripciones.cronorunner.com/evento/sant-roquense-2027"
  },
  "rl-carrera-sariegu-de-anu-nuevu": {
-  "consultado": "2026-11-25",
-  "url": "https://inscripciones.cronoempate.com/es/evento/carrera-sariegu-anu-nuevu"
+  "consultado": "2026-12-26",
+  "url": "https://web.rockthesport.com/es/event/carrera-sariegu-anu-nuevu"
  },
  "rl-carrera-solidaria-5k-aralba-kilometros-de-libertad": {
   "consultado": "2026-10-11",
@@ -3479,6 +3479,10 @@
   "consultado": "2026-12-20",
   "url": "https://web.rockthesport.com/es/event/corre-por-una-causa-bilbao-2027"
  },
+ "rl-corre-por-una-causa-leon": {
+  "consultado": "2026-12-26",
+  "url": "https://correporunacausa.org/"
+ },
  "rl-corre-por-una-causa-madrid": {
   "consultado": "2026-12-20",
   "url": "https://web.rockthesport.com/es/event/corre-por-una-causa-madrid-2027"
@@ -4060,12 +4064,12 @@
   "url": "https://aldapeta.edu.es/olimpiadamarianista46/carrera"
  },
  "rl-cross-popular-de-reyes-de-tordesillas": {
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-26",
   "url": "https://inscripciones.runvasport.es/inscripcion/xxvi-cross-popular-de-reyes-de-tordesillas/"
  },
  "rl-cross-popular-de-san-anton": {
-  "consultado": "2026-11-25",
-  "url": "https://inscripciones.runvasport.es/inscripcion/xxxii-cross-popular-de-san-anton/"
+  "consultado": "2026-12-26",
+  "url": "https://www.trotapinares.com/xxxii-cross-de-san-anton-en-valladolid/"
  },
  "rl-cross-popular-de-sariegos": {
   "consultado": "2026-10-22",
@@ -4435,6 +4439,10 @@
   "consultado": "2026-10-11",
   "url": "https://cursaempresessafor.com/"
  },
+ "rl-cursa-de-les-fonts": {
+  "consultado": "2026-12-26",
+  "url": "https://www.ccex.cat/cursa-de-les-fonts/informacio-general/"
+ },
  "rl-cursa-de-lesquiador": {
   "consultado": "2026-11-10",
   "url": "https://www.uecanoia.cat/cursa-esquiador/"
@@ -4550,6 +4558,10 @@
  "rl-cursa-de-sant-galderic": {
   "consultado": "2026-10-11",
   "url": "https://cursasantgalderic.blogspot.com/"
+ },
+ "rl-cursa-de-sant-valenti-3k": {
+  "consultado": "2026-12-26",
+  "url": "https://cursalescabanyes.wordpress.com/"
  },
  "rl-cursa-de-sant-vicenc": {
   "consultado": "2026-11-29",
@@ -5708,7 +5720,7 @@
   "url": "https://elssitges.com/atletismo/festival-ultrafondo-gran-premio-ciutat-de-burjassot/"
  },
  "rl-fita-973": {
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-26",
   "url": "https://www.fita973.cat/"
  },
  "rl-florarun": {
@@ -7308,7 +7320,7 @@
   "url": "https://mmp.atletaspopularesdeplasencia.com/?p=2045"
  },
  "rl-media-maraton-popular-medina-del-campo": {
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-26",
   "url": "https://inscripciones.runvasport.es/inscripcion/xlii-media-maraton-popular-medina-del-campo-y-10000-m-villa-de-las-ferias/"
  },
  "rl-media-maraton-reserva-de-la-biosfera-de-monfrague": {
@@ -8580,7 +8592,7 @@
   "url": "https://sansilvestreazuqueca.es/"
  },
  "rl-san-silvestre-aldeana": {
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-26",
   "url": "https://paralelo28laaldea.com/sansilvestre/"
  },
  "rl-san-silvestre-algetena": {
@@ -10352,7 +10364,7 @@
   "url": "https://inscripciones.cronorunner.com/evento/xxii-trail-3-pics-les-rodanes"
  },
  "rl-trail-adventure-muinos-do-folon": {
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-26",
   "url": "https://www.traildofolon.com/"
  },
  "rl-trail-afuegal-pitu": {
@@ -10692,7 +10704,7 @@
   "url": "https://www.chipserena.es/web-evento/13358-i-trail-desfiladero-del-ruecas"
  },
  "rl-trail-do-aloia": {
-  "consultado": "2026-11-25",
+  "consultado": "2026-12-26",
   "url": "https://www.traildoaloia.com/"
  },
  "rl-trail-do-nocedo": {
