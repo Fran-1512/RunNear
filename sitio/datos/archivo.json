@@ -2818,6 +2818,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/aramotz-mendi-lasterketa-2026"
  },
+ "carrera/arantzazuko-sansilbestrail-yurre/": {
+  "comunidad": "País Vasco",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:00",
+  "id": "rl-arantzazuko-sansilbestrail",
+  "municipio": "Yurre",
+  "nombre": "Arantzazuko Sansilbestrail",
+  "precio_desde": 12.0,
+  "provincia": "Bizkaia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.16435,
+   "lng": -2.77924
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/arantzazuko-sansilbestrail-2026"
+ },
  "carrera/argente-trail-race/": {
   "comunidad": "Aragón",
   "distancia_km": 21.0,
@@ -4796,6 +4823,31 @@
   },
   "url_oficial": "https://www.carreirasgalegas.com/events/i-carreira-das-empresas-santiago-de-compostela/qjyNkklK"
  },
+ "carrera/carreira-de-nadal-de-fene-san-valentin/": {
+  "comunidad": "Galicia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-concello-de-fene",
+  "municipio": "San Valentin",
+  "nombre": "Carreira de Nadal de Fene",
+  "provincia": "A Coruña",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.477,
+   "lng": -8.17293
+  },
+  "url_oficial": "https://www.carreirasgalegas.com/events/carreira-de-nadal-de-fene-2026/w95A2p9V"
+ },
  "carrera/carreira-do-nadal-de-san-cibrao-das-vinas-san-ciprian-de-vinas/": {
   "comunidad": "Galicia",
   "distancia_km": 10.0,
@@ -5372,6 +5424,31 @@
    "lng": -8.41154
   },
   "url_oficial": "https://corunacorre.com/"
+ },
+ "carrera/carreira-san-silvestre-no-corazon-de-galicia-chantada/": {
+  "comunidad": "Galicia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carreira-san-silvestre-no-corazon-de-galicia-chantada",
+  "municipio": "Chantada",
+  "nombre": "Carreira San Silvestre no Corazon de Galicia Chantada",
+  "provincia": "Lugo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.611,
+   "lng": -7.77068
+  },
+  "url_oficial": "https://ccnorte.com/evento/detalle/page/1/id/3408/iii-carreira-san-silvestre-no-corazon-de-galicia-chantada"
  },
  "carrera/carreira-solidaria-eu-movome-pola-esclerose-multiple-playa-de-samil/": {
   "comunidad": "Galicia",
@@ -6847,6 +6924,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/iv-carrera-navidad-de-alerre"
  },
+ "carrera/carrera-de-navidad-astorga/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:30",
+  "id": "rl-carrera-de-navidad-astorga",
+  "municipio": "Astorga",
+  "nombre": "Carrera de Navidad - Astorga",
+  "precio_desde": 6.0,
+  "provincia": "León",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.45493,
+   "lng": -6.05325
+  },
+  "url_oficial": "https://inscripciones.runvasport.es/inscripcion/xii-carrera-de-navidad/"
+ },
  "carrera/carrera-de-navidad-callosa-de-segura/": {
   "comunidad": "Comunidad Valenciana",
   "distancia_km": 5.0,
@@ -7122,6 +7226,32 @@
    "lng": -4.68121
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xxvi-carrera-de-navidad-memorial-antonio-jimenez"
+ },
+ "carrera/carrera-de-navidad-memorial-matias-punzon-consuegra/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   3.0,
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-42934fd3",
+  "municipio": "Consuegra",
+  "nombre": "XXIV Carrera de Navidad «Memorial Matías Punzón»",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.46092,
+   "lng": -3.60708
+  },
+  "url_oficial": "https://inscripciones.runrunsports.com/eventos/xxiv-carrera-de-navidad-memorial-matias-punzon"
  },
  "carrera/carrera-de-navidad-miguel-rios-puente-genil/": {
   "comunidad": "Andalucía",
@@ -7546,6 +7676,33 @@
   },
   "url_oficial": "https://gesconchip.es/prueba/informacion/xvii-carrera-del-estrecho"
  },
+ "carrera/carrera-del-mazapan-de-sonseca/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.5,
+  "distancias_km": [
+   5.5
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-abeb1dab",
+  "municipio": "Sonseca",
+  "nombre": "VI Carrera del Mazapan de Sonseca",
+  "precio_desde": 10.0,
+  "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.67979,
+   "lng": -3.97761
+  },
+  "url_oficial": "https://sportmaniacs.com/es/races/vi-carrera-del-mazapan-de-sonseca"
+ },
  "carrera/carrera-del-mazapan-polan/": {
   "comunidad": "Castilla-La Mancha",
   "distancia_km": 6.0,
@@ -7889,6 +8046,27 @@
    "lng": -2.00987
   },
   "url_oficial": "https://web.rockthesport.com/es/event/1791022906"
+ },
+ "carrera/carrera-fin-de-ano-la-pola-siero-pola-de-siero/": {
+  "comunidad": "Asturias",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-fin-de-ano-la-pola-siero",
+  "municipio": "Pola de Siero",
+  "nombre": "Carrera Fin de Año - La Pola Siero",
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.39152,
+   "lng": -5.66082
+  },
+  "url_oficial": "https://www.ayto-siero.es/carrera-fin-de-ano-2026/"
  },
  "carrera/carrera-fran-castillo-villanueva-del-ariscal/": {
   "comunidad": "Andalucía",
@@ -9263,6 +9441,33 @@
   },
   "url_oficial": "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2130&arg_tipo=eventos&arg_year=2026&arg_month=11"
  },
+ "carrera/carrera-popular-benefica-toral-de-los-guzmanes/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:30",
+  "id": "rl-carrera-popular-benefica-toral-de-los-guzmanes",
+  "municipio": "Toral de los Guzmanes",
+  "nombre": "Carrera Popular Benéfica Toral de los Guzmanes",
+  "precio_desde": 5.0,
+  "provincia": "León",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.24295,
+   "lng": -5.56829
+  },
+  "url_oficial": "https://inscripciones.runvasport.es/inscripcion/vii-carrera-popular-benefica-toral-de-los-guzmanes/"
+ },
  "carrera/carrera-popular-bobadilla-del-campo/": {
   "comunidad": "Castilla y León",
   "distancia_km": 8.0,
@@ -10009,6 +10214,52 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xxxvii-carrera-popular-de-la-constitucion-espanola-distrito-de-barajas"
  },
+ "carrera/carrera-popular-de-la-hoya-lorca/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:30",
+  "id": "rl-carrera-popular-de-la-hoya",
+  "municipio": "Lorca",
+  "nombre": "Carrera Popular de La Hoya",
+  "precio_desde": 5.0,
+  "provincia": "Murcia",
+  "resultados": [
+   {
+    "texto": "10K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/517c1bbfc06e3ad7e946844484a875a6.pdf"
+   },
+   {
+    "texto": "5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/7952484cbf6791e76f08e04c71ab50be.pdf"
+   },
+   {
+    "texto": "10K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/838fab0747372223a3e690feca5c2255.pdf"
+   },
+   {
+    "texto": "5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/eca67b45c74c52a28b178ecbf29e1f35.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.67359,
+   "lng": -1.69684
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/x-carrera-popular-de-la-hoya-2026"
+ },
  "carrera/carrera-popular-de-la-inmaculada-alcaldesa-perpetua-la-linea-de-la-concepcion/": {
   "comunidad": "Andalucía",
   "distancia_km": 5.0,
@@ -10215,6 +10466,33 @@
    "lng": -6.01631
   },
   "url_oficial": "https://www.deporticket.com/web-evento/14254-carrera-popular-de-navidad-2026"
+ },
+ "carrera/carrera-popular-de-navidad-villa-de-rota/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-popular-de-navidad-villa-de-rota",
+  "municipio": "Rota",
+  "nombre": "Carrera Popular de Navidad Villa de Rota",
+  "precio_desde": 5.0,
+  "provincia": "Cádiz",
+  "resultados_web": "https://gesconchip.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.62369,
+   "lng": -6.36014
+  },
+  "url_oficial": "https://gesconchip.es/prueba/informacion/xxii-carrera-popular-de-navidad-villa-de-rota"
  },
  "carrera/carrera-popular-de-nochebuena-gijon/": {
   "comunidad": "Asturias",
@@ -10659,6 +10937,32 @@
    "lng": -0.68798
   },
   "url_oficial": "https://web.rockthesport.com/es/event/carrera-popular-enguera"
+ },
+ "carrera/carrera-popular-espinardo-por-un-corazon-sano-murcia/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-popular-espinardo-por-un-corazon-sano",
+  "municipio": "Murcia",
+  "nombre": "Carrera Popular Espinardo, por un Corazón Sano",
+  "precio_desde": 10.0,
+  "provincia": "Murcia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.99224,
+   "lng": -1.13065
+  },
+  "url_oficial": "https://www.babelsport.com/evento/espinardo-2026/Reglamento/"
  },
  "carrera/carrera-popular-estacion-del-puerto-lumbreras/": {
   "comunidad": "Región de Murcia",
@@ -11136,6 +11440,28 @@
    "lng": -1.71843
   },
   "url_oficial": "https://deportes.dipualba.es/deportes/FichaPrueba/1120"
+ },
+ "carrera/carrera-popular-navidena-aguilar-de-campoo/": {
+  "comunidad": "Castilla y León",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:30",
+  "id": "rl-carrera-popular-navidena-aguilar-de-campoo",
+  "municipio": "Aguilar de Campoo",
+  "nombre": "Carrera Popular Navideña - Aguilar de Campoo",
+  "provincia": "Palencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.79319,
+   "lng": -4.26221
+  },
+  "url_oficial": "https://inscripciones.runvasport.es/inscripcion/xlix-carrera-popular-navidena-2025-aguilar-de-campoo/"
  },
  "carrera/carrera-popular-navidena-galvez/": {
   "comunidad": "Castilla-La Mancha",
@@ -12052,6 +12378,59 @@
   },
   "url_oficial": "https://inscripciones.runvasport.es/inscripcion/17a-carrera-popular-solidaria-memorial-tomas-dominguez-pelayo/"
  },
+ "carrera/carrera-popular-solidaria-navidena-de-jumilla/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-carrera-popular-solidaria-navidena-de-jumilla",
+  "municipio": "Jumilla",
+  "nombre": "Carrera Popular Solidaria Navideña de Jumilla",
+  "provincia": "Murcia",
+  "resultados": [
+   {
+    "texto": "SUB 8",
+    "url": "https://alcanzatumeta.es/uploads/resultados/fabadba4c0c117dede700c63738d28c1.pdf"
+   },
+   {
+    "texto": "SUB 10",
+    "url": "https://alcanzatumeta.es/uploads/resultados/299e6bdb8f2825f7f0ac09b95510761b.pdf"
+   },
+   {
+    "texto": "SUB 12",
+    "url": "https://alcanzatumeta.es/uploads/resultados/a12b425609b2862503051f05d75f807c.pdf"
+   },
+   {
+    "texto": "SUB 14 Y SUB 16",
+    "url": "https://alcanzatumeta.es/uploads/resultados/af3f7cf1cf85400cba75e518664988cf.pdf"
+   },
+   {
+    "texto": "5K ABSOLUTA",
+    "url": "https://alcanzatumeta.es/uploads/resultados/21c8da06dc7ec3cc2f117fbc20645f75.pdf"
+   },
+   {
+    "texto": "ABSOLUTA 5K",
+    "url": "https://alcanzatumeta.es/uploads/resultados/e11f1a8b3d6b5d33ad3f99384053b697.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.47635,
+   "lng": -1.32219
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/xviii-carrera-popular-solidaria-navidena-de-jumilla-2026"
+ },
  "carrera/carrera-popular-solidaria-por-la-diabetes-toledo/": {
   "comunidad": "Castilla-La Mancha",
   "distancia_km": 7.4,
@@ -12186,6 +12565,33 @@
    "lng": -6.04797
   },
   "url_oficial": "https://www.orycronsport.com/competiciones/52167"
+ },
+ "carrera/carrera-popular-torreperogil/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-popular-torreperogil",
+  "municipio": "Torreperogil",
+  "nombre": "Carrera Popular Torreperogil",
+  "precio_desde": 5.0,
+  "provincia": "Jaén",
+  "resultados_web": "https://www.cronofinisher.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.03575,
+   "lng": -3.29106
+  },
+  "url_oficial": "https://www.cronofinisher.com/evento/xv-carrera-popular-torreperogil/"
  },
  "carrera/carrera-popular-toston-de-marbella/": {
   "comunidad": "Andalucía",
@@ -13320,6 +13726,75 @@
    "lng": -3.69022
   },
   "url_oficial": "https://www.cruzandolameta.es/pruebas/iv-carrera-san-silvestre-atarfe-2026/"
+ },
+ "carrera/carrera-san-silvestre-ciruelas-valdivia-villanueva-de-la-serena/": {
+  "comunidad": "Extremadura",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-carrera-san-silvestre-ciruelas-valdivia",
+  "municipio": "Villanueva de la Serena",
+  "nombre": "Carrera San Silvestre Ciruelas - Valdivia",
+  "provincia": "Badajoz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.97358,
+   "lng": -5.79973
+  },
+  "url_oficial": "https://cronocheck.com/9a-carrera-san-silvestre-ciruelas-2026"
+ },
+ "carrera/carrera-san-silvestre-ojen-en-navidad/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-san-silvestre-ojen-en-navidad",
+  "municipio": "Ojén",
+  "nombre": "Carrera San Silvestre Ojén en Navidad",
+  "provincia": "Málaga",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.56543,
+   "lng": -4.8553
+  },
+  "url_oficial": "https://olarivers.com/eventos/ii-san-silvestre-de-ojen/"
+ },
+ "carrera/carrera-san-silvestre-requena/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-carrera-san-silvestre-requena",
+  "municipio": "Requena",
+  "nombre": "Carrera San Silvestre Requena",
+  "provincia": "Valencia",
+  "resultados_web": "https://dorsal1.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.48903,
+   "lng": -1.09934
+  },
+  "url_oficial": "https://dorsal1.com/producto/carrera-san-silvestre-requena-2026/"
  },
  "carrera/carrera-san-silvestre-universitaria-upsa-salamanca/": {
   "comunidad": "Castilla y León",
@@ -14484,6 +14959,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/iii-carrera-solidaria-por-la-inclusion"
  },
+ "carrera/carrera-solidaria-princesa-rett-la-pueblanueva/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "hora": "11:00",
+  "id": "clm-74810c57",
+  "municipio": "La Pueblanueva",
+  "nombre": "III Carrera Solidaria MI Princesa Rett",
+  "precio_desde": 10.0,
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.91242,
+   "lng": -4.67727
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/iii-carrera-solidaria-mi-princesa-rett-la-pueblanueva"
+ },
  "carrera/carrera-solidaria-ruta-091-antequera/": {
   "comunidad": "Andalucía",
   "distancia_km": 5.0,
@@ -14771,6 +15273,31 @@
   },
   "url_oficial": "https://ruta091.es/carrera/carrera-solidaria-ruta-091-torremolinos-2026"
  },
+ "carrera/carrera-solidaria-ruta-de-la-muralla-chinchilla-chinchilla-de-monte-aragon/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 4.0,
+  "distancias_km": [
+   4.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-154b40a6",
+  "municipio": "Chinchilla de Monte Aragon",
+  "nombre": "IV Carrera Solidaria Ruta de la Muralla Chinchilla",
+  "provincia": "Albacete",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.07481,
+   "lng": -1.51568
+  },
+  "url_oficial": "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2136&arg_tipo=eventos&arg_year=2026&arg_month=12"
+ },
  "carrera/carrera-solidaria-san-silvestre-adra/": {
   "comunidad": "Andalucía",
   "distancia_km": 7.0,
@@ -14829,6 +15356,33 @@
    "lng": -7.02431
   },
   "url_oficial": "https://inscripciones.croniussport.es/inscripcion/ii-carrera-solidaria-san-silvestre-aljaraque/"
+ },
+ "carrera/carrera-solidaria-urda/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 6.2,
+  "distancias_km": [
+   6.2
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-fe8fe103",
+  "municipio": "Urda",
+  "nombre": "XII Carrera Solidaria Urda",
+  "precio_desde": 5.0,
+  "provincia": "Toledo",
+  "resultados_web": "https://sportmaniacs.com/es/results",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.3676,
+   "lng": -3.73137
+  },
+  "url_oficial": "https://sportmaniacs.com/es/races/xii-carrera-solidaria-urda"
  },
  "carrera/carrera-solidaria-virgen-del-pilar-caceres/": {
   "comunidad": "Extremadura",
@@ -18748,6 +19302,32 @@
   },
   "url_oficial": "https://www.avaibooksports.com/inscripcion/47-cross-de-navidad-de-san-fernando-de-henares/"
  },
+ "carrera/cross-de-navidad-lodosa/": {
+  "comunidad": "La Rioja",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-cross-de-navidad-lodosa",
+  "municipio": "Lodosa",
+  "nombre": "Cross de Navidad Lodosa",
+  "provincia": "La Rioja",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.42274,
+   "lng": -2.0773
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/cross-de-navidad-lodosa-2026"
+ },
  "carrera/cross-de-navidad-prado-de-la-vega-carbajosa-de-la-sagrada/": {
   "comunidad": "Castilla y León",
   "distancia_km": 5.0,
@@ -19788,6 +20368,60 @@
    "lng": -6.53698
   },
   "url_oficial": "https://www.pulsaciones.net/carreras/17-10-2026-iv-cross-nocturno-10k-y-5k-ciudad-de-coria-2026/"
+ },
+ "carrera/cross-nocturno-ciudad-de-orihuela/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "22:00",
+  "id": "rl-cross-nocturno-ciudad-de-orihuela",
+  "municipio": "Orihuela",
+  "nombre": "Cross Nocturno Ciudad de Orihuela",
+  "precio_desde": 10.0,
+  "provincia": "Alicante",
+  "resultados": [
+   {
+    "texto": "CROSS NOCTURNO",
+    "url": "https://alcanzatumeta.es/uploads/resultados/5101644f4296ace8a2881e6d36d868e5.pdf"
+   },
+   {
+    "texto": "CROSS NOCTURNO",
+    "url": "https://alcanzatumeta.es/uploads/resultados/e9c8917bdfc2ef6e0c12d880e4e07f75.pdf"
+   },
+   {
+    "texto": "CROSS NOCTURNO",
+    "url": "https://alcanzatumeta.es/uploads/resultados/0a70cd928462aaf20771c515c0833bd4.pdf"
+   },
+   {
+    "texto": "LOCALES HOMBRES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/9bfa5fd70d53bc2bce870e6e4a5a9b78.pdf"
+   },
+   {
+    "texto": "LOCALES MUJERES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/69bbf723ca8d0135e4bd9dcc63580fa6.pdf"
+   },
+   {
+    "texto": "EMERGENCIAS HOMBRES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/b0f8c2c192bc8b835734c6dcf52fe9b3.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.08555,
+   "lng": -0.94801
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/cross-nocturno-ciudad-de-orihuela-2026"
  },
  "carrera/cross-patron-de-los-bomberos-caceres/": {
   "comunidad": "Extremadura",
@@ -21710,6 +22344,32 @@
   },
   "url_oficial": "https://www.uecanoia.cat/cursa-esquiador/"
  },
+ "carrera/cursa-de-indiot-de-mollerussa/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-de-lindiot-de-mollerussa",
+  "municipio": "Mollerussa",
+  "nombre": "Cursa de l'Indiot de Mollerussa",
+  "precio_desde": 10.0,
+  "provincia": "Lleida",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.62874,
+   "lng": 0.89418
+  },
+  "url_oficial": "https://iter5.cat/inscripcions/formCursa.php?id=2150"
+ },
  "carrera/cursa-de-la-dona-a-calafell-segur-de-calafell/": {
   "comunidad": "Cataluña",
   "fecha": "2026-10-25",
@@ -21783,6 +22443,32 @@
    "lng": 1.93262
   },
   "url_oficial": "https://www.cinccims.cat/"
+ },
+ "carrera/cursa-de-la-dona-de-la-jonquera/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-de-la-dona-de-la-jonquera",
+  "municipio": "La Jonquera",
+  "nombre": "Cursa de la Dona de la Jonquera",
+  "precio_desde": 5.0,
+  "provincia": "Girona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.41813,
+   "lng": 2.87392
+  },
+  "url_oficial": "https://curses.cat/donajonquera2026/"
  },
  "carrera/cursa-de-la-dona-de-montblanc/": {
   "comunidad": "Cataluña",
@@ -22174,6 +22860,28 @@
   },
   "url_oficial": "https://www.runatica.com/event/cursa-nadal-colldejou-2026"
  },
+ "carrera/cursa-de-nadalt-sant-pere-de-torello/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-de-nadalt",
+  "municipio": "Sant Pere de Torelló",
+  "nombre": "Cursa de NaDalt",
+  "provincia": "Barcelona",
+  "resultados_web": "https://cursadenadalt.com/classificacions/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.07635,
+   "lng": 2.29382
+  },
+  "url_oficial": "https://cursadenadalt.com/"
+ },
  "carrera/cursa-de-parets-del-valles-llica-de-vall/": {
   "comunidad": "Cataluña",
   "distancia_km": 10.0,
@@ -22487,6 +23195,31 @@
   },
   "url_oficial": "https://www.9hsports.cat/ca/informacio_cursa/1328"
  },
+ "carrera/cursa-del-bolet-ullastrell/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-del-bolet",
+  "municipio": "Ullastrell",
+  "nombre": "Cursa del Bolet",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.5265,
+   "lng": 1.95941
+  },
+  "url_oficial": "https://www.cursadelbolet.cat/info-general/"
+ },
  "carrera/cursa-del-gall-riudecanyes/": {
   "comunidad": "Cataluña",
   "distancia_km": 7.0,
@@ -22729,6 +23462,31 @@
    "lng": 2.35915
   },
   "url_oficial": "https://ensmou.vivelloc.cat/"
+ },
+ "carrera/cursa-entre-ponts-roda-de-ter/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-entre-ponts",
+  "municipio": "Roda de Ter",
+  "nombre": "Cursa entre Ponts",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.98324,
+   "lng": 2.30984
+  },
+  "url_oficial": "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1254"
  },
  "carrera/cursa-entrepobles-la-garrotxa-olot/": {
   "comunidad": "Cataluña",
@@ -23808,6 +24566,31 @@
    "lng": 2.48925
   },
   "url_oficial": "https://www.avetroig.com/cursa-marato-de-tv3/recorregut/"
+ },
+ "carrera/cursa-solidaria-nadal-rotary-tortosa/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-cursa-solidaria-nadal-rotary-tortosa",
+  "municipio": "Tortosa",
+  "nombre": "Cursa Solidària Nadal Rotary - Tortosa",
+  "provincia": "Tarragona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.81258,
+   "lng": 0.52144
+  },
+  "url_oficial": "https://www.9hsports.cat/ca/informacio_cursa/1323"
  },
  "carrera/cursa-solidaria-pais-del-cava-vilafranca-del-penedes/": {
   "comunidad": "Cataluña",
@@ -28113,6 +28896,28 @@
   },
   "url_oficial": "https://inscripcion.kirolprobak.com/inscripcion/xlii-iurreta-hiri-proba-urbana-iurreta-10k/"
  },
+ "carrera/jalonrun-valladolid/": {
+  "comunidad": "Castilla y León",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-jalonrun",
+  "municipio": "Valladolid",
+  "nombre": "Jalonrun",
+  "provincia": "Valladolid",
+  "resultados_web": "https://racetime.es/eventos",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.65225,
+   "lng": -4.72453
+  },
+  "url_oficial": "https://racetime.es/evento/viii-jalonrun"
+ },
  "carrera/jarama-maria-de-villota-san-sebastian-de-los-reyes/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 8.0,
@@ -28393,6 +29198,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/iv-copa-de-espana-kv-cxm-xii-kilometro-vertical-de-las-hurdes-tio-picho"
  },
+ "carrera/kilometroak-iratirentzat-lacunza/": {
+  "comunidad": "Navarra",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-kilometroak-iratirentzat",
+  "municipio": "Lacunza",
+  "nombre": "Kilometroak Iratirentzat",
+  "precio_desde": 5.0,
+  "provincia": "Navarra",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.92261,
+   "lng": -2.02609
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/kilometroak-iratirentzat"
+ },
  "carrera/kmv-roquetes/": {
   "comunidad": "Cataluña",
   "fecha": "2026-10-25",
@@ -28668,6 +29500,31 @@
    "lng": 2.23369
   },
   "url_oficial": "https://www.ladragoneratrail.com/"
+ },
+ "carrera/la-folguerolenca-cursa-de-sant-esteve-folgueroles/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-la-folguerolenca",
+  "municipio": "Folgueroles",
+  "nombre": "La Folguerolenca Cursa de Sant Esteve",
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.9401,
+   "lng": 2.31626
+  },
+  "url_oficial": "https://lafolguerolenca.cat/nova-web/"
  },
  "carrera/la-gran-carrera-del-mediterraneo-alicante-alacant/": {
   "comunidad": "Comunidad Valenciana",
@@ -29391,6 +30248,31 @@
    "lng": -4.32441
   },
   "url_oficial": "https://web.faalive.com/ch/2026/14403/"
+ },
+ "carrera/legua-de-navidad-santas-run-villa-de-yuncos/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.6,
+  "distancias_km": [
+   5.6
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-107ece50",
+  "municipio": "Yuncos",
+  "nombre": "IV Legua de Navidad Santas Run Villa de Yuncos",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.08719,
+   "lng": -3.87352
+  },
+  "url_oficial": "https://inscripciones.runrunsports.com/eventos/iv-legua-de-navidad-santas-run-villa-de-yuncos"
  },
  "carrera/legua-de-perales-de-tajuna/": {
   "comunidad": "Comunidad de Madrid",
@@ -30919,6 +31801,33 @@
    "lng": -4.63231
   },
   "url_oficial": "https://www.maratonsierrademijas.com/"
+ },
+ "carrera/maraton-trail-majadahonda/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 42.0,
+  "distancias_km": [
+   42.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "09:30",
+  "id": "rl-maraton-trail-majadahonda",
+  "municipio": "Majadahonda",
+  "nombre": "Maratón-Trail Majadahonda",
+  "precio_desde": 15.0,
+  "provincia": "Madrid",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 40.47376,
+   "lng": -3.86831
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/10-k-y-iii-maraton-trail-majadahonda"
  },
  "carrera/maraton-valencia/": {
   "comunidad": "Comunidad Valenciana",
@@ -36237,6 +37146,32 @@
   },
   "url_oficial": "https://www.deporticket.com/web-evento/13469-xx-prueba-urbana-ciudad-de-fuente-del-maestre"
  },
+ "carrera/pucela-sansil-valladolid/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-pucela-sansil",
+  "municipio": "Valladolid",
+  "nombre": "Pucela Sansil",
+  "precio_desde": 5.0,
+  "provincia": "Valladolid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.65225,
+   "lng": -4.72453
+  },
+  "url_oficial": "https://pucelasansil.com/"
+ },
  "carrera/puerto-serrano-en-marcha-contra-el-cancer/": {
   "comunidad": "Andalucía",
   "distancia_km": 5.0,
@@ -37530,6 +38465,31 @@
   },
   "url_oficial": "https://www.chipserena.es/web-evento/14185-san-silverde-2026"
  },
+ "carrera/san-silvestrail-monroyo/": {
+  "comunidad": "Aragón",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestrail-monroyo",
+  "municipio": "Monroyo",
+  "nombre": "San SilvesTrail - Monroyo",
+  "provincia": "Teruel",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.78742,
+   "lng": -0.03324
+  },
+  "url_oficial": "https://www.9hsports.cat/ca/informacio_cursa/1325"
+ },
  "carrera/san-silvestre-algetena/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 8.0,
@@ -37636,6 +38596,33 @@
   },
   "url_oficial": "https://web.rockthesport.com/es/event/san-silvestre-de-amieva-2026"
  },
+ "carrera/san-silvestre-bailen/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "19:00",
+  "id": "rl-san-silvestre-bailen",
+  "municipio": "Bailén",
+  "nombre": "San Silvestre Bailén",
+  "provincia": "Jaén",
+  "resultados_web": "https://www.cruzandolameta.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.09516,
+   "lng": -3.77653
+  },
+  "url_oficial": "https://www.cruzandolameta.es/pruebas/xxx-san-silvestre-bailen/"
+ },
  "carrera/san-silvestre-benamargosa/": {
   "comunidad": "Andalucía",
   "distancia_km": 8.0,
@@ -37661,6 +38648,29 @@
    "lng": -4.19298
   },
   "url_oficial": "https://www.dorsalchip.es/carrera/2026/12/20/6_Carrera_Navidena_San_Silvestre_Benamargosa.aspx"
+ },
+ "carrera/san-silvestre-benicassim-benicasim/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "19:30",
+  "id": "rl-san-silvestre-benicassim",
+  "municipio": "Benicasim",
+  "nombre": "San Silvestre Benicassim",
+  "provincia": "Castellón",
+  "resultados_web": "https://cronoaddiction.es/clasificaciones",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.05539,
+   "lng": 0.06415
+  },
+  "url_oficial": "https://cronoaddiction.es/carreras/san-silvestre-benicassim"
  },
  "carrera/san-silvestre-benidorm/": {
   "comunidad": "Comunidad Valenciana",
@@ -37741,6 +38751,103 @@
    "lng": -1.21934
   },
   "url_oficial": "https://carreraspopulares.com/carrera/san-silvestre-bruja-alcantarilla"
+ },
+ "carrera/san-silvestre-candelaria/": {
+  "comunidad": "Canarias",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:00",
+  "id": "rl-san-silvestre-candelaria",
+  "municipio": "Candelaria",
+  "nombre": "San Silvestre Candelaria",
+  "precio_desde": 10.0,
+  "provincia": "Santa Cruz de Tenerife",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.35568,
+   "lng": -16.37172
+  },
+  "url_oficial": "https://inscripciones.chronotrackcanarias.com/inscripcion/xiii-san-silvestre-candelaria/"
+ },
+ "carrera/san-silvestre-castrillo-del-val/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:30",
+  "id": "rl-san-silvestre-castrillo-del-val",
+  "municipio": "Castrillo del Val",
+  "nombre": "San Silvestre - Castrillo del Val",
+  "provincia": "Burgos",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.314,
+   "lng": -3.58443
+  },
+  "url_oficial": "https://idjinscripciones.burgos.es/inscripcion/iii-san-silvestre-castrillo-del-val/"
+ },
+ "carrera/san-silvestre-chestana-cheste/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-chestana",
+  "municipio": "Cheste",
+  "nombre": "San Silvestre Chestana",
+  "provincia": "Valencia",
+  "resultados_web": "https://sportmaniacs.com/en/results",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.49348,
+   "lng": -0.68561
+  },
+  "url_oficial": "https://sportmaniacs.com/en/races/san-silvestre-chestena-2026"
+ },
+ "carrera/san-silvestre-ciudad-de-durcal/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-ciudad-de-durcal",
+  "municipio": "Dúrcal",
+  "nombre": "San Silvestre Ciudad de Dúrcal",
+  "precio_desde": 10.0,
+  "provincia": "Granada",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.98791,
+   "lng": -3.56626
+  },
+  "url_oficial": "https://www.global-tempo.com/carreras.php?id=3337"
  },
  "carrera/san-silvestre-ciudad-de-motril/": {
   "comunidad": "Andalucía",
@@ -37869,6 +38976,32 @@
   },
   "url_oficial": "https://www.global-tempo.com/carreras.php?id=3319"
  },
+ "carrera/san-silvestre-de-betxi-bechi/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-betxi",
+  "municipio": "Bechí",
+  "nombre": "San Silvestre de Betxí",
+  "provincia": "Castellón",
+  "resultados_web": "https://crono4sports.com/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.92714,
+   "lng": -0.19868
+  },
+  "url_oficial": "https://crono4sports.com/evento/san-silvestre-de-betxi"
+ },
  "carrera/san-silvestre-de-comares/": {
   "comunidad": "Andalucía",
   "distancia_km": 11.0,
@@ -37897,6 +39030,34 @@
   },
   "url_oficial": "https://www.dorsalchip.es/carrera/2026/12/19/IV_San_Silvestre_de_Comares.aspx"
  },
+ "carrera/san-silvestre-de-espartinas/": {
+  "comunidad": "Andalucía",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "12:00",
+  "id": "rl-san-silvestre-de-espartinas",
+  "municipio": "Espartinas",
+  "nombre": "San Silvestre de Espartinas",
+  "provincia": "Sevilla",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.tecnocrono.com/inscripcion/iv-carrera-san-silvestre-de-espartinas/clasificaciones/"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.38003,
+   "lng": -6.13282
+  },
+  "url_oficial": "https://inscripciones.tecnocrono.com/inscripcion/iv-carrera-san-silvestre-de-espartinas/"
+ },
  "carrera/san-silvestre-de-hortaleza-madrid/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 10.0,
@@ -37923,6 +39084,60 @@
    "lng": -3.77588
   },
   "url_oficial": "https://web.rockthesport.com/es/event/xi-san-silvestre-de-hortaleza-2026"
+ },
+ "carrera/san-silvestre-de-huercal-overa/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "16:30",
+  "id": "rl-san-silvestre-de-huercal-overa",
+  "municipio": "Huércal-Overa",
+  "nombre": "San Silvestre de Huércal Overa",
+  "precio_desde": 5.0,
+  "provincia": "Almería",
+  "resultados": [
+   {
+    "texto": "PREBENJAMINES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/01b0e046c2707c7dd6c289f8134b6b30.pdf"
+   },
+   {
+    "texto": "BENJAMINES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/1820f157143d611597006f9880f85f3e.pdf"
+   },
+   {
+    "texto": "ALEVINES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/15f275b4b5327c01a6ef61afda395fe9.pdf"
+   },
+   {
+    "texto": "INFANTILES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/6c0a72c2d967ae0940a37dfb11d7cd51.pdf"
+   },
+   {
+    "texto": "CADETES",
+    "url": "https://alcanzatumeta.es/uploads/resultados/3849498d831511ae625341df48a42b8a.pdf"
+   },
+   {
+    "texto": "CARRERA ABSOLUTA 9 KM",
+    "url": "https://alcanzatumeta.es/uploads/resultados/14fadbd47f2a9c7c31e3f9bd21c58479.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.39622,
+   "lng": -1.94169
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/xxxviii-san-silvestre-de-huercal-overa-2026"
  },
  "carrera/san-silvestre-de-lacara-montijo/": {
   "comunidad": "Extremadura",
@@ -37976,6 +39191,31 @@
   },
   "url_oficial": "https://www.cronofinisher.com/evento/xv-san-silvestre-lacara/"
  },
+ "carrera/san-silvestre-de-limpias/": {
+  "comunidad": "Cantabria",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-limpias",
+  "municipio": "Limpias",
+  "nombre": "San Silvestre de Limpias",
+  "provincia": "Cantabria",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.36098,
+   "lng": -3.42397
+  },
+  "url_oficial": "https://www.gedsports.com/race/san-silvestre-de-limpias-2026"
+ },
  "carrera/san-silvestre-de-montana-sot-de-ferrer/": {
   "comunidad": "Comunidad Valenciana",
   "desnivel_positivo_m": 460,
@@ -38003,6 +39243,76 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/san-silvestre-sot-de-ferrer"
  },
+ "carrera/san-silvestre-de-puerto-del-rosario/": {
+  "comunidad": "Canarias",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-san-silvestre-de-puerto-del-rosario",
+  "municipio": "Puerto del Rosario",
+  "nombre": "San Silvestre de Puerto del Rosario",
+  "provincia": "Las Palmas",
+  "resultados_web": "https://tripasioneventos.com/eventos/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 28.50082,
+   "lng": -13.86284
+  },
+  "url_oficial": "https://tripasioneventos.com/event/san-silvestre-de-puerto-del-rosario/"
+ },
+ "carrera/san-silvestre-de-salas/": {
+  "comunidad": "Asturias",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-san-silvestre-de-salas",
+  "municipio": "Salas",
+  "nombre": "San Silvestre de Salas",
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.4093,
+   "lng": -6.26216
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/san-silvestre-salas-2026"
+ },
+ "carrera/san-silvestre-de-torrelavega/": {
+  "comunidad": "Cantabria",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-torrelavega",
+  "municipio": "Torrelavega",
+  "nombre": "San Silvestre de Torrelavega",
+  "provincia": "Cantabria",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.34885,
+   "lng": -4.05015
+  },
+  "url_oficial": "https://sansilvestretorrelavega.com/"
+ },
  "carrera/san-silvestre-de-torrelodones/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 5.0,
@@ -38028,6 +39338,262 @@
   },
   "url_oficial": "https://www.deporticket.com/web-evento/14197-san-silvestre-de-torrelodones-2026"
  },
+ "carrera/san-silvestre-de-valdepenas/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.8,
+  "distancias_km": [
+   5.8
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-d3a17362",
+  "municipio": "Valdepeñas",
+  "nombre": "San Silvestre de Valdepeñas 2026",
+  "provincia": "Ciudad Real",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.75946,
+   "lng": -3.38474
+  },
+  "url_oficial": "https://carreras.dxtchiprun.es/carrera/san-silvestre-de-valdepenas-2026"
+ },
+ "carrera/san-silvestre-de-villaquilambre-navatejera/": {
+  "comunidad": "Castilla y León",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-de-villaquilambre",
+  "municipio": "Navatejera",
+  "nombre": "San Silvestre de Villaquilambre",
+  "provincia": "León",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.62761,
+   "lng": -5.56525
+  },
+  "url_oficial": "https://www.villaquilambre.es/xxvii-san-silvestre-villaquilambre/"
+ },
+ "carrera/san-silvestre-del-masnou/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-del-masnou",
+  "municipio": "El Masnou",
+  "nombre": "San Silvestre del Masnou",
+  "provincia": "Barcelona",
+  "resultados": [
+   {
+    "texto": "Clasificaciones",
+    "url": "https://www.lasansi.com/es/sant-silvestre-masnou/clasificaciones-san-silvestre-masnou"
+   },
+   {
+    "texto": "Resultados de la 46ª San Silvestre de El Masnou",
+    "url": "https://www.lasansi.com/es/sant-silvestre-masnou/noticias272/resultados-de-la-46-san-silvestre-de-el-masnou"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.48265,
+   "lng": 2.31147
+  },
+  "url_oficial": "https://www.lasansi.com/es/sant-silvestre-masnou"
+ },
+ "carrera/san-silvestre-el-campello/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-san-silvestre-el-campello",
+  "municipio": "El Campello",
+  "nombre": "San Silvestre El Campello",
+  "precio_desde": 6.0,
+  "provincia": "Alicante",
+  "resultados_web": "https://grupobrotons.com/clasificaciones/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.42898,
+   "lng": -0.39782
+  },
+  "url_oficial": "https://grupobrotons.com/event/xii-san-silvestre-villa-de-el-campello-2026/"
+ },
+ "carrera/san-silvestre-en-toral-de-los-vados/": {
+  "comunidad": "Castilla y León",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-en-toral-de-los-vados",
+  "municipio": "Toral de los Vados",
+  "nombre": "San Silvestre en Toral de los Vados",
+  "provincia": "León",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.54542,
+   "lng": -6.77483
+  },
+  "url_oficial": "https://www.toraldelosvados.es/noticia_amp.php?id=2319"
+ },
+ "carrera/san-silvestre-fuentes-de-andalucia/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-fuentes-de-andalucia",
+  "municipio": "Fuentes de Andalucía",
+  "nombre": "San Silvestre Fuentes de Andalucía",
+  "provincia": "Sevilla",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 37.4633,
+   "lng": -5.34406
+  },
+  "url_oficial": "https://www.corredorespopulares.es/inscripcion/san_silvestre_fuentes/index.php"
+ },
+ "carrera/san-silvestre-gozoniega-luanco/": {
+  "comunidad": "Asturias",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:30",
+  "id": "rl-san-silvestre-gozoniega",
+  "municipio": "Luanco",
+  "nombre": "San Silvestre Gozoniega",
+  "precio_desde": 5.0,
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.61371,
+   "lng": -5.79292
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/san-silvestre-gozoniega-2026"
+ },
+ "carrera/san-silvestre-herenciana-las-herencias/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "hora": "11:00",
+  "id": "clm-2722d86b",
+  "municipio": "Las Herencias",
+  "nombre": "X San Silvestre Herenciana",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.86787,
+   "lng": -4.92159
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/x-san-silvestre-herenciana"
+ },
+ "carrera/san-silvestre-huercal-de-almeria/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:00",
+  "id": "rl-san-silvestre-huercal-de-almeria",
+  "municipio": "Huércal de Almería",
+  "nombre": "San Silvestre Huércal de Almería",
+  "provincia": "Almería",
+  "resultados_web": "https://www.cruzandolameta.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.88818,
+   "lng": -2.44455
+  },
+  "url_oficial": "https://www.cruzandolameta.es/pruebas/san-silvestre-huercal-de-almeria-2026/"
+ },
+ "carrera/san-silvestre-humanes-de-madrid/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-humanes-de-madrid",
+  "municipio": "Humanes de Madrid",
+  "nombre": "San Silvestre Humanes de Madrid",
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.25962,
+   "lng": -3.82096
+  },
+  "url_oficial": "https://www.sansilvestrehumanesdemadrid.es/p/reglamento.html"
+ },
  "carrera/san-silvestre-jerreirana-carnota/": {
   "comunidad": "Galicia",
   "distancia_km": 7.0,
@@ -38052,6 +39618,31 @@
    "lng": -9.08858
   },
   "url_oficial": "https://www.deporticket.com/web-evento/14094-iii-san-silvestre-jerreirana"
+ },
+ "carrera/san-silvestre-la-calzada-de-oropesa/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.2,
+  "distancias_km": [
+   5.2
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-959eae04",
+  "municipio": "Calzada de Oropesa",
+  "nombre": "XV San Silvestre La Calzada de Oropesa",
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.89786,
+   "lng": -5.27851
+  },
+  "url_oficial": "https://inscripciones.runrunsports.com/eventos/xv-san-silvestre-la-calzada-de-oropesa"
  },
  "carrera/san-silvestre-les-alqueries-alquerias-del-nino-perdido/": {
   "comunidad": "Comunidad Valenciana",
@@ -38080,6 +39671,228 @@
   },
   "url_oficial": "https://cronoaddiction.es/carreras/san-silvestre-les-alqueries"
  },
+ "carrera/san-silvestre-les-useres-useras/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-san-silvestre-les-useres",
+  "municipio": "Useras",
+  "nombre": "San Silvestre les Useres",
+  "provincia": "Castellón",
+  "resultados_web": "https://cronoaddiction.es/clasificaciones",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.15859,
+   "lng": -0.16764
+  },
+  "url_oficial": "https://cronoaddiction.es/carreras/san-silvestre-les-useres"
+ },
+ "carrera/san-silvestre-los-balbases/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-los-balbases",
+  "municipio": "Los Balbases",
+  "nombre": "San Silvestre Los Balbases",
+  "precio_desde": 10.0,
+  "provincia": "Burgos",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.21433,
+   "lng": -4.06507
+  },
+  "url_oficial": "https://www.orycronsport.com/competiciones/52180"
+ },
+ "carrera/san-silvestre-madriguerense-madrigueras/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 4.0,
+  "distancias_km": [
+   4.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-005e3264",
+  "municipio": "Madrigueras",
+  "nombre": "XIV San Silvestre Madriguerense 2026",
+  "provincia": "Albacete",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.22749,
+   "lng": -1.81676
+  },
+  "url_oficial": "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2135&arg_tipo=eventos&arg_year=2026&arg_month=12"
+ },
+ "carrera/san-silvestre-medellin/": {
+  "comunidad": "Extremadura",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-medellin",
+  "municipio": "Medellín",
+  "nombre": "San Silvestre - Medellín",
+  "provincia": "Badajoz",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.96321,
+   "lng": -5.95849
+  },
+  "url_oficial": "https://www.chipserena.es/web-evento/14287-i-san-silvestre-medellin-2026"
+ },
+ "carrera/san-silvestre-mirena-mira/": {
+  "comunidad": "Castilla-La Mancha",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-6c5c6a68",
+  "municipio": "Mira",
+  "nombre": "XII San Silvestre Mireña",
+  "provincia": "Cuenca",
+  "resultados_web": "https://dorsal1.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.72106,
+   "lng": -1.43952
+  },
+  "url_oficial": "https://dorsal1.com/producto/xii-san-silvestre-mirena/"
+ },
+ "carrera/san-silvestre-muradana-muros/": {
+  "comunidad": "Galicia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-muradana",
+  "municipio": "Muros",
+  "nombre": "San Silvestre Muradana",
+  "provincia": "A Coruña",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.80737,
+   "lng": -9.04605
+  },
+  "url_oficial": "https://www.deporticket.com/web-evento/13963-v-san-silvestre-muradana"
+ },
+ "carrera/san-silvestre-navalcarnero/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-san-silvestre-navalcarnero",
+  "municipio": "Navalcarnero",
+  "nombre": "San Silvestre Navalcarnero",
+  "precio_desde": 7.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.2856,
+   "lng": -4.01665
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/xvi-san-silvestre-navalcarnero-26"
+ },
+ "carrera/san-silvestre-nocturna-de-loiu/": {
+  "comunidad": "País Vasco",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:00",
+  "id": "rl-san-silvestre-nocturna-de-loiu",
+  "municipio": "Loiu",
+  "nombre": "San Silvestre Nocturna de Loiu",
+  "provincia": "Bizkaia",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripcion.kirolprobak.com/inscripcion/iv-san-silvestre-nocturna-loiu/clasificaciones/"
+   }
+  ],
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.30671,
+   "lng": -2.90828
+  },
+  "url_oficial": "https://inscripcion.kirolprobak.com/inscripcion/iv-san-silvestre-nocturna-loiu/"
+ },
+ "carrera/san-silvestre-o-pino-o-pedrouzo/": {
+  "comunidad": "Galicia",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-o-pino",
+  "municipio": "O Pedrouzo",
+  "nombre": "San Silvestre O Pino",
+  "provincia": "A Coruña",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.90455,
+   "lng": -8.36252
+  },
+  "url_oficial": "https://www.carreirasgalegas.com/events/iii-san-silvestre-o-pino/ojQMopjx"
+ },
  "carrera/san-silvestre-orientadora-gijon/": {
   "comunidad": "Asturias",
   "fecha": "2026-12-20",
@@ -38100,6 +39913,162 @@
    "lng": -5.66112
   },
   "url_oficial": "https://inscripciones.cronoempate.com/es/evento/san-silvestre-orientadora-2026"
+ },
+ "carrera/san-silvestre-palma/": {
+  "comunidad": "Baleares",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-san-silvestre-palma",
+  "municipio": "Palma",
+  "nombre": "San Silvestre Palma",
+  "precio_desde": 19.0,
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.5696,
+   "lng": 2.65016
+  },
+  "url_oficial": "https://www.avaibooksports.com/inscripcion/fng-san-silvestre-palma-2026/"
+ },
+ "carrera/san-silvestre-penas-de-san-pedro/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-3577ca82",
+  "municipio": "Peñas de San Pedro",
+  "nombre": "XIV San Silvestre 2026 - Peñas de San Pedro",
+  "provincia": "Albacete",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.72662,
+   "lng": -2.00196
+  },
+  "url_oficial": "https://www.atletaspopulares.es/es/atletas-eventos.zhtm?arg_id=2134&arg_tipo=eventos&arg_year=2026&arg_month=12"
+ },
+ "carrera/san-silvestre-perales-del-puerto/": {
+  "comunidad": "Extremadura",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-perales-del-puerto",
+  "municipio": "Perales del Puerto",
+  "nombre": "San Silvestre Perales del Puerto",
+  "provincia": "Cáceres",
+  "resultados_web": "https://sportmaniacs.com/en/results",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.1552,
+   "lng": -6.68186
+  },
+  "url_oficial": "https://sportmaniacs.com/en/races/san-silvestre-perales-del-puerto-2026"
+ },
+ "carrera/san-silvestre-popular-ceheginera/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:30",
+  "id": "rl-san-silvestre-popular-ceheginera",
+  "municipio": "Cehegín",
+  "nombre": "San Silvestre Popular Ceheginera",
+  "precio_desde": 8.0,
+  "provincia": "Murcia",
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.09221,
+   "lng": -1.79638
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/san-silvestre-popular-ceheginera"
+ },
+ "carrera/san-silvestre-realena-el-real-de-san-vicente/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "hora": "10:00",
+  "id": "clm-b9ae9f26",
+  "municipio": "El Real de San Vicente",
+  "nombre": "II San Silvestre Realeña",
+  "precio_desde": 5.0,
+  "provincia": "Toledo",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.13685,
+   "lng": -4.69052
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/ii-san-silvestre-realena"
+ },
+ "carrera/san-silvestre-roquetas-de-mar/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "19:00",
+  "id": "rl-san-silvestre-roquetas-de-mar",
+  "municipio": "Roquetas de Mar",
+  "nombre": "San Silvestre Roquetas de Mar",
+  "provincia": "Almería",
+  "resultados_web": "https://www.cruzandolameta.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.76368,
+   "lng": -2.61543
+  },
+  "url_oficial": "https://www.cruzandolameta.es/pruebas/san-silvestre-roquetas-de-mar-2026/"
  },
  "carrera/san-silvestre-senenchallenge-vega-de-gordon-la-pola-de-gordon/": {
   "comunidad": "Castilla y León",
@@ -38125,6 +40094,47 @@
    "lng": -5.67143
   },
   "url_oficial": "https://www.gedsports.com/race/san-silvestre-senenchallenge-2026"
+ },
+ "carrera/san-silvestre-solidaria-abaran/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "18:00",
+  "id": "rl-san-silvestre-solidaria-abaran",
+  "municipio": "Abarán",
+  "nombre": "San Silvestre Solidaria Abarán",
+  "provincia": "Murcia",
+  "resultados": [
+   {
+    "texto": "2.3K (1 vuelta)",
+    "url": "https://alcanzatumeta.es/uploads/resultados/06f719c02b6fc2976edde215914e82a2.pdf"
+   },
+   {
+    "texto": "4.6K (2 vueltas)",
+    "url": "https://alcanzatumeta.es/uploads/resultados/c721d60df4fcc4702e3e5c26ef67dfec.pdf"
+   },
+   {
+    "texto": "Premiación",
+    "url": "https://alcanzatumeta.es/uploads/resultados/92bd2a3c2097a50b00cc9817deea07fc.pdf"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.20409,
+   "lng": -1.4012
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/xiii-san-silvestre-solidaria-abaran-2026"
  },
  "carrera/san-silvestre-solidaria-alzira/": {
   "comunidad": "Comunidad Valenciana",
@@ -38158,6 +40168,28 @@
    "lng": -0.43336
   },
   "url_oficial": "https://www.runatica.com/event/vii-san-silvestre-alzira-2026"
+ },
+ "carrera/san-silvestre-solidaria-de-palmera/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-solidaria-de-palmera",
+  "municipio": "Palmera",
+  "nombre": "San Silvestre Solidària de Palmera",
+  "provincia": "Valencia",
+  "resultados_web": "https://crono4sports.com/resultados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.94126,
+   "lng": -0.15359
+  },
+  "url_oficial": "https://crono4sports.com/evento/san-silvestre-solidaria-de-palmera"
  },
  "carrera/san-silvestre-solidaria-de-zurbaran-villanueva-de-la-serena/": {
   "comunidad": "Extremadura",
@@ -38209,6 +40241,50 @@
    "lng": -0.32666
   },
   "url_oficial": "https://inscripciones.cronorunner.com/evento/xi-san-silvestre-solidaria-pobla-de-farnals"
+ },
+ "carrera/san-silvestre-solidaria-san-leonardo-san-leonardo-de-yague/": {
+  "comunidad": "Castilla y León",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-san-silvestre-solidaria-san-leonardo",
+  "municipio": "San Leonardo de Yagüe",
+  "nombre": "San Silvestre Solidaria San Leonardo",
+  "precio_desde": 10.0,
+  "provincia": "Soria",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.82922,
+   "lng": -3.06697
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/iv-san-silvestre-solidaria-san-leonardo-"
+ },
+ "carrera/san-silvestre-solidaria-sr-calo-teo/": {
+  "comunidad": "Galicia",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-solidaria-sr-calo",
+  "municipio": "Teo",
+  "nombre": "San Silvestre Solidaria SR Calo",
+  "provincia": "A Coruña",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.76706,
+   "lng": -8.51581
+  },
+  "url_oficial": "https://www.carreirasgalegas.com/events/iii-san-silvestre-solidaria-sr-calo/pldOp3jR"
  },
  "carrera/san-silvestre-subida-al-castillejo-los-guajares/": {
   "comunidad": "Andalucía",
@@ -38268,6 +40344,177 @@
   },
   "url_oficial": "https://www.pulsaciones.net/carreras/26-12-2026-iv-san-silvestre-talayuela-2026/"
  },
+ "carrera/san-silvestre-talayuelas/": {
+  "comunidad": "Castilla-La Mancha",
+  "distancia_km": 4.0,
+  "distancias_km": [
+   4.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Carreras CLM",
+   "url": "https://carrerasclm.es"
+  },
+  "fuentes": [
+   "Carreras CLM"
+  ],
+  "id": "clm-aa9d284c",
+  "municipio": "Talayuelas",
+  "nombre": "V San Silvestre Talayuelas",
+  "provincia": "Cuenca",
+  "resultados_web": "https://dorsal1.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.84936,
+   "lng": -1.28372
+  },
+  "url_oficial": "https://dorsal1.com/producto/v-san-silvestre-talayuelas/"
+ },
+ "carrera/san-silvestre-torrenueva-costa/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:30",
+  "id": "rl-san-silvestre-torrenueva-costa",
+  "municipio": "Torrenueva",
+  "nombre": "San Silvestre Torrenueva Costa",
+  "provincia": "Granada",
+  "resultados_web": "https://www.cruzandolameta.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.70341,
+   "lng": -3.48834
+  },
+  "url_oficial": "https://www.cruzandolameta.es/pruebas/viii-san-silvestre-torrenueva-costa/"
+ },
+ "carrera/san-silvestre-trail-de-pliego-desafio-trail/": {
+  "comunidad": "Región de Murcia",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:00",
+  "id": "rl-san-silvestre-trail-de-pliego-desafio-trail",
+  "municipio": "Pliego",
+  "nombre": "San Silvestre Trail de Pliego Desafío Trail",
+  "precio_desde": 5.0,
+  "provincia": "Murcia",
+  "resultados": [
+   {
+    "texto": "Trail Tour FAMU 2026 Classic",
+    "url": "https://www.alcanzatumeta.es/resultados-liga?l=ttf&t=2026&c=classic"
+   },
+   {
+    "texto": "Trail Tour FAMU 2026 Jóvenes",
+    "url": "https://www.alcanzatumeta.es/resultados-liga?l=ttf&t=2026&c=jovenes"
+   }
+  ],
+  "resultados_web": "https://www.alcanzatumeta.es/resultados",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 37.98872,
+   "lng": -1.50513
+  },
+  "url_oficial": "https://www.alcanzatumeta.es/san-silvestre-trail-de-pliego-2026"
+ },
+ "carrera/san-silvestre-transobarriba-valdefresno/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "12:00",
+  "id": "rl-san-silvestre-transobarriba",
+  "municipio": "Valdefresno",
+  "nombre": "San Silvestre Transobarriba",
+  "provincia": "León",
+  "resultados_web": "https://sportmaniacs.com/en/results",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.59421,
+   "lng": -5.49318
+  },
+  "url_oficial": "https://sportmaniacs.com/en/races/san-silvestre-transobarriba-2026"
+ },
+ "carrera/san-silvestre-valdetorres-de-jarama/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-san-silvestre-valdetorres-de-jarama",
+  "municipio": "Valdetorres de Jarama",
+  "nombre": "San Silvestre Valdetorres de Jarama",
+  "precio_desde": 8.0,
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.69552,
+   "lng": -3.51298
+  },
+  "url_oficial": "https://idjinscripciones.burgos.es/inscripcion/san-silvestre-valdetorres-de-jarama-2026/"
+ },
+ "carrera/san-silvestre-velez-malaga/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-velez-malaga",
+  "municipio": "Vélez-Málaga",
+  "nombre": "San Silvestre - Vélez-Málaga",
+  "precio_desde": 6.0,
+  "provincia": "Málaga",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.77992,
+   "lng": -4.10056
+  },
+  "url_oficial": "https://atletismovelez.es/xvii-san-silvestre-2026/"
+ },
  "carrera/san-silvestre-vellesina-la-velles/": {
   "comunidad": "Castilla y León",
   "distancia_km": 5.0,
@@ -38294,6 +40541,32 @@
    "lng": -5.56728
   },
   "url_oficial": "https://atletismosalmantino.org/SSVellesina/index.html"
+ },
+ "carrera/san-silvestre-villa-de-mieres/": {
+  "comunidad": "Asturias",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-villa-de-mieres",
+  "municipio": "Mieres",
+  "nombre": "San Silvestre Villa de Mieres",
+  "precio_desde": 5.0,
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.24972,
+   "lng": -5.77853
+  },
+  "url_oficial": "https://www.321go.es/Carrera/Detail/585-xxxiisansilvestrevillademieres"
  },
  "carrera/san-silvestre-villa-de-salobrena/": {
   "comunidad": "Andalucía",
@@ -38323,6 +40596,33 @@
    "lng": -3.58507
   },
   "url_oficial": "https://gccsportevents.es/index.php/atletismo-ruta-cross/xii-san-silvestre-villa-de-salobrena"
+ },
+ "carrera/san-silvestre-villenera-villena/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 7.0,
+  "distancias_km": [
+   7.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-villenera",
+  "municipio": "Villena",
+  "nombre": "San Silvestre Villenera",
+  "precio_desde": 12.0,
+  "provincia": "Alicante",
+  "resultados_web": "https://promesasvillena.es/ranking-historico-del-club/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.63182,
+   "lng": -0.86122
+  },
+  "url_oficial": "https://promesasvillena.es/san-silvestre-villena/"
  },
  "carrera/sanitas-marca-running-series-madrid/": {
   "comunidad": "Comunidad de Madrid",
@@ -38480,6 +40780,55 @@
   },
   "url_oficial": "https://sportmaniacs.com/en/races/xii-cursa-sant-carles-xtrem"
  },
+ "carrera/sant-esteve-llagostera/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-esteve-llagostera",
+  "municipio": "Llagostera",
+  "nombre": "Sant Esteve - Llagostera",
+  "precio_desde": 10.0,
+  "provincia": "Girona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.82655,
+   "lng": 2.89302
+  },
+  "url_oficial": "https://www.curses.cat/santestevellagostera2026/"
+ },
+ "carrera/sant-esteve-salou/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:30",
+  "id": "rl-sant-esteve-salou",
+  "municipio": "Salou",
+  "nombre": "Sant Esteve Salou",
+  "precio_desde": 5.0,
+  "provincia": "Tarragona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.07776,
+   "lng": 1.13152
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/sant-esteve-salou-2026"
+ },
  "carrera/sant-miquel-360-bigues-i-riells/": {
   "comunidad": "Cataluña",
   "distancia_km": 21.0,
@@ -38530,6 +40879,28 @@
    "lng": -0.41321
   },
   "url_oficial": "https://inscripciones.cronorunner.com/evento/ix-sant-silvestre-2026"
+ },
+ "carrera/sant-silvestre-canals/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-silvestre-canals",
+  "municipio": "Canals",
+  "nombre": "Sant Silvestre - Canals",
+  "provincia": "Valencia",
+  "resultados_web": "https://multiesport.es/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 38.96229,
+   "lng": -0.58482
+  },
+  "url_oficial": "https://multiesport.es/event/2026-iv-sant-silvestre-canals/"
  },
  "carrera/sant-silvestre-ciutat-de-xirivella/": {
   "comunidad": "Comunidad Valenciana",
@@ -38643,6 +41014,29 @@
   },
   "url_oficial": "https://sportmaniacs.com/en/races/sant-silvestre-la-pobla-de-vallbona-2026"
  },
+ "carrera/sant-silvestre-manresana/": {
+  "comunidad": "Cataluña",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "11:00",
+  "id": "rl-sant-silvestre-manresana",
+  "municipio": "Manresa",
+  "nombre": "Sant Silvestre Manresana",
+  "precio_desde": 18.0,
+  "provincia": "Barcelona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 41.72928,
+   "lng": 1.82252
+  },
+  "url_oficial": "https://cronocheck.com/ssm2026"
+ },
  "carrera/sant-silvestre-sarrianenca-sarria-de-ter/": {
   "comunidad": "Cataluña",
   "distancia_km": 12.0,
@@ -38667,6 +41061,28 @@
    "lng": 2.81512
   },
   "url_oficial": "https://dsport.cat/ca/fitxa_cursa.php?id_cursa=1252"
+ },
+ "carrera/sant-silvestre-solidaria-de-paiporta/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-silvestre-solidaria-de-paiporta",
+  "municipio": "Paiporta",
+  "nombre": "Sant Silvestre Solidària de Paiporta",
+  "provincia": "Valencia",
+  "resultados_web": "https://dorsal1.com/resultados/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.42745,
+   "lng": -0.41841
+  },
+  "url_oficial": "https://dorsal1.com/producto/14a-sant-silvestre-solidaria-de-paiporta/"
  },
  "carrera/santa-cruz-extreme-santa-cruz-de-tenerife/": {
   "comunidad": "Canarias",
@@ -39112,6 +41528,33 @@
    "lng": -4.77938
   },
   "url_oficial": "https://www.deporticket.com/web-evento/14097-xi-spg-runningseries-aje-cordoba"
+ },
+ "carrera/st-esteve-run-l-escala/": {
+  "comunidad": "Cataluña",
+  "distancia_km": 10.0,
+  "distancias_km": [
+   10.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "10:00",
+  "id": "rl-st-esteve-run",
+  "municipio": "L'Escala",
+  "nombre": "St. Esteve Run",
+  "precio_desde": 5.0,
+  "provincia": "Girona",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.10943,
+   "lng": 3.14283
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/st-esteve-run-2026"
  },
  "carrera/suarias-blincapenas/": {
   "comunidad": "Asturias",
@@ -39600,6 +42043,28 @@
    "lng": -4.10881
   },
   "url_oficial": "https://www.superfastinnoporc5k.com/"
+ },
+ "carrera/survival-trail-cervera-del-maestre/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-survival-trail",
+  "municipio": "Cervera del Maestre",
+  "nombre": "Survival Trail",
+  "precio_desde": 25.0,
+  "provincia": "Castellón",
+  "tipo": "trail",
+  "ubicacion": {
+   "lat": 40.45468,
+   "lng": 0.27595
+  },
+  "url_oficial": "https://www.ciudaddelciclismo.com/eventos/pruebas-running/survival-trail-cdc/"
  },
  "carrera/survivor-madrid-quijorna/": {
   "comunidad": "Comunidad de Madrid",
@@ -43973,6 +46438,31 @@
    "lng": 0.62002
   },
   "url_oficial": "https://iter5.cat/inscripcions/formCursa.php?id=2312"
+ },
+ "carrera/urban-race-rafa-nadal-club-manacor/": {
+  "comunidad": "Baleares",
+  "distancia_km": 11.0,
+  "distancias_km": [
+   11.0
+  ],
+  "fecha": "2026-12-26",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-urban-race-rafa-nadal-club",
+  "municipio": "Manacor",
+  "nombre": "Urban Race Rafa Nadal Club",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.56972,
+   "lng": 3.20953
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7600071"
  },
  "carrera/urban-trail-moral-extreme-moral-de-calatrava/": {
   "comunidad": "Castilla-La Mancha",
