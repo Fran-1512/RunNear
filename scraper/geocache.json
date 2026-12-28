@@ -11,6 +11,10 @@
     "lat": 38.92023,
     "lng": -1.9197
   },
+  "Alalpardo|Madrid": {
+    "lat": 40.62967,
+    "lng": -3.47406
+  },
   "Albacete|Albacete": {
     "lat": 38.99509,
     "lng": -1.85592
@@ -199,6 +203,10 @@
     "lat": 39.40525,
     "lng": -3.12548
   },
+  "Canals|Valencia": {
+    "lat": 38.9624,
+    "lng": -0.58322
+  },
   "Caravaca|Murcia": {
     "lat": 38.1047,
     "lng": -1.86112
@@ -259,6 +267,10 @@
     "lat": 39.07481,
     "lng": -1.51568
   },
+  "Chinchilla de Monte-Aragón|Albacete": {
+    "lat": 38.88049,
+    "lng": -1.58911
+  },
   "Chinchilla de Monte-aragón|Albacete": {
     "lat": 38.88049,
     "lng": -1.58911
@@ -270,6 +282,10 @@
   "Ciudad Real|Ciudad Real": {
     "lat": 38.98542,
     "lng": -3.92851
+  },
+  "Ciutadella, Menorca|Baleares": {
+    "lat": 40.00044,
+    "lng": 3.83524
   },
   "Cobisa|Toledo": {
     "lat": 39.80442,
@@ -391,6 +407,10 @@
   "Gandía|Valencia": {
     "lat": 38.96759,
     "lng": -0.18034
+  },
+  "Garin|Gipuzkoa": {
+    "lat": 43.07847,
+    "lng": -2.22514
   },
   "Gorga-Alcoi|Alicante": null,
   "Granada|Granada": {
@@ -749,6 +769,10 @@
     "lat": 39.6584,
     "lng": -0.42553
   },
+  "Ocaña|Toledo": {
+    "lat": 39.95867,
+    "lng": -3.50077
+  },
   "Olmedilla de Alarcón|Cuenca": {
     "lat": 39.614,
     "lng": -2.10379
@@ -789,6 +813,10 @@
   "Pareja|Guadalajara": {
     "lat": 40.55624,
     "lng": -2.64971
+  },
+  "Parque Grande José Antonio Labordeta|Zaragoza": {
+    "lat": 41.6332,
+    "lng": -0.89509
   },
   "Parque Lineal del Manzanares|Madrid": {
     "lat": 40.34929,
@@ -838,6 +866,10 @@
   "Ribes de Freser|Girona": {
     "lat": 42.30573,
     "lng": 2.16782
+  },
+  "Rioseco|Asturias": {
+    "lat": 43.22136,
+    "lng": -5.45579
   },
   "Rivas Vaciamadrid|Madrid": {
     "lat": 40.35361,
@@ -891,6 +923,10 @@
     "lat": 38.19236,
     "lng": -0.55555
   },
+  "Santander|Cantabria": {
+    "lat": 43.46189,
+    "lng": -3.81003
+  },
   "Seseña|Toledo": {
     "lat": 40.10397,
     "lng": -3.69238
@@ -923,6 +959,10 @@
     "lat": 39.80484,
     "lng": -0.41032
   },
+  "Sumacarcer|Valencia": {
+    "lat": 39.09622,
+    "lng": -0.62963
+  },
   "Talavera de la Reina|Toledo": {
     "lat": 39.95224,
     "lng": -4.89018
@@ -946,6 +986,10 @@
   "Tejeda|Las Palmas": {
     "lat": 27.99538,
     "lng": -15.61537
+  },
+  "Tembleque|Toledo": {
+    "lat": 39.69708,
+    "lng": -3.50201
   },
   "Terrassa|Barcelona": {
     "lat": 41.56296,
@@ -1023,6 +1067,10 @@
     "lat": 39.69583,
     "lng": -3.03921
   },
+  "Villanueva de Alcardete|Toledo": {
+    "lat": 39.69583,
+    "lng": -3.03921
+  },
   "Villanueva de Gallego|Zaragoza": {
     "lat": 41.78603,
     "lng": -0.85652
@@ -1035,6 +1083,10 @@
     "lat": 40.59265,
     "lng": -3.30402
   },
+  "Villarrubia de los Ojos|Ciudad Real": {
+    "lat": 39.21815,
+    "lng": -3.60702
+  },
   "Villarta de San Juan|Ciudad Real": {
     "lat": 39.2384,
     "lng": -3.42352
@@ -1046,6 +1098,10 @@
   "Villaseca|Toledo": {
     "lat": 40.07006,
     "lng": -4.43068
+  },
+  "Villatobas|Toledo": {
+    "lat": 39.90185,
+    "lng": -3.32392
   },
   "Villaverde de Guadalimar|Albacete": {
     "lat": 38.45989,
