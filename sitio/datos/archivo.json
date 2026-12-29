@@ -7108,6 +7108,29 @@
   },
   "url_oficial": "https://carreraspopulares.com/carrera/carrera-lobos-chiprana"
  },
+ "carrera/carrera-de-los-inocentes-arriondas/": {
+  "comunidad": "Asturias",
+  "fecha": "2026-12-28",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:00",
+  "id": "rl-carrera-de-los-inocentes-arriondas",
+  "municipio": "Arriondas",
+  "nombre": "Carrera de los Inocentes - Arriondas",
+  "precio_desde": 6.0,
+  "provincia": "Asturias",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 43.38633,
+   "lng": -5.18755
+  },
+  "url_oficial": "https://web.rockthesport.com/es/event/xii-carrera-de-los-inocentes-2026"
+ },
  "carrera/carrera-de-navidad-alerre/": {
   "comunidad": "Aragón",
   "distancia_km": 10.0,
@@ -9352,24 +9375,24 @@
   "id": "rl-carrera-papa-noel-aviles-by-caixabank",
   "municipio": "Avilés",
   "nombre": "Carrera Papá Noel Aviles by Caixabank",
-  "precio_desde": 5.0,
+  "precio_desde": 18.0,
   "provincia": "Asturias",
   "resultados": [
    {
     "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=604"
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=611"
    },
    {
     "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=583"
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=599"
    },
    {
     "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=608"
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=586"
    },
    {
     "texto": "Resultados",
-    "url": "https://www.321go.es/Carrera/Results?idCarrera=601"
+    "url": "https://www.321go.es/Carrera/Results?idCarrera=585"
    }
   ],
   "tipo": "popular",
@@ -9807,6 +9830,12 @@
   "nombre": "Carrera Popular Benéfica Toral de los Guzmanes",
   "precio_desde": 5.0,
   "provincia": "León",
+  "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.runvasport.es/inscripcion/vii-carrera-popular-benefica-toral-de-los-guzmanes/clasificaciones/"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 42.24295,
@@ -10192,6 +10221,10 @@
   "precio_desde": 5.0,
   "provincia": "Sevilla",
   "resultados": [
+   {
+    "texto": "Resultados",
+    "url": "https://inscripciones.tecnocrono.com/inscripcion/xix-carrera-popular-clasica-de-castilblanco/clasificaciones/"
+   },
    {
     "texto": "Resultados 2024",
     "url": "https://inscripciones.tecnocrono.com/inscripcion/xix-carrera-popular-clasica-de-castilblanco/sec_pers_1/"
@@ -39864,6 +39897,27 @@
   },
   "url_oficial": "https://www.9hsports.cat/ca/informacio_cursa/1325"
  },
+ "carrera/san-silvestre-a-rocafort/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-28",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-a-rocafort",
+  "municipio": "Rocafort",
+  "nombre": "San Silvestre a Rocafort",
+  "provincia": "Valencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.53357,
+   "lng": -0.41134
+  },
+  "url_oficial": "https://toprun.es/eventos/san-silvestre-rocafort-2026"
+ },
  "carrera/san-silvestre-alamena-el-alamo/": {
   "comunidad": "Comunidad de Madrid",
   "distancia_km": 8.0,
@@ -39978,7 +40032,7 @@
  },
  "carrera/san-silvestre-alhendin/": {
   "comunidad": "Andalucía",
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-28",
   "fuente": {
    "nombre": "Running.life",
    "url": "https://running.life"
@@ -40102,6 +40156,18 @@
   "provincia": "Murcia",
   "resultados": [
    {
+    "texto": "WhatsApp",
+    "url": "https://wa.me/?text=XVI%20San%20Silvestre%20Archena%202026%20%C2%B7%20resultados%20https%3A%2F%2Fwww.alcanzatumeta.es%2Fxvi-san-silvestre-archena-2026"
+   },
+   {
+    "texto": "Clasificación CARRERA ABSOLUTA (5K)",
+    "url": "https://alcanzatumeta.es/uploads/resultados/27752b4013d684a203492409a9c07a6640608af2.pdf"
+   },
+   {
+    "texto": "Reglamento ↗",
+    "url": "https://alcanzatumeta.es/uploads/Reglamento/82bdd884642922352dd60740c3406d8a2a2530008a792c9b.pdf"
+   },
+   {
     "texto": "CARRERA ABSOLUTA (5K)",
     "url": "https://alcanzatumeta.es/uploads/resultados/d9a8886ce5bd1f218015913f61530cfd.pdf"
    },
@@ -40112,14 +40178,6 @@
    {
     "texto": "BENJAMINES",
     "url": "https://alcanzatumeta.es/uploads/resultados/b2eb3beb2e7b05c3a70b13a143bf76fe.pdf"
-   },
-   {
-    "texto": "ALEVINES",
-    "url": "https://alcanzatumeta.es/uploads/resultados/39aba18d77c8ce84a1ed0fd4d1b0ca3c.pdf"
-   },
-   {
-    "texto": "INFANTILES",
-    "url": "https://alcanzatumeta.es/uploads/resultados/dbd631d8fb31eb4c00326694976794bc.pdf"
    }
   ],
   "resultados_web": "https://www.alcanzatumeta.es/resultados",
@@ -42604,6 +42662,31 @@
   },
   "url_oficial": "https://masatletismo.com/2026/11/30/2026-12-27-abrimos-inscripciones-para-san-silvestre-montillana/"
  },
+ "carrera/san-silvestre-mostolena-mostoles/": {
+  "comunidad": "Comunidad de Madrid",
+  "distancia_km": 8.0,
+  "distancias_km": [
+   8.0
+  ],
+  "fecha": "2026-12-28",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-mostolena",
+  "municipio": "Móstoles",
+  "nombre": "San Silvestre Mostoleña",
+  "provincia": "Madrid",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 40.32321,
+   "lng": -3.86763
+  },
+  "url_oficial": "https://www.deporticket.com/web-evento/14320-xxxii-san-silvestre-mostolena-2026"
+ },
  "carrera/san-silvestre-mula/": {
   "comunidad": "Región de Murcia",
   "distancia_km": 5.0,
@@ -42791,6 +42874,7 @@
   "id": "rl-san-silvestre-dorpesa",
   "municipio": "Oropesa del Mar",
   "nombre": "San Silvestre d'Orpesa",
+  "plazas_max": 150,
   "provincia": "Castellón",
   "resultados_web": "https://cronoaddiction.es/clasificaciones",
   "tipo": "popular",
@@ -43284,6 +43368,33 @@
    "lng": -1.4012
   },
   "url_oficial": "https://www.alcanzatumeta.es/xiii-san-silvestre-solidaria-abaran-2026"
+ },
+ "carrera/san-silvestre-solidaria-albuixech/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   2.0,
+   5.0
+  ],
+  "fecha": "2026-12-28",
+  "fuente": {
+   "nombre": "carreraspopulares.com",
+   "url": "https://carreraspopulares.com"
+  },
+  "fuentes": [
+   "carreraspopulares.com",
+   "Running.life"
+  ],
+  "id": "cp-san-silvestre-solidaria-albuixech",
+  "municipio": "Albuixech",
+  "nombre": "San Silvestre Solidaria Albuixech",
+  "provincia": "Valencia",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.54483,
+   "lng": -0.32484
+  },
+  "url_oficial": "https://carreraspopulares.com/carrera/san-silvestre-solidaria-albuixech"
  },
  "carrera/san-silvestre-solidaria-alcala-la-real/": {
   "comunidad": "Andalucía",
@@ -44171,6 +44282,33 @@
   },
   "url_oficial": "https://www.chipserena.es/web-evento/14244-vi-san-silvestre-villacana-2026"
  },
+ "carrera/san-silvestre-villarcayesa-villarcayo/": {
+  "comunidad": "Castilla y León",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-28",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "hora": "17:30",
+  "id": "rl-san-silvestre-villarcayesa",
+  "municipio": "Villarcayo",
+  "nombre": "San Silvestre Villarcayesa",
+  "precio_desde": 5.0,
+  "provincia": "Burgos",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 42.93845,
+   "lng": -3.57203
+  },
+  "url_oficial": "https://idjinscripciones.burgos.es/inscripcion/xxvi-san-silvestre-villarcayesa/"
+ },
  "carrera/san-silvestre-villares-de-la-reina/": {
   "comunidad": "Castilla y León",
   "distancia_km": 5.0,
@@ -44683,6 +44821,32 @@
    "lng": -0.45435
   },
   "url_oficial": "https://inscripciones.cronorunner.com/evento/ii-sant-silvestre-bressol-de-la-taronja-carcaixent"
+ },
+ "carrera/sant-silvestre-ciutat-de-carlet/": {
+  "comunidad": "Comunidad Valenciana",
+  "distancia_km": 5.0,
+  "distancias_km": [
+   5.0
+  ],
+  "fecha": "2026-12-28",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-silvestre-ciutat-de-carlet",
+  "municipio": "Carlet",
+  "nombre": "Sant Silvestre Ciutat de Carlet",
+  "provincia": "Valencia",
+  "resultados_web": "https://inscripciones.cronorunner.com/eventos-pasados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.22729,
+   "lng": -0.52224
+  },
+  "url_oficial": "https://inscripciones.cronorunner.com/evento/x-sant-silvestre-ciutat-de-carlet"
  },
  "carrera/sant-silvestre-ciutat-de-xirivella/": {
   "comunidad": "Comunidad Valenciana",
