@@ -111,6 +111,10 @@
     "lat": 43.21588,
     "lng": -2.70946
   },
+  "Argamasilla de Alba|Ciudad Real": {
+    "lat": 39.12861,
+    "lng": -3.09032
+  },
   "Arrankudiaga-Zollo|Bizkaia": {
     "lat": 43.17669,
     "lng": -2.93454
@@ -158,6 +162,10 @@
   "Boadilla del Monte|Madrid": {
     "lat": 40.40535,
     "lng": -3.87647
+  },
+  "Bolaños de Calatrava|Ciudad Real": {
+    "lat": 38.90625,
+    "lng": -3.66298
   },
   "Borja|Zaragoza": {
     "lat": 41.83478,
@@ -335,6 +343,10 @@
     "lat": 39.0722,
     "lng": -3.61436
   },
+  "Donostia - San Sebastián|Gipuzkoa": {
+    "lat": 43.32242,
+    "lng": -1.98389
+  },
   "Donostia|Gipuzkoa": {
     "lat": 43.32242,
     "lng": -1.98389
@@ -391,6 +403,10 @@
   "Fuenlabrada|Madrid": {
     "lat": 40.28248,
     "lng": -3.79234
+  },
+  "Fuente el Fresno|Ciudad Real": {
+    "lat": 39.22764,
+    "lng": -3.77413
   },
   "Fuentes de Ebro|Zaragoza": {
     "lat": 41.5114,
@@ -826,6 +842,10 @@
     "lat": 38.59737,
     "lng": -2.34585
   },
+  "Pedro Muñoz|Ciudad Real": {
+    "lat": 39.4061,
+    "lng": -2.94742
+  },
   "Pepino|Toledo": {
     "lat": 40.03263,
     "lng": -4.80244
@@ -850,6 +870,10 @@
   "Pozo Cañada|Albacete": {
     "lat": 38.8029,
     "lng": -1.73469
+  },
+  "Pozuelo de Calatrava|Ciudad Real": {
+    "lat": 38.91196,
+    "lng": -3.83715
   },
   "Priego|Cuenca": {
     "lat": 40.4492,
@@ -1003,6 +1027,10 @@
     "lat": 39.15855,
     "lng": -3.02149
   },
+  "Torralba de Calatrava|Ciudad Real": {
+    "lat": 39.01708,
+    "lng": -3.75021
+  },
   "Torrijos|Toledo": {
     "lat": 39.98086,
     "lng": -4.28423
@@ -1082,6 +1110,10 @@
   "Villanueva de la Torre|Guadalajara": {
     "lat": 40.59265,
     "lng": -3.30402
+  },
+  "Villanueva de los Infantes|Ciudad Real": {
+    "lat": 38.73396,
+    "lng": -3.01356
   },
   "Villarrubia de los Ojos|Ciudad Real": {
     "lat": 39.21815,
