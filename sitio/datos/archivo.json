@@ -40595,6 +40595,32 @@
   },
   "url_oficial": "https://sportmaniacs.com/en/races/san-silvestre-chestena-2026"
  },
+ "carrera/san-silvestre-chipionera-chipiona/": {
+  "comunidad": "Andalucía",
+  "distancia_km": 6.0,
+  "distancias_km": [
+   6.0
+  ],
+  "fecha": "2026-12-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-san-silvestre-chipionera",
+  "municipio": "Chipiona",
+  "nombre": "San Silvestre Chipionera",
+  "provincia": "Cádiz",
+  "resultados_web": "https://www.runnink.com/clasificaciones/",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 36.73486,
+   "lng": -6.4317
+  },
+  "url_oficial": "https://www.runnink.com/evento/xxxiii-san-silvestre-chipionera/113"
+ },
  "carrera/san-silvestre-ciudad-de-almeria/": {
   "comunidad": "Andalucía",
   "distancia_km": 5.0,
@@ -45081,6 +45107,27 @@
   },
   "url_oficial": "https://www.weevens.com/esdeveniments/xxv-sant-silvestre-muntanya-penedes/"
  },
+ "carrera/sant-silvestre-nocturna-alaior-alayor/": {
+  "comunidad": "Baleares",
+  "fecha": "2026-12-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-silvestre-nocturna-alaior",
+  "municipio": "Alayor",
+  "nombre": "Sant Silvestre Nocturna Alaior",
+  "provincia": "Baleares",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.93448,
+   "lng": 4.13986
+  },
+  "url_oficial": "https://cdn.elitechip.net/index.php?zwshow=compdet&amp;idcomp=7566197"
+ },
  "carrera/sant-silvestre-racc-badalona/": {
   "comunidad": "Cataluña",
   "distancia_km": 10.0,
@@ -45153,6 +45200,28 @@
    "lng": -0.41841
   },
   "url_oficial": "https://dorsal1.com/producto/14a-sant-silvestre-solidaria-de-paiporta/"
+ },
+ "carrera/sant-silvestre-solidaria-torrent/": {
+  "comunidad": "Comunidad Valenciana",
+  "fecha": "2026-12-29",
+  "fuente": {
+   "nombre": "Running.life",
+   "url": "https://running.life"
+  },
+  "fuentes": [
+   "Running.life"
+  ],
+  "id": "rl-sant-silvestre-solidaria-torrent",
+  "municipio": "Torrent",
+  "nombre": "Sant Silvestre Solidaria Torrent",
+  "provincia": "Valencia",
+  "resultados_web": "https://inscripciones.cronorunner.com/eventos-pasados",
+  "tipo": "popular",
+  "ubicacion": {
+   "lat": 39.43224,
+   "lng": -0.47237
+  },
+  "url_oficial": "https://inscripciones.cronorunner.com/evento/xvii-san-silvetre-solidaria-ciutat-de-torrent"
  },
  "carrera/santa-cruz-extreme-santa-cruz-de-tenerife/": {
   "comunidad": "Canarias",
