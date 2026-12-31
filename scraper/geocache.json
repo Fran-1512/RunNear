@@ -215,6 +215,10 @@
     "lat": 38.9624,
     "lng": -0.58322
   },
+  "Cantimpalos|Segovia": {
+    "lat": 41.07498,
+    "lng": -4.15796
+  },
   "Caravaca|Murcia": {
     "lat": 38.1047,
     "lng": -1.86112
@@ -501,6 +505,7 @@
     "lat": 41.60754,
     "lng": -0.83035
   },
+  "La Frontera - El Hierro|Santa Cruz de Tenerife": null,
   "La Garrotxa|Girona": {
     "lat": 42.14433,
     "lng": 2.51709
@@ -883,6 +888,10 @@
     "lat": 38.68522,
     "lng": -4.11117
   },
+  "Requena|Valencia": {
+    "lat": 39.48808,
+    "lng": -1.10016
+  },
   "Reus|Tarragona": {
     "lat": 41.15556,
     "lng": 1.10761
@@ -1154,6 +1163,10 @@
   "Xixona|Alicante": {
     "lat": 38.53927,
     "lng": -0.50759
+  },
+  "Xàbia|Alicante": {
+    "lat": 38.78938,
+    "lng": 0.16342
   },
   "Yebes|Guadalajara": {
     "lat": 40.53314,
