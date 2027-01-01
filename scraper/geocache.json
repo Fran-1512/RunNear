@@ -119,6 +119,10 @@
     "lat": 43.17669,
     "lng": -2.93454
   },
+  "Avila|Ávila": {
+    "lat": 40.65648,
+    "lng": -4.70022
+  },
   "Ayna|Albacete": {
     "lat": 38.55328,
     "lng": -2.07151
@@ -154,6 +158,10 @@
   "Benalmádena|Málaga": {
     "lat": 36.59452,
     "lng": -4.57228
+  },
+  "Berrocal|Huelva": {
+    "lat": 37.6088,
+    "lng": -6.54222
   },
   "Bilbao|Bizkaia": {
     "lat": 43.263,
@@ -251,6 +259,10 @@
     "lat": 42.28534,
     "lng": 2.02025
   },
+  "Castellon de la Plana|Castellón": {
+    "lat": 39.98603,
+    "lng": -0.03774
+  },
   "Castellón|Castellón": {
     "lat": 39.98603,
     "lng": -0.03774
@@ -311,9 +323,17 @@
     "lat": 39.46092,
     "lng": -3.60708
   },
+  "Corbera de Llobregat|Barcelona": {
+    "lat": 41.41648,
+    "lng": 1.92775
+  },
   "Coria|Cáceres": {
     "lat": 39.98316,
     "lng": -6.53668
+  },
+  "Cornella de Llobregat|Barcelona": {
+    "lat": 41.35572,
+    "lng": 2.07062
   },
   "Corral de Almaguer|Toledo": {
     "lat": 39.76079,
@@ -387,7 +407,15 @@
     "lat": 38.44836,
     "lng": -2.049
   },
+  "Elche|Alicante": {
+    "lat": 38.26533,
+    "lng": -0.69884
+  },
   "Elda|Barcelona": null,
+  "Enguera|Valencia": {
+    "lat": 38.98044,
+    "lng": -0.68943
+  },
   "Escalonilla|Toledo": {
     "lat": 39.92498,
     "lng": -4.34892
@@ -436,6 +464,10 @@
   "Granada|Granada": {
     "lat": 37.1735,
     "lng": -3.59953
+  },
+  "Granollers|Barcelona": {
+    "lat": 41.60796,
+    "lng": 2.2876
   },
   "Guadalajara|Guadalajara": {
     "lat": 40.6327,
@@ -504,6 +536,10 @@
   "La Cartuja|Zaragoza": {
     "lat": 41.60754,
     "lng": -0.83035
+  },
+  "La Foz de Morcin|Asturias": {
+    "lat": 43.2514,
+    "lng": -5.87182
   },
   "La Frontera - El Hierro|Santa Cruz de Tenerife": null,
   "La Garrotxa|Girona": {
@@ -578,6 +614,10 @@
     "lat": 39.35619,
     "lng": -1.71576
   },
+  "Leon|León": {
+    "lat": 42.59345,
+    "lng": -5.56164
+  },
   "Letur|Albacete": {
     "lat": 38.36614,
     "lng": -2.10091
@@ -646,6 +686,10 @@
     "lat": 39.16891,
     "lng": -3.85145
   },
+  "Malpartida de Caceres|Cáceres": {
+    "lat": 39.44584,
+    "lng": -6.50467
+  },
   "Malpartida de Plasencia|Cáceres": {
     "lat": 39.98116,
     "lng": -6.04378
@@ -665,6 +709,10 @@
   "Marchamalo|Guadalajara": {
     "lat": 40.66896,
     "lng": -3.20135
+  },
+  "Medina de Rioseco|Valladolid": {
+    "lat": 41.88368,
+    "lng": -5.04336
   },
   "Medina de las Torres|Badajoz": {
     "lat": 38.34143,
@@ -737,6 +785,10 @@
   "Motril|Granada": {
     "lat": 36.74509,
     "lng": -3.52077
+  },
+  "Muel|Zaragoza": {
+    "lat": 41.46552,
+    "lng": -1.08578
   },
   "Murcia|Murcia": {
     "lat": 37.93475,
@@ -868,6 +920,10 @@
     "lat": 40.24099,
     "lng": -3.70051
   },
+  "Polinya|Barcelona": {
+    "lat": 41.5576,
+    "lng": 2.15665
+  },
   "Polán|Toledo": {
     "lat": 39.78886,
     "lng": -4.16671
@@ -888,6 +944,10 @@
     "lat": 38.68522,
     "lng": -4.11117
   },
+  "Rafelcofer|Valencia": {
+    "lat": 38.93272,
+    "lng": -0.1664
+  },
   "Requena|Valencia": {
     "lat": 39.48808,
     "lng": -1.10016
@@ -899,6 +959,10 @@
   "Ribes de Freser|Girona": {
     "lat": 42.30573,
     "lng": 2.16782
+  },
+  "Rincon de la Victoria|Málaga": {
+    "lat": 36.71621,
+    "lng": -4.27938
   },
   "Rioseco|Asturias": {
     "lat": 43.22136,
@@ -932,6 +996,10 @@
     "lat": 39.8284,
     "lng": -4.71871
   },
+  "San José de la Rinconada|Sevilla": {
+    "lat": 37.48652,
+    "lng": -5.94165
+  },
   "San Lorenzo de El Escorial|Madrid": {
     "lat": 40.59267,
     "lng": -4.14716
@@ -960,6 +1028,10 @@
     "lat": 43.46189,
     "lng": -3.81003
   },
+  "Sax|Alicante": {
+    "lat": 38.53503,
+    "lng": -0.81891
+  },
   "Seseña|Toledo": {
     "lat": 40.10397,
     "lng": -3.69238
@@ -975,6 +1047,10 @@
   "Sigüenza|Guadalajara": {
     "lat": 41.06803,
     "lng": -2.64057
+  },
+  "Sitges|Barcelona": {
+    "lat": 41.23536,
+    "lng": 1.81141
   },
   "Socovos|Albacete": {
     "lat": 38.33364,
@@ -1044,13 +1120,25 @@
     "lat": 39.01708,
     "lng": -3.75021
   },
+  "Torrejón|Madrid": {
+    "lat": 40.45878,
+    "lng": -3.47933
+  },
   "Torrijos|Toledo": {
     "lat": 39.98086,
     "lng": -4.28423
   },
+  "Torrubia del Campo|Cuenca": {
+    "lat": 39.89624,
+    "lng": -2.96146
+  },
   "Tous|Valencia": {
     "lat": 39.13975,
     "lng": -0.58818
+  },
+  "Tres Cantos|Madrid": {
+    "lat": 40.39952,
+    "lng": -3.54148
   },
   "Turballos-Alcoi|Alicante": {
     "lat": 38.80522,
@@ -1076,6 +1164,10 @@
     "lat": 39.46971,
     "lng": -0.37634
   },
+  "Valmojado|Toledo": {
+    "lat": 40.216,
+    "lng": -4.10148
+  },
   "Velilla de San Antonio|Madrid": {
     "lat": 40.36718,
     "lng": -3.48748
@@ -1087,6 +1179,10 @@
   "Vila-Seca|Tarragona": {
     "lat": 41.11093,
     "lng": 1.14496
+  },
+  "Vilamarxant|Valencia": {
+    "lat": 39.56807,
+    "lng": -0.62275
   },
   "Villacañas|Toledo": {
     "lat": 39.62138,
