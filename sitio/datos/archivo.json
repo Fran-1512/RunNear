@@ -26209,6 +26209,12 @@
   "nombre": "Cursa Sant Silvestre Puigcerdà",
   "precio_desde": 10.0,
   "provincia": "Girona",
+  "resultados": [
+   {
+    "texto": "Veure resultats",
+    "url": "https://cronosports.com/results/G-Live/g-live.html?f=../sansipuigcerda/sansipuigcerda2026.clax"
+   }
+  ],
   "tipo": "popular",
   "ubicacion": {
    "lat": 42.43354,
